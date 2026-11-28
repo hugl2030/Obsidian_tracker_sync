@@ -1,30 +1,30 @@
 ---
-date: 2026-11-26
+date: 2026-11-27
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-11-26
+# 📰 期刊每日速递 · 2026-11-27
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **43** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **40** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Liquid Metal Interlayers Enable Zero-Pressure Sulfide Solid Electrolyte Lithium Batteries
+### 1. Multimodal Microscopy-Guided Charge Dynamics Modulation via Perovskite Heterointerface Design for Efficient Printable Mesoscopic Solar Cells
 
-> **液态金属夹层实现了零压硫化物固态电解质锂电池**
+> **Multimodal Microscopy-Guided Charge Dynamics Modulation via Perovskite Heterointerface Design for Efficient Printable Mesoscopic Solar Cells**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Sun Geun Yoon, Hari Sridhara, Aditya Singla, Congcheng Wang et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/acsenergylett.6c02793](https://doi.org/10.1021/acsenergylett.6c02793) |
+| **作者** | Jinwei Gong, Jiale Liu, Weiting Du, Siqi Jiang et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/acsenergylett.6c02831](https://doi.org/10.1021/acsenergylett.6c02831) |
 
 **🔑 核心价值**：（暂无）
 
@@ -34,7 +34,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Lithium metal anodes are essential for high-energy-density batteries with solid-state electrolytes (SSEs), but the lithium-SSE interface suffers from contact loss and current constriction during cycling. External stack pressure can enhance contact retention but adds system-level limitations and accelerates lithium filament penetration. Here, a room-temperature liquid sodium–potassium (NaK) interlayer is demonstrated to stabilize the lithium–sulfide SSE interface under nominally zero stack pressure by combining stress-free morphological adaptability with Li transport capability. In situ X-ray computed tomography and other analytical methods reveal that the liquid layer reconfigures to preserve interfacial contact during Li plating/stripping. Finite Li solubility in the NaK also creates a dissolved-Li-mediated electrochemical pathway that supports Li stripping from a distant reservoir. The dual mechanical and transport functions of NaK enable stable full-cell cycling (600 cycles, &gt;2 mAh cm–2) with layered-oxide composite cathodes under nominally zero applied stack pressure. These findings highlight a fundamental interfacial design concept based on a compliant interlayer that accommodates morphological evolution while supporting Li transport under minimal mechanical confinement.
+                   Hole-transport-layer-free printable mesoscopic perovskite solar cells (p-MPSCs) with carbon electrodes offer scalable fabrication, yet their performance is hindered by inefficient hole extraction across thick (∼3 μm), field-free porous scaffolds. Moreover, directly resolving how carriers navigate these buried mesoscopic networks has remained an experimental challenge. Here, we engineer a type-II perovskite/perovskite heterointerface within the p-MPSC via a quantum dot dispersion post-treatment and employ multimodal microscopy—combining hyperspectral, photoluminescence lifetime, and carrier diffusion imaging—with device simulations to map internal carrier dynamics. Rather than acting merely as a conventional back-surface barrier, the heterojunction dictates charge extraction through its exact spatial depth: positioning the heterointerface precisely at the boundary between the illuminated and unilluminated regions maximizes hole separation and transport. This microscopy-guided spatial engineering yields a champion power conversion efficiency of 21.8%, establishing both direct mechanistic insight and a quantitative design principle for next-generation p-MPSCs.
 
 </details>
 
@@ -46,16 +46,16 @@ Abstract
 </details>
 
 ---
-### 2. Programming Sodium-Storage Kinetics through Linear Quinone Oligomerization
+### 2. An Amorphous Phosphate-Based Chloride Electrolyte for Low-Stacking-Pressure All-Solid-State Sodium Batteries
 
-> **通过线性醌寡聚化调控钠储存动力学**
+> **An Amorphous Phosphate-Based Chloride Electrolyte for Low-Stacking-Pressure All-Solid-State Sodium Batteries**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Wenwen Deng, Tingting Jiang, Longfei Li, Jiyu Huang et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/acsenergylett.6c03180](https://doi.org/10.1021/acsenergylett.6c03180) |
+| **作者** | Zi-Wei Wang, Jin-Da Luo, Zhang-Chi Yang, Shun Xiang et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/acsenergylett.6c03064](https://doi.org/10.1021/acsenergylett.6c03064) |
 
 **🔑 核心价值**：（暂无）
 
@@ -65,7 +65,38 @@ Abstract
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Quinone-based organic cathodes enable reversible multielectron redox reactions but suffer from dissolution and sluggish sodium-storage kinetics. Here, two structurally homologous linear quinone oligomers, biphenyl–quinone dimer (2BQ) and terphenyl–quinone trimer (3BQ), are compared to elucidate how backbone extension regulates sodium storage. Compared with 2BQ, 3BQ exhibits reduced crystallinity, enhanced electrochemical utilization, a narrower HOMO–LUMO gap, and lower oxidation reorganization energy. Consequently, 3BQ delivers a reversible capacity of 350 mA h g–1 at 0.05C and retains 80% of its capacity after 500 cycles at 1C, with enhanced rate capability and cycling stability. Operando FTIR and state-dependent XPS reveal reversible C=O/C–O–Na conversion, while density functional theory calculations elucidate an extended multielectron sodiation sequence. These findings establish controlled linear quinone oligomerization as an effective, rational molecular design strategy to reduce apparent dissolution tendency and improve carbonyl-site utilization and sodium-storage kinetics, providing insights into the development of advanced organic cathodes for rechargeable sodium-ion batteries.
+                   Conventional inorganic solid electrolytes (SEs) rarely combine sufficient deformability for stable interfacial contact in composite cathodes with high ionic conductivity and low cost, hindering the development of stable all-solid-state sodium batteries (ASSSBs). Herein, we propose a facile chlorination-tailored strategy to overcome this limitation and obtain a low-cost, deformable, amorphous phosphate-based chloride solid electrolyte, Na3Zr2Si1.6PO4Cl14.4. Utilizing SiCl4 as an efficient chlorinating reagent, we transform the rigid oxide units [PO4] into flexible [POxCl4–x] units, accompanied by the generation of [SiClzO4–z]. Owing to the enhanced rotational probability of the chlorinated structural motifs, Na3Zr2Si1.6PO4Cl14.4 delivers a high Na+ conductivity of 2.02 mS cm–1 at 30 °C and a low modulus of 1.8 GPa. The constructed deformable and fast Na+-conductive network within the Na2Fe2(SO4)3-based composite cathode enables an ASSSB with a 4.5 V cutoff to stably operate for over 2000 cycles under a 5 MPa stack pressure.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. A Semi-single-crystal Architecture Bridging Polycrystalline and Single-Crystal NCM Cathodes
+
+> **A Semi-single-crystal Architecture Bridging Polycrystalline and Single-Crystal NCM Cathodes**
+
+| | |
+|---|---|
+| **期刊** | ACS Energy Letters |
+| **作者** | Kyu Hyuck Lee, Seheon Oh, Hyunsung Cho, Myoungsoo Kang et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/acsenergylett.6c02419](https://doi.org/10.1021/acsenergylett.6c02419) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Abstract 
+                   Polycrystalline NCM cathodes offer high electrode density and favorable kinetics but suffer from intergranular cracking, whereas single-crystal cathodes improve structural durability at the expense of packing efficiency and transport kinetics. Here, we introduce a semi-single-crystal NCM622 architecture that bridges these competing characteristics by assembling ∼2 μm single-crystalline primary particles within a conventional ∼6–7 μm secondary-particle framework. Retaining this framework preserves high electrode density while reducing the internal grain-boundary network. The enlarged primary particles exhibit reduced intraparticle crystallographic heterogeneity, accompanied by more homogeneous local lattice evolution and suppressed intergranular cracking during high-voltage operation. Consequently, Semi-single achieves superior cycling stability relative to Poly while maintaining comparable relative rate retention at 4.3 V. This architecture offers a structural strategy for balancing mechanical durability, electrode packing, and rate capability without requiring the aggressive pulverization associated with conventional single-crystal cathodes.
 
 </details>
 
@@ -79,21 +110,24 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Halide‐Based Mixed Ionic‐Electronic Conductors Deliver High‐Rate and Long‐Life All‐Solid‐State Lithium Batteries
+### 1. Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries
 
-> **基于卤化物的混合离子-电子导体实现高倍率和长寿命全固态锂电池**
+> **Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Mingying Zhang, 
-Xingyu Wang, 
-Xiangzhen Zhu, 
-Jianwen Liang, 
-Xueliang Sun, 
-Xiaona Li |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1002/adma.75832](https://doi.org/10.1002/adma.75832) |
+| **作者** | Shuhua Zhang, 
+Xunan Wang, 
+Chongwei Gao, 
+Ming Gao, 
+Zhong Quan, 
+JiaPing Fu, 
+Guang Feng, 
+Feiyu Kang, 
+Dengyun Zhai |
+| **日期** | 2026-11-28 |
+| **DOI** | [10.1002/adma.75850](https://doi.org/10.1002/adma.75850) |
 
 **🔑 核心价值**：（暂无）
 
@@ -114,26 +148,22 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Micro 3D Printing of Silica Aerogels via Bath‐Mediated In Situ Sol–Gel Reaction
+### 2. Peroxynitrite‐Activated Afterglow Imaging of Oxidative Stress in Freely Moving Alzheimer's Disease Mice
 
-> **通过浴介导的原位溶胶-凝胶反应进行二氧化硅气凝胶的微型3D打印**
+> **Peroxynitrite‐Activated Afterglow Imaging of Oxidative Stress in Freely Moving Alzheimer's Disease Mice**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Yoonkyum Kim, 
-Haiyang Li, 
-Minseong Park, 
-Dayeong Choi, 
-Minsub Jeong, 
-Taehun Chung, 
-Yumin Ha, 
-Cheol‐Joo Kim, 
-Youn Soo Kim, 
-Aejung Yoon, 
-Jae Sung Son |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1002/adma.75780](https://doi.org/10.1002/adma.75780) |
+| **作者** | Hongzhen Wang, 
+Yun Zhang, 
+Hongyong Zheng, 
+Ting Fu, 
+Xue‐Qiang Wang, 
+Youjuan Wang, 
+Weihong Tan |
+| **日期** | 2026-11-28 |
+| **DOI** | [10.1002/adma.75854](https://doi.org/10.1002/adma.75854) |
 
 **🔑 核心价值**：（暂无）
 
@@ -154,24 +184,23 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Chloride‐Induced Microstructure–Covalency Coupling Enables Ultrafine Nanoparticle Exsolution for High‐Performance CO2 Electrolysis
+### 3. Xeno‐Free Peptide‐Functionalized Hydrogels Support hiPSC Encapsulation and In Situ Differentiation Into Cardiomyocytes With Enhanced Structural Maturation
 
-> **氯化物诱导的微观结构-共价耦合实现超细纳米颗粒析出，用于高性能CO2电解**
+> **Xeno‐Free Peptide‐Functionalized Hydrogels Support hiPSC Encapsulation and In Situ Differentiation Into Cardiomyocytes With Enhanced Structural Maturation**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Sehun Choi, 
-Jungseub Ha, 
-Subin Kim, 
-Minguk Kwak, 
-Daehwan Kim, 
-Hyojeong Ha, 
-Hyoung Seop Kim, 
-Woo‐suk Noh, 
-Won Bae Kim |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1002/adma.75867](https://doi.org/10.1002/adma.75867) |
+| **作者** | Mohammadjafar Hashemi, 
+Nongmaithem Debeni Devi, 
+Yasaman Kargar Gaz Kooh, 
+Charlotte Chen, 
+Ganesh Malayath, 
+Julia Victor, 
+Bahareh Bahmani, 
+Nathaniel Huebsch |
+| **日期** | 2026-11-28 |
+| **DOI** | [10.1002/adma.75810](https://doi.org/10.1002/adma.75810) |
 
 **🔑 核心价值**：（暂无）
 
@@ -196,7 +225,7 @@ Advanced Materials, EarlyView.
 
 ### 1. Polarity‐Directed Assembly of in‐Plane Oriented Covalent Organic Framework Films on Substrates
 
-> **面内取向共价有机框架薄膜在衬底上的极性导向组装**
+> **Polarity‐Directed Assembly of in‐Plane Oriented Covalent Organic Framework Films on Substrates**
 
 | | |
 |---|---|
@@ -239,7 +268,7 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ### 2. Continuous Tuning of Magnetic Bistability via Consecutive Desolvation and Decoupled Structural Phase Transition
 
-> **通过连续脱溶和解耦结构相变实现磁双稳态的连续调谐**
+> **Continuous Tuning of Magnetic Bistability via Consecutive Desolvation and Decoupled Structural Phase Transition**
 
 | | |
 |---|---|
@@ -277,7 +306,7 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ### 3. Protein Secondary Structure From Infrared Spectroscopy—Tricks to Use and Traps to Avoid
 
-> **红外光谱法测定蛋白质二级结构——使用技巧和注意事项**
+> **Protein Secondary Structure From Infrared Spectroscopy—Tricks to Use and Traps to Avoid**
 
 | | |
 |---|---|
@@ -307,20 +336,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Immobilizing Ionomers
-by Strong Hydrogen Bonds for
-Highly Stable Industrial Water Electrolysis at 3.0 A/cm2
+### 1. Antibody-Guided
+Photocatalytic Cross-Linking Enables
+Targeted Protein Structure Elucidation
 
-> **通过强氢键固定离子聚合物，
-通过强氢键实现
-在3.0 A/cm2下实现高度稳定的工业水电解**
+> **Antibody-Guided
+Photocatalytic Cross-Linking Enables
+Targeted Protein Structure Elucidation**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Han Liu, Heng Duan, Siyuan Han, Linrui Wen et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/jacs.6c20304](https://doi.org/10.1021/jacs.6c20304) |
+| **作者** | Sebastian N. Steiner, Clinton Yu, Marco Baumann, Arend Keller et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/jacs.6c12919](https://doi.org/10.1021/jacs.6c12919) |
 
 **🔑 核心价值**：（暂无）
 
@@ -330,7 +359,7 @@ Highly Stable Industrial Water Electrolysis at 3.0 A/cm2
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Raising the operating current density can effectively reduce the high cost of proton exchange membrane water electrolyzers (PEMWEs), but this approach is limited by rapid electrode degradation. Our previous research identified a critical degradation mechanism in which ionomer migration blocks mass-transport channels in the anode catalyst layer (ACL). Here, we find that each sulfonate group of the ionomer forms only about half a hydrogen bond on the IrO2 surface, indicating a weak catalyst–ionomer interaction. Rather than modifying the IrO2 surface, we propose to introduce additives that provide additional adsorption sites forming stronger hydrogen bonds (SHB) with the sulfonate groups. The resulting SHB-ACL maintains a stable ionomer distribution and pore network even after aging, and exhibits a roughly four fold lower degradation rate over 2500 h at 3.0 A/cm2. Furthermore, the electrode can be readily scaled up to 600 cm2. The improvement stability is at least in part attributable to enhanced interface interaction, although preserved porosity, water/gas transport, and interparticle contacts may also contribute. These findings offer a scalable route toward durable industrial PEMWE devices.
+                   The structure and dynamics of proteins underlie virtually all biological processes, and there is a growing need for methods that can interrogate protein conformations in complex mixtures. Chemical cross-linking mass spectrometry (XL-MS) addresses this need. Still, it relies on untargeted, diffusible cross-linkers that react with any accessible residue, limiting both selectivity and effective use of cross-linking capacity. Here, we report an antibody-guided, photocatalytic cross-linking platform that enables targeted structural elucidation of proteins of interest within complex samples. We developed HyProX, a trifunctional histidine-specific cross-linker that combines two hydrazide groups to trap light-induced histidine intermediates and a phosphonic acid handle for enrichment. Building on LUX-MS photocatalytic proximity labeling, singlet oxygen generators (SOGs) conjugated to antibodies locally convert histidines on the target protein into short-lived endoperoxide intermediates, which HyProX selectively captures to form His–His cross-links in a strictly light-dependent manner. Using model peptides, we demonstrate efficient formation of cross-linked products and show that HyProX forms a C–N bond that undergoes preferential collision-induced dissociation (CID), releasing signature fragment pairs that MS3 can directly sequence. Applying antibody-guided HyProX cross-linking to human transferrin in a multiprotein mixture and human serum yields an increase in cross-linked spectral matches and higher unique cross-link coverage for the target protein compared to untargeted conditions, with all observed cross-links mapping on the known crystal structure. Together, these results establish antibody-guided, photocatalytic His–His cross-linking with HyProX as a conceptually new XL-MS platform that provides spatiotemporal control, residue selectivity, and an intrinsic MS-based decross-linking readout for targeted protein structure analysis in complex biological mixtures.
 
 </details>
 
@@ -342,20 +371,20 @@ Abstract
 </details>
 
 ---
-### 2. Electrochemical Allylic
-Carboxylation of Unactivated
-Alkenes with CO2
+### 2. Chemoselective On-Resin
+Synthesis of Imide and Thiosuccinimide
+Functionalized Peptides: Enabling Tunable Retro-Thia-Michael Bioconjugations
 
-> **未活化烯烃的
-未活化烯烃的
-烯烃的电化学烯丙基羧化**
+> **Chemoselective On-Resin
+Synthesis of Imide and Thiosuccinimide
+Functionalized Peptides: Enabling Tunable Retro-Thia-Michael Bioconjugations**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Wei Zhang, Chuan-Kun Ran, Li Li, Long-Fei Dai et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/jacs.6c18933](https://doi.org/10.1021/jacs.6c18933) |
+| **作者** | Andrew Siow, Yu-Ting Hsiao, Jinwei Sun, Yuliana Yosaatmadja et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/jacs.6c14662](https://doi.org/10.1021/jacs.6c14662) |
 
 **🔑 核心价值**：（暂无）
 
@@ -365,7 +394,7 @@ Alkenes with CO2
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   As both alkenes and CO2 are abundant and easily available feedstocks, carboxylation of alkenes with CO2 represents an attractive and sustainable strategy to synthesize value-added carboxylic acids. Despite substantial advances in carboxylation of π-bonds in alkenes, the carboxylation of C–H bonds in alkenes, which preserves the C═C bond in the synthesis of valuable unsaturated carboxylic acids, remains a longstanding challenge, particularly for unactivated alkenes owing to their intrinsically low reactivity. Herein, we report the first electrochemical allylic carboxylation of unactivated alkenes with CO2, providing a direct and selective approach to hard-to-obtain β,γ-unsaturated carboxylic acids. Moreover, this reaction exhibits a broad substrate scope, good functional group tolerance, and applicability to late-stage diversification. Mechanistic studies indicate that the electrogenerated CO2 radical anion acts both as the carboxylation reagent and the hydrogen-atom abstraction species for the subsequent desaturation process, further uncovering the synthetic utility potential of the CO2 radical anion.
+                   We report a site-selective synthetic methodology for accessing 5- and 6-membered imide and thiosuccinimide functional groups on-resin via Fmoc solid-phase peptide synthesis (SPPS). The formation of these heterocyclic frameworks is enabled by a modified Corey–Nicolaou activation strategy, which is kinetically favored via a 5/6-exo-trig cyclization according to Baldwin’s rules. The incorporation of the versatile 2-pyridyl thiosuccinimide moiety, acting as a masked maleimide, facilitates chemoselective aqueous solution-phase bioconjugations via a retro-thia-Michael pathway. This platform accommodates a broad scope of peptide modifications, including intramolecular cyclization, peptide stapling, small-molecule/peptide conjugation, and biocompatible protein conjugation. Furthermore, the resulting thiosuccinimide constructs can undergo controlled hydrolysis to yield stable acyclic thioether-linked conjugates, providing uniform peptide derivatives that are highly resistant to subsequent retro-thia-Michael degradation.
 
 </details>
 
@@ -377,22 +406,22 @@ Abstract
 </details>
 
 ---
-### 3. Departing Pathways
-in Aza-Diarylethene Photoswitching:
-Elucidating the Role of the Central Ring Allows Reprogramming of the
-Photoresponse
+### 3. Regioswitchable
+and Enantioselective Dialkylation
+of Alkenes: Modular Access to Chiral β- and γ-Amino
+Esters
 
-> **Aza-Diarylethene光致开关中的
-在氮杂二芳基乙烯光开关中：
-阐明中心环的作用，从而能够重新编程
-光响应**
+> **Regioswitchable
+and Enantioselective Dialkylation
+of Alkenes: Modular Access to Chiral β- and γ-Amino
+Esters**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Marc Villabona, Martina Hartinger, Katharina Fuchs, Maximilian Sacherer et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/jacs.6c15122](https://doi.org/10.1021/jacs.6c15122) |
+| **作者** | Xiao Li, Wenfeng Liu, Yiqun Zhang, Xin Wei et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/jacs.6c18862](https://doi.org/10.1021/jacs.6c18862) |
 
 **🔑 核心价值**：（暂无）
 
@@ -402,7 +431,7 @@ Photoresponse
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Aza-diarylethenes (aza-DAEs) are an emerging class of molecular photoswitches that allow reversible C–N bond formation and cleavage upon irradiation. They not only show high potential as T-type photochromes but also offer exciting opportunities for the exploration of unique reactivity control. Two types of these photoswitches are currently being investigated, which differ substantially in the nature of their metastable states. While classical DAE behavior is found in perfluorinated thiazole derivatives, an unexpected zwitterion formation and concomitant aromatization is observed for nonfluorinated pyrimidine derivatives. The latter offers reversible control over intramolecular charge separation and intrinsic three-state photoswitching. Their metastable state unleashes thiolate reactivity, which can be harnessed, e.g., in photoinitiation applications for smart polymer generation. Despite this promising progress, the reason for the divergent photochemical behavior in aza-DAEs is not yet understood. Here, we show that substitution of the central five-membered ring is responsible for the different photochemical outcomes and nature of the metastable state. Furthermore, our computational results provide systematic insights into the structural factors governing the relative stability of the neutral closed-ring and zwitterionic forms. We then use this knowledge to reprogram thioazole derivatives and render them into zwitterion-forming aza-DAEs. With these results, the predictable and rational design of aza-DAEs is enabled, which can now be radically changed in their photoresponses and tailored to specific desired properties and applications.
+                   Catalytic alkene difunctionalization is a powerful strategy for the rapid assembly of complex molecular architectures and has wide applications in synthetic chemistry. However, selective construction of two distinct alkyl–alkyl bonds across the C═C bond in alkenes remains a formidable challenge. Existing methods heavily rely on directing group strategy or specific ground-state radical traps, and the regio- and enantioselective dialkylation of alkenes remains elusive. Furthermore, a method enabling the simultaneous access to two regioisomers in an enantioselective manner has not yet been devised. Herein, we present a regioswitchable and enantioselective alkene dialkylation via photoredox/nickel dual catalysis. This approach provides a unique technique for the modular and practical synthesis of optically pure natural and unnatural β- and γ-amino esters, cornerstones of chemistry and biology. This method utilizes readily available and abundant unactivated alkyl halides and protic C(sp3)–H bonds as coupling partners, demonstrating broad substrate applicability as well as excellent regio- and enantioselectivity. The key to the success lies in the ingenious utilization of the rate difference in the generation of alkyl radicals between alkyl iodides and alkyl bromides via halogen-atom transfer. Furthermore, the synthetic practicality of this regiodivergent protocol has been demonstrated in the enantioselective synthesis of pharmaceutically relevant molecules.
 
 </details>
 
@@ -416,20 +445,20 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Microscopic
-Understanding of Thermal Magnon Transport
-in Low-Damping Ferrimagnetic Thin Films
+### 1. Modulating
+Lipid Nanoparticles for Spleen Targeted
+RNA Delivery
 
-> **微观
-对低阻尼铁磁薄膜中
-微观理解**
+> **Modulating
+Lipid Nanoparticles for Spleen Targeted
+RNA Delivery**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Lerato Takana, Katya Mikhailova, Junwei Tong, Xiangcheng Liu et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/acs.nanolett.6c04522](https://doi.org/10.1021/acs.nanolett.6c04522) |
+| **作者** | Kseniia Vlasova, Noorjahan Aibani, Mrinmoy Sanyal, Marco Herrera et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/acs.nanolett.6c04231](https://doi.org/10.1021/acs.nanolett.6c04231) |
 
 **🔑 核心价值**：（暂无）
 
@@ -439,7 +468,7 @@ in Low-Damping Ferrimagnetic Thin Films
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Thermally generated magnons enable heat-driven spin transport in magnetic insulators, yet the relative importance of microscopic mechanisms governing their propagation remains incompletely understood. Here, we investigate thermal magnon transport in low-damping Li0.5Al1.0Fe1.5O4/Pt nanodevices by using a nonlocal spin Seebeck geometry that separates magnon transport from local thermoelectric effects. Thermal imaging establishes a detector region outside of the thermal healing length, enabling intrinsic nonlocal measurements. We find that thermal magnon transport is strongly suppressed by magnetic fields far above saturation and that thermal magnon transport decreases with increasing temperature despite an increasing magnon population. Brillouin light scattering reveals the key microscopic mechanism driving this effect: an increasing field reduces the group velocity of backward volume magnons, reducing the magnon spin diffusion length. Micromagnetic simulations reproduce this behavior only when temperature-dependent exchange stiffness is included. These results identify the magnon group velocity and exchange stiffness as parameters governing thermal magnon transport in ferrimagnetic thin films.
+                   Conventional lipid nanoparticles (LNPs) efficiently deliver RNA to the liver in preclinical models, but achieving clinically relevant delivery to other tissues remains a major challenge. Here we vary ionizable lipids and stabilizers along with optimizing formulation parameters for passive targeted delivery of circular RNA without permanently charged lipids. We generated a library of 216 LNP formulations and screened them in vitro in Jurkat cells and human primary T-cells. The lead candidates were explored for their efficacy in vivo via multiple routes of administration. Our results show that optimization of the lipid ratio decreases hepatic delivery while enhancing splenic accumulation. This improved tissue tropism to the spleen induces distinct transcriptomic remodeling in vivo compared with conventional SM-102 LNPs. These findings demonstrate that extrahepatic targeting of LNPs can be achieved without altering charge of the LNPs and further reveal that hepatic detargeting efficiency could be influenced by the immune status of the recipient.
 
 </details>
 
@@ -451,20 +480,20 @@ Abstract
 </details>
 
 ---
-### 2. Ultrafast Dissipative
-Localization of Electronic Energy
-in Au–Pt Superlattices
+### 2. Temperature-Dependent
+Relaxation Pathways in Perovskite
+BIC Exciton-Polariton Condensation
 
-> **超快耗散性
-电子能量的局域化
-超快耗散局域化**
+> **Temperature-Dependent
+Relaxation Pathways in Perovskite
+BIC Exciton-Polariton Condensation**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | C. Walz, M. Mattern, J.-E. Pudell, J. Jarecki et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/acs.nanolett.6c04771](https://doi.org/10.1021/acs.nanolett.6c04771) |
+| **作者** | Yuexing Xia, Xin Zeng, Tongcai Yuan, Yiyang Gong et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/acs.nanolett.6c04095](https://doi.org/10.1021/acs.nanolett.6c04095) |
 
 **🔑 核心价值**：（暂无）
 
@@ -474,7 +503,7 @@ in Au–Pt Superlattices
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Controlling the spatial distribution of absorbed optical energy is central to nanoscale photothermal chemistry, plasmonics, and the ultrafast control of materials. Here, we show that a metallic Au–Pt superlattice concentrates electronic energy in Pt within a few hundred femtoseconds, regardless of the initial energy distribution between the two constituents. Ultrafast X-ray diffraction follows this energy redistribution through the amplitude of a coherent 570 GHz superlattice phonon driven by the stress imbalance at the Au–Pt interfaces. Despite the nearly homogeneous absorption at 400 nm, the observed lattice motion is identical to that produced by 800 nm excitation, which is absorbed predominantly in Pt. This dissipation-driven localization of energy arises from the large electronic heat capacity of Pt and rapid electronic transport through the superlattice, providing a route to femtosecond control of nanoscale energy distributions.
+                   Exciton-polariton systems supported by bound states in the continuum (BICs) constitute an appealing platform for integrated on-chip quantum photonic devices, benefiting from their ultrahigh quality factors, enhanced light–matter coupling, and long-range spatial coherence. However, the lasing behaviors of BIC lasers under variable-temperature environments, particularly the microscopic relaxation pathways governing polariton condensate formation, remain ambiguous. Here we report a systematic investigation of temperature-driven condensation dynamics in perovskite BIC exciton-polaritons over 4–300 K, using steady-state and ultrafast spectroscopic characterizations. We identify three distinct temperature regimes governing polariton population relaxation: phonon-assisted scattering prevails above 226 K; a phonon bottleneck governs between 105 and 226 K originating from inhibited phonon-mediated relaxation; and exciton-reservoir-assisted population transfer dominates below 105 K, accompanied by anomalous line-width broadening of the polariton condensate. These results uncover the temperature-modulated relaxation physics of perovskite BIC exciton-polaritons and provide practical guidelines for optimizing polariton lasers and integrated quantum photonic hardware.
 
 </details>
 
@@ -486,20 +515,20 @@ Abstract
 </details>
 
 ---
-### 3. Mapping Coupled
-Lattice Disorders at the Nanoscale
-via Infrared Near-Field Spectroscopy
+### 3. Self-Assembling
+Peptide Materials for the Treatment
+of Infectious and Biofilm-Related Diseases
 
-> **通过红外近场光谱
-纳米尺度的晶格缺陷
-耦合晶格缺陷**
+> **Self-Assembling
+Peptide Materials for the Treatment
+of Infectious and Biofilm-Related Diseases**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Ying Liao, Rao Fu, Mengfei Xue, Wentao Song et al. |
-| **日期** | 2026-11-26 |
-| **DOI** | [10.1021/acs.nanolett.6c04040](https://doi.org/10.1021/acs.nanolett.6c04040) |
+| **作者** | Christian S. Carnero Canales, Miguel D’Agostino dos Santos, Subham Kumar Vishwakarma, Cesar Augusto Roque-Borda et al. |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1021/acs.nanolett.6c03464](https://doi.org/10.1021/acs.nanolett.6c03464) |
 
 **🔑 核心价值**：（暂无）
 
@@ -509,7 +538,7 @@ via Infrared Near-Field Spectroscopy
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Coupled lattice disorders critically limit the performance of wide-bandgap semiconductor devices, yet their direct and quantitative characterization remains challenging. Here, we present a noninvasive spectroscopic framework to resolve multiple lattice disorder parameters based on nanoscale Fourier transform infrared spectroscopy (nano-FTIR). By exploiting the sensitivity of infrared phonons to local lattice environments, this approach enables simultaneous mapping of compositional variation, point defects, phase segregation, and strain with ∼20-nm spatial resolution. In AlxGa1–xN, we directly visualize Al/Ga compositional variations within individual V-pits and detect SiGa point defects with a sensitivity approaching ∼30 dopant atoms. We further uncover a previously unresolved ∼350-nm-wide interfacial transition region at the AlN/AlxGa1–xN interface and quantify local tensile stress up to ∼6.3 GPa. By avoiding carrier diffusion and spatial averaging, this approach enables high-fidelity reconstruction of nanoscale lattice heterogeneity, establishing nano-FTIR as a general platform to guide epitaxial design and device optimization in semiconductor heterostructures.
+                   Antimicrobial peptides frequently lose efficacy in biofilms because heterogeneous extracellular matrixes restrict access to microbial cells and compromise peptide stability. Self-assembly can modify these constraints by controlling the physical state in which the peptides encounter pathogens. This review examines how molecular interactions and infection-associated signals govern supramolecular transitions and how these changes influence antimicrobial activity. A recurring challenge is balancing penetration into biofilms with sufficient retention and contact at microbial interfaces: structures that persist locally may struggle to reach deeply embedded cells, whereas more mobile assemblies may provide limited exposure. Yet, many reported improvements remain difficult to attribute specifically to self-assembly because peptide chemistry and formulation effects are not adequately controlled. Establishing clear relationships between the assembly state and biological function will require comparisons under infection-relevant conditions and should inform the design of peptide materials for persistent infections.
 
 </details>
 
@@ -525,7 +554,7 @@ Abstract
 
 ### 1. The haunting loveliness of boglands: Books in brief
 
-> **沼泽地的迷人魅力：简要书评**
+> **The haunting loveliness of boglands: Books in brief**
 
 | | |
 |---|---|
@@ -555,7 +584,7 @@ Nature, Published online: 27 November 2026;  doi:10.1038/d41586-026-03885-4 Andr
 ---
 ### 2. Brain area’s mysterious role in speech decoded at last
 
-> **大脑区域在言语中的神秘作用终于被揭示**
+> **Brain area’s mysterious role in speech decoded at last**
 
 | | |
 |---|---|
@@ -585,7 +614,7 @@ Nature, Published online: 27 November 2026;  doi:10.1038/d41586-026-03800-x Wern
 ---
 ### 3. Life-saving cancer drug pumped out by a plant
 
-> **工厂生产的救命抗癌药物**
+> **Life-saving cancer drug pumped out by a plant**
 
 | | |
 |---|---|
@@ -617,7 +646,7 @@ Nature, Published online: 27 November 2026;  doi:10.1038/d41586-026-03801-w In a
 
 ### 1. Magnetic proximity effect in nanoparticle–molecule hybrids enables room-temperature circularly polarized luminescence
 
-> **纳米颗粒–分子杂化物的磁性邻近效应实现了室温圆偏振发光**
+> **Magnetic proximity effect in nanoparticle–molecule hybrids enables room-temperature circularly polarized luminescence**
 
 | | |
 |---|---|
@@ -647,7 +676,7 @@ Nature Chemistry, Published online: 27 November 2026;  doi:10.1038/s41557-026-02
 ---
 ### 2. The power of O vacancies in electrocatalysis
 
-> **氧空位在电催化中的作用**
+> **The power of O vacancies in electrocatalysis**
 
 | | |
 |---|---|
@@ -677,7 +706,7 @@ Nature Chemistry, Published online: 26 November 2026;  doi:10.1038/s41557-026-02
 ---
 ### 3. Binuclear copper enzymes enable selective radical (pseudo)halogenation
 
-> **双核铜酶实现选择性自由基（假）卤化**
+> **Binuclear copper enzymes enable selective radical (pseudo)halogenation**
 
 | | |
 |---|---|
@@ -707,16 +736,16 @@ Nature Chemistry, Published online: 26 November 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Anyone can be the best depending on how structural variant callers are evaluated
+### 1. Engineering electrolyte ion solvation structures for next-generation batteries
 
-> **根据对结构变异检出器的评估方式，任何检出器都可能成为最佳检出器。**
+> **Engineering electrolyte ion solvation structures for next-generation batteries**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Luca Denti, Thomas Krannich, Tomas Vinar, Rayan Chikhi et al. |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1038/s41467-026-79601-7](https://doi.org/10.1038/s41467-026-79601-7) |
+| **作者** | Hongtao Sun |
+| **日期** | 2026-11-28 |
+| **DOI** | [10.1038/s41467-026-79910-x](https://doi.org/10.1038/s41467-026-79910-x) |
 
 **🔑 核心价值**：（暂无）
 
@@ -725,7 +754,7 @@ Nature Chemistry, Published online: 26 November 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-026-79601-7 An evaluation of long-read structural variant detection methods shows that reported performance can depend strongly on how they are evaluated, highlighting the need for more consistent benchmarking practices.
+Nature Communications, Published online: 28 November 2026;  doi:10.1038/s41467-026-79910-x Battery performance strongly depends on the solvation structures of mobile ions within electrolytes. Here, the author explores how engineering these structures can guide electrolyte design for fast charging, operation across a wide temperature range and high-voltage stability.
 
 </details>
 
@@ -737,16 +766,16 @@ Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Identification and functional characterization of bacterial bilirubin vinyl reductase across vertebrate gut microbiomes
+### 2. TransRBP unravels m 6 A-RBP interaction and reveals its disease implications
 
-> **脊椎动物肠道微生物组中细菌胆红素乙烯基还原酶的鉴定和功能表征**
+> **TransRBP unravels m 6 A-RBP interaction and reveals its disease implications**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Angela K. Jiang, Maggie R. Grant, Gabriela Arp, Keith Dufault-Thompson et al. |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1038/s41467-026-79675-3](https://doi.org/10.1038/s41467-026-79675-3) |
+| **作者** | Jianche Liu, Xinlu Zhu, Yao An, Yang Yin et al. |
+| **日期** | 2026-11-28 |
+| **DOI** | [10.1038/s41467-026-79776-z](https://doi.org/10.1038/s41467-026-79776-z) |
 
 **🔑 核心价值**：（暂无）
 
@@ -755,7 +784,7 @@ Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-026-79675-3 Here, the authors identify a gut bacterial enzyme, bilirubin vinyl reductase (BilV), showing it is complementary to bilirubin reductase (BilR) and required to reduce bilirubin into urobilinogen, an essential step in the heme degradation pathway.
+Nature Communications, Published online: 28 November 2026;  doi:10.1038/s41467-026-79776-z RNA-binding proteins and m6A modifications are key regulators of RNA fate, but their interplay remains poorly understood. Here, the authors develop TransRBP, a deep-learning framework that predicts m6A-dependent RBP binding and reveals how disease-associated variants can disrupt RNA regulation in disorders including Alzheimer’s disease and cardiomyopathy.
 
 </details>
 
@@ -767,16 +796,16 @@ Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Distinct SMARCAD1 domains enable R-loop binding and facilitate R-loop-associated conflict resolution at active replication forks
+### 3. A pervasive but uneven loss of global natural forests under multi-risk exposures
 
-> **不同的SMARCAD1结构域能够结合R-环，并促进活性复制叉处R-环相关的冲突消解**
+> **A pervasive but uneven loss of global natural forests under multi-risk exposures**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Sidrit Uruci, Nicole. M. Hoitsma, Diana van den Heuvel, Collin Bakker et al. |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1038/s41467-026-79364-1](https://doi.org/10.1038/s41467-026-79364-1) |
+| **作者** | Yansheng Li, Zheng Li, David L. Skole, Zhongbin B. Li et al. |
+| **日期** | 2026-11-28 |
+| **DOI** | [10.1038/s41467-026-79743-8](https://doi.org/10.1038/s41467-026-79743-8) |
 
 **🔑 核心价值**：（暂无）
 
@@ -785,7 +814,7 @@ Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-026-79364-1 During DNA replication stalled transcription and R-loops need to be removed to allow replication fork progression. Here the authors show that the chromatin remodeler SMARCAD1, which associates with active replication forks, resolves R-loops near nascent DNA to maintain fork stability.
+Nature Communications, Published online: 28 November 2026;  doi:10.1038/s41467-026-79743-8 Natural forests face diverse threats worldwide. Li et al. show that natural forest loss is widespread but uneven, with contrasting patterns across regions, forest structures and risk exposures.
 
 </details>
 
@@ -801,7 +830,7 @@ Nature Communications, Published online: 27 November 2026;  doi:10.1038/s41467-0
 
 ### 1. Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells
 
-> **锂离子的分子锁定可提高钙钛矿太阳能电池的效率和稳定性**
+> **Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells**
 
 | | |
 |---|---|
@@ -831,7 +860,7 @@ Nature Energy, Published online: 27 November 2026;  doi:10.1038/s41560-026-02173
 ---
 ### 2. Regulation of proton transference for stable and efficient reactive capture of CO 2  from air
 
-> **调控质子转移以实现从空气中稳定、高效地捕获反应性CO 2**
+> **Regulation of proton transference for stable and efficient reactive capture of CO 2  from air**
 
 | | |
 |---|---|
@@ -863,7 +892,7 @@ Nature Energy, Published online: 27 November 2026;  doi:10.1038/s41560-026-02158
 
 ### 1. Tunable diffusive memristor arrays for neuromorphic temporal computing
 
-> **用于神经形态时态计算的可调扩散忆阻器阵列**
+> **Tunable diffusive memristor arrays for neuromorphic temporal computing**
 
 | | |
 |---|---|
@@ -895,7 +924,7 @@ Nature Materials, Published online: 26 November 2026;  doi:10.1038/s41563-026-02
 
 ### 1. Supramolecular protein block copolymers encode presynaptic active-zone nanolattices
 
-> **超分子蛋白质嵌段共聚物编码突触前活性区纳米晶格**
+> **Supramolecular protein block copolymers encode presynaptic active-zone nanolattices**
 
 | | |
 |---|---|
@@ -925,7 +954,7 @@ Nature Nanotechnology, Published online: 27 November 2026;  doi:10.1038/s41565-0
 ---
 ### 2. Dual-cation solvation-tailored electrolyte solutions for low-temperature 48-V/30-Ah lithium-ion battery modules
 
-> **用于低温48 V/30 Ah锂离子电池模块的双阳离子溶剂化定制电解液溶液**
+> **Dual-cation solvation-tailored electrolyte solutions for low-temperature 48-V/30-Ah lithium-ion battery modules**
 
 | | |
 |---|---|
@@ -953,41 +982,11 @@ Nature Nanotechnology, Published online: 27 November 2026;  doi:10.1038/s41565-0
 </details>
 
 ---
-### 3. Integration of Mott neurons and spintronic memories for event-driven spiking neural networks
-
-> **莫特神经元和自旋电子存储器的集成，用于事件驱动的脉冲神经网络**
-
-| | |
-|---|---|
-| **期刊** | Nature Nanotechnology |
-| **作者** | Guanmin Li, Renata Lei, Ran Zhang, Simon Arnold et al. |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1038/s41565-026-02311-0](https://doi.org/10.1038/s41565-026-02311-0) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Nanotechnology, Published online: 25 November 2026;  doi:10.1038/s41565-026-02311-0 A hybrid compute-and-store core combining thermally coupled vanadium dioxide leaky integrate-and-fire neurons with domain-wall racetrack memory is presented. This architecture preserves temporal spike histories and achieves high recognition accuracy with low power consumption.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Physics
 
 ### 1. Chemical gradients turn bacterial aggregates inside out
 
-> **化学梯度使细菌聚集体由内而外翻转**
+> **Chemical gradients turn bacterial aggregates inside out**
 
 | | |
 |---|---|
@@ -1017,7 +1016,7 @@ Nature Physics, Published online: 27 November 2026;  doi:10.1038/s41567-026-0353
 ---
 ### 2. Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies
 
-> **差异性主动粘附和毛细管不稳定性驱动细菌菌落的整体翻转和扩散**
+> **Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies**
 
 | | |
 |---|---|
@@ -1045,71 +1044,13 @@ Nature Physics, Published online: 27 November 2026;  doi:10.1038/s41567-026-0353
 </details>
 
 ---
-### 3. Coherent manipulation of interacting electron qubits on solid neon
-
-> **对固体氖上相互作用的电子量子比特进行相干操纵**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | Xinhao Li, Yizhong Huang, Xu Han, Xianjing Zhou et al. |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1038/s41567-026-03529-4](https://doi.org/10.1038/s41567-026-03529-4) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 25 November 2026;  doi:10.1038/s41567-026-03529-4 Electrons on the surface of solid neon have been established as high-quality individual qubits. Now two-qubit gates have been demonstrated using the strong coupling between electrons confined in close proximity to each other.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Sustainability
 
-### 1. Ultrafast cellulose nanocrystal production from diverse lignocellulosic biomass
+*（当日无相关文章，以下为近期精选）*
 
-> **从多种木质纤维素生物质中超快速制备纳米晶纤维素**
+### 1. Superspreading droplets for scalable and green perovskite photovoltaics
 
-| | |
-|---|---|
-| **期刊** | Nature Sustainability |
-| **作者** | Wuming Fan, Wu Wei, Wenjing Wang, Shirong Sun et al. |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1038/s41893-026-01989-3](https://doi.org/10.1038/s41893-026-01989-3) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Sustainability, Published online: 25 November 2026;  doi:10.1038/s41893-026-01989-3 Producing cellulose nanocrystals conventionally involves hazardous chemicals, complex purification and high energy consumption. A recyclable hydrolytic quasi-solvent strategy now enables rapid production of cellulose nanocrystals from cellulose and untreated biomass with lower environmental impacts and costs.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Superspreading droplets for scalable and green perovskite photovoltaics
-
-> **用于可扩展和绿色钙钛矿光伏器件的超扩散液滴**
+> **Superspreading droplets for scalable and green perovskite photovoltaics**
 
 | | |
 |---|---|
@@ -1125,7 +1066,7 @@ Nature Sustainability, Published online: 25 November 2026;  doi:10.1038/s41893-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Sustainability, Published online: 25 November 2026;  doi:10.1038/s41893-026-01991-9 Scaling up the manufacturing of perovskite solar cells requires rapid, zero-waste film deposition. The authors design a universal ink that accelerates production 30-fold, achieving high efficiencies.
+（暂无）
 
 </details>
 
@@ -1141,7 +1082,7 @@ Nature Sustainability, Published online: 25 November 2026;  doi:10.1038/s41893-0
 
 ### 1. An amorphous electrocatalyst enables efficient and stable hydrogen production from seawater at 1 A cm −2  for over 9,000 h
 
-> **一种非晶态电催化剂能够在9,000小时以上以1 A cm −2 的电流密度从海水中高效稳定地制氢**
+> **An amorphous electrocatalyst enables efficient and stable hydrogen production from seawater at 1 A cm −2  for over 9,000 h**
 
 | | |
 |---|---|
@@ -1171,39 +1112,11 @@ Nature Synthesis, Published online: 27 November 2026;  doi:10.1038/s44160-026-01
 ---
 ## Nature Water
 
-### 1. Feasibility is not the only measure of value in water research
+*（当日无相关文章，以下为近期精选）*
 
-> **可行性并不是衡量水资源研究价值的唯一标准**
+### 1. Health impacts of urban water network upgrades from the PAASIM matched cohort trial in Beira, Mozambique
 
-| | |
-|---|---|
-| **期刊** | Nature Water |
-| **作者** | Prithvi Simha |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1038/s44221-026-00758-y](https://doi.org/10.1038/s44221-026-00758-y) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Water, Published online: 25 November 2026;  doi:10.1038/s44221-026-00758-y It is reasonable to ask how water research might matter in practice. It is less reasonable to expect every early-stage study to answer that question fully.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Health impacts of urban water network upgrades from the PAASIM matched cohort trial in Beira, Mozambique
-
-> **莫桑比克贝拉PAASIM匹配队列试验中城市供水管网升级对健康的影响**
+> **Health impacts of urban water network upgrades from the PAASIM matched cohort trial in Beira, Mozambique**
 
 | | |
 |---|---|
@@ -1219,7 +1132,8 @@ Nature Water, Published online: 25 November 2026;  doi:10.1038/s44221-026-00758-
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Water, Published online: 25 November 2026;  doi:10.1038/s44221-026-00756-0 Urban water infrastructure investments aim to reduce exposure to enteric pathogens and improve child health. Assessment of the effects of neighbourhood-level water infrastructure improvements in Beira, Mozambique, suggests that such improvements are associated with lower individual pathogen and co-infection prevalence, although they did not reduce diarrhoea, improve growth or affect child mortality.
+Abstract 
+                   We conducted a matched-control study to assess the impact of substantial improvements to the urban water system in Beira, Mozambique, on child health and enteric infections. The intervention reduced overall infection with individual pathogens by 10% and co-infection by 13%, especially among children with more than two pathogens. However, we found no impact of the intervention on infection with bacteria or protozoa as classes of pathogens, nor on diarrhoea, child growth or child mortality outcomes. We found no association between direct household water connections—independent of intervention status—on any outcomes. Our evidence points to potential impacts of the intervention on enteric pathogen infections, but estimates were imprecise. The impact of the intervention may have been limited by the lack of provision of continuous, reliable water supply and lack of safe water storage, leading to household contamination and infection from non-water-supply routes of exposure.
 
 </details>
 
@@ -1235,7 +1149,7 @@ Nature Water, Published online: 25 November 2026;  doi:10.1038/s44221-026-00756-
 
 ### 1. The absent-minded physicist who bested them all
 
-> **胜过所有人的心不在焉的物理学家**
+> **The absent-minded physicist who bested them all**
 
 | | |
 |---|---|
@@ -1265,7 +1179,7 @@ Science, Volume 394, Issue 6827, Page 945-945, November 2026.
 ---
 ### 2. The original researchers would like a word
 
-> **原始研究人员想说几句话**
+> **The original researchers would like a word**
 
 | | |
 |---|---|
@@ -1295,7 +1209,7 @@ Science, Volume 394, Issue 6827, Page 946-946, November 2026.
 ---
 ### 3. Priming of AGO2 by type I interferons balances inflammation and antiviral immunity
 
-> **I型干扰素对AGO2的启动作用平衡了炎症和抗病毒免疫**
+> **Priming of AGO2 by type I interferons balances inflammation and antiviral immunity**
 
 | | |
 |---|---|
@@ -1325,39 +1239,9 @@ Science, Volume 394, Issue 6827, November 2026.
 ---
 ## Science Advances
 
-### 1. Hybrid transverse thermoelectric conversion based on off-diagonal Peltier and Ettingshausen effects in a junction-less single material
+### 1. Heat flow in Mare Crisium: The first robotic measurement on the Moon
 
-> **基于无结单材料中非对角珀耳帖效应和埃廷斯豪森效应的混合横向热电转换**
-
-| | |
-|---|---|
-| **期刊** | Science Advances |
-| **作者** | Atsushi Takahagi, Yosuke Goto, Masayuki Murata, Hosei Nagano, Ken-ichi Uchida |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1126/sciadv.aei1834](https://doi.org/10.1126/sciadv.aei1834) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science Advances, Volume 12, Issue 48, November 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Heat flow in Mare Crisium: The first robotic measurement on the Moon
-
-> **危海的热流：月球上的首次机器人测量**
+> **Heat flow in Mare Crisium: The first robotic measurement on the Moon**
 
 | | |
 |---|---|
@@ -1385,16 +1269,46 @@ Science Advances, Volume 12, Issue 48, November 2026.
 </details>
 
 ---
-### 3. Rapid intensification of summer convective precipitation in New England
+### 2. Cardioprotective effects of AMPK activation in H1N1 influenza virus infection
 
-> **新英格兰夏季对流降水的快速增强**
+> **Cardioprotective effects of AMPK activation in H1N1 influenza virus infection**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Jared M. Kodero and Jung-Eun Lee |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1126/sciadv.aea9008](https://doi.org/10.1126/sciadv.aea9008) |
+| **作者** | Steve Leumi, Matthew McFadden, Naresh Kumar, Sameer Salam Matoo, Jack Roettger, Samuel Speaks, Benjamin Liu, Shreenath Mohan, Brendan Reznik, Jana M. Cable, Parker J. Denz, Mona El Refaey, Murugesan V. S. Rajaram, Adriana Forero, Jacob S. Yount |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1126/sciadv.aec3205](https://doi.org/10.1126/sciadv.aec3205) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Science Advances, Volume 12, Issue 48, November 2026.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Hyperactive alternative RNA splicing facilitates immune escape in small cell lung cancer
+
+> **Hyperactive alternative RNA splicing facilitates immune escape in small cell lung cancer**
+
+| | |
+|---|---|
+| **期刊** | Science Advances |
+| **作者** | Manli Wang, Xiangmeng Luo, Yucui Shang, Jiabo Zhang, Xuelan Chen, Liting You, Xiangyu Pan, Jiewei Liu, Jingyao Chen, Chengjian Zhao, Yu Liu, Chong Chen, Feifei Na |
+| **日期** | 2026-11-27 |
+| **DOI** | [10.1126/sciadv.aec9816](https://doi.org/10.1126/sciadv.aec9816) |
 
 **🔑 核心价值**：（暂无）
 
