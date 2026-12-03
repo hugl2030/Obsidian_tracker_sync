@@ -1,10 +1,10 @@
 ---
-date: 2026-12-01
+date: 2026-12-02
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-01
+# 📰 期刊每日速递 · 2026-12-02
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
@@ -17,7 +17,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 
 ### 1. Gas Diffusion Electrode Microstructure-Flow-Field Coupling Governs Selectivity and Performance in Zero-Gap CO2 Electrolyzers
 
-> **气体扩散电极微观结构-流场耦合决定了零间隙CO2电解槽的选择性和性能**
+> **气体扩散电极微观结构-流场耦合决定零间隙CO2电解槽的选择性和性能**
 
 | | |
 |---|---|
@@ -79,64 +79,31 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Adaptive Crystallographic Plasticity in Ag2Se
+### 1. Reconciling Efficiency and Mechanical Robustness in Organic Solar Cells via a Multiple Strain‐Energy Dissipation Acceptor
 
-> **Ag2Se中的自适应晶体塑性**
-
-| | |
-|---|---|
-| **期刊** | Advanced Materials |
-| **作者** | Jianan Lyu, 
-Bozhao Wu, 
-Dongwang Yang, 
-Anan Guo, 
-Xiangsheng Hu, 
-Qi Liang, 
-Ze Liu, 
-Yonggao Yan, 
-Jinsong Wu, 
-Qingjie Zhang, 
-Xinfeng Tang |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1002/adma.75964](https://doi.org/10.1002/adma.75964) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Advanced Materials, EarlyView.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Janus Double–Cone Evaporator With Triphase Interface Engineering for Solar–Driven Purification of Complex Oily Seawater
-
-> **具有三相界面工程的Janus双锥蒸发器，用于太阳能驱动的复杂含油海水净化**
+> **通过多应变能耗散受体在有机太阳能电池中实现效率与机械稳健性的协调**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Bingfeng Li, 
-Limei Dong, 
-Wanrong Xu, 
-Zhining Wang, 
-Dafan Chen, 
+| **作者** | Xuanqing Cao, 
+Shizhao Liu, 
+Lingya Sun, 
+Wentao Zou, 
+Shengwei Shen, 
+Fan Feng, 
 Wenjun Zhang, 
-Lisha Wang, 
-Mutai Bao, 
-Yiming Li |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1002/adma.75908](https://doi.org/10.1002/adma.75908) |
+Xiaoya Zeng, 
+Xunchang Wang, 
+Huajun Xu, 
+Yuanyuan Kan, 
+Guangye Zhang, 
+Wenchao Huang, 
+Renqiang Yang, 
+Yanna Sun, 
+Ke Gao |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1002/adma.75953](https://doi.org/10.1002/adma.75953) |
 
 **🔑 核心价值**：（暂无）
 
@@ -157,32 +124,61 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Boundary‐Guided Interlayer‐Transgressive Electrodeposition for Stabilizing Interphases in All‐Solid‐State Lithium Batteries
+### 2. Adaptive Surface‐Charge Engineering of Polymeric Micelles for Systemic Delivery and Multimodal Therapy of Biofilm‐Associated Infections
 
-> **用于稳定全固态锂电池界面相的界面引导型层间跨越电沉积**
+> **用于全身递送和生物膜相关感染多模式治疗的聚合物胶束自适应表面电荷工程**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Xinxin Zhang, 
-Hailong Yu, 
-Guanjun Cen, 
-Jiaxun Yang, 
-Rui Liu, 
-Liubin Ben, 
-Qiangfu Sun, 
-Ronghan Qiao, 
-Junfeng Hao, 
-Bowen Zheng, 
-Mengyu Tian, 
-Changyang Liu, 
-Yuhao Gu, 
-Wenbing Zhu, 
-Huican Mao, 
-Heng Zhang, 
-Xuejie Huang |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1002/adma.75885](https://doi.org/10.1002/adma.75885) |
+| **作者** | Liang Tian, 
+Ruyue Li, 
+Bo Liu, 
+Shuyi Lv, 
+Minghui Xiao, 
+Qinyang Zheng, 
+Hualong Li, 
+Siwei Huang, 
+Linqi Shi, 
+Chunlei Zhu |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1002/adma.75864](https://doi.org/10.1002/adma.75864) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Advanced Materials, EarlyView.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Nanocluster Glass‐Nylon Composite Scintillating Fiber for Dynamic High‐Fidelity Conformal X‐Ray Visualization
+
+> **用于动态高保真适形X射线可视化的纳米团簇玻璃-尼龙复合闪烁纤维**
+
+| | |
+|---|---|
+| **期刊** | Advanced Materials |
+| **作者** | Daria E. Belikova, 
+Bedil M. Saidzhonov, 
+Bashir E. Hasanov, 
+Naganatha Patil, 
+Nikos Hadjichristidis, 
+Osman M. Bakr, 
+Mehmet Bayindir |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1002/adma.75941](https://doi.org/10.1002/adma.75941) |
 
 **🔑 核心价值**：（暂无）
 
@@ -205,26 +201,25 @@ Advanced Materials, EarlyView.
 ---
 ## Angewandte Chemie
 
-### 1. Enhancing Reaction Kinetics and Structural Control in N‐Carboxyanhydride (NCA) Polypeptide Synthesis by Structurally Tuned Azamacrocyclic Ligands
+### 1. Coordination‐Driven Interfacial Covalency Enables High‐Loading In2O3 for Durable CO2‐to‐Methanol Catalysis
 
-> **通过结构调谐的氮杂大环配体增强N-羧基酸酐（NCA）多肽合成的反应动力学和结构控制**
+> **配位驱动的界面共价性实现高负载In2O3的持久CO2-to-甲醇催化**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Paulina Maksym, 
-Adam Gorczynski, 
-Robert D. Murphy, 
-Gianluca Bartolini Torres, 
-Roksana Wygoda, 
-Karol Garbaczewski, 
-Giuseppe Forte, 
-Giuseppe Consiglio, 
-Yixuan Chen, 
-Sébastien Perrier, 
-Andreas Heise |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1002/anie.1221444](https://doi.org/10.1002/anie.1221444) |
+| **作者** | Yuxin Wang, 
+Kaizhi Wang, 
+Yao Du, 
+Mugeng Chen, 
+Ting Yang, 
+Heyong He, 
+Zhibiao Hu, 
+Yongmei Liu, 
+Heng Zheng, 
+Yong Cao |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1002/anie.7904346](https://doi.org/10.1002/anie.7904346) |
 
 **🔑 核心价值**：（暂无）
 
@@ -233,7 +228,7 @@ Andreas Heise |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, Volume 65, Issue 49, 1 December 2026.
+Angewandte Chemie International Edition, EarlyView.
 
 </details>
 
@@ -245,19 +240,21 @@ Angewandte Chemie International Edition, Volume 65, Issue 49, 1 December 2026.
 </details>
 
 ---
-### 2. Chemical Inhibition of Pyocyanin Biosynthesis Attenuates Virulence of Pseudomonas aeruginosa
+### 2. Globally Aromatic 10‐Boratetraoxacorroles: Boron‐Doped Macrocyclic Chromophores With Intense Red‐to‐Near‐Infrared Emission
 
-> **化学抑制铜绿假单胞菌色素生物合成可减弱其毒力**
+> **全局芳香10-硼四氧杂咯：具有强红色至近红外发射的掺硼大环发色团**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Wei Ding, 
-Sebastian R. Borgert, 
-Wulf Blankenfeldt, 
-Stephan A. Sieber |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1002/anie.1294720](https://doi.org/10.1002/anie.1294720) |
+| **作者** | Jonas Fehler, 
+Lukas Swoboda, 
+Suman Dolai, 
+Alexandra Friedrich, 
+Vivien Schütz, 
+Holger Helten |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1002/anie.9305962](https://doi.org/10.1002/anie.9305962) |
 
 **🔑 核心价值**：（暂无）
 
@@ -266,7 +263,7 @@ Stephan A. Sieber |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, Volume 65, Issue 49, 1 December 2026.
+Angewandte Chemie International Edition, EarlyView.
 
 </details>
 
@@ -278,22 +275,25 @@ Angewandte Chemie International Edition, Volume 65, Issue 49, 1 December 2026.
 </details>
 
 ---
-### 3. Programmable Budding and Fission of Janus Polymersomes for Tunable Cargo Release
+### 3. Efficient Catenane Syntheses by Statistical Amplification of Threading
 
-> **用于可调控载体释放的Janus聚合物囊泡的可编程出芽和裂变**
+> **通过穿插的统计放大实现高效的链环合成**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Chloé Manseau, 
-Éloïse Equy, 
-Prakriti Patnaik, 
-Angela Mutschler, 
-Emmanuel Ibarboure, 
-Timothy P. Lodge, 
-Sébastien Lecommandoux |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1002/anie.2878800](https://doi.org/10.1002/anie.2878800) |
+| **作者** | Sota Amano, 
+Chihiro Nakai, 
+Naoki Watanabe, 
+Sumireko Sasaki, 
+Naoyuki Hisano, 
+Takeharu Haino, 
+Taiji Nakamura, 
+Hiroaki Imoto, 
+Kensuke Naka, 
+Takahiro Iwamoto |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1002/anie-26-24876](https://doi.org/10.1002/anie-26-24876) |
 
 **🔑 核心价值**：（暂无）
 
@@ -302,7 +302,7 @@ Sébastien Lecommandoux |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, Volume 65, Issue 49, 1 December 2026.
+Angewandte Chemie International Edition, EarlyView.
 
 </details>
 
@@ -316,22 +316,22 @@ Angewandte Chemie International Edition, Volume 65, Issue 49, 1 December 2026.
 ---
 ## JACS
 
-### 1. Metabolically-Selective
-Super-Resolution Imaging Reveals
-Bacterial Capsular Polysaccharide Dynamics During Antimicrobial Tolerance-To-Resistance
-Evolution
+### 1. Regioselective Thianthrenation
+of Electron-Deficient
+Alkenes Enables Divergent Synthesis via Cooperatively Activated Alkenyl
+Thianthrenium Salts
 
-> **代谢选择性
-超分辨率成像揭示
-抗微生物耐受性-耐药性演变过程中的细菌荚膜多糖动力学
-演变过程**
+> **缺电子烯烃的区域选择性噻蒽化
+使通过协同活化的烯基
+通过协同活化的烯基实现分叉合成
+实现分化合成**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Hui-Qi Gan, Xi-Le Hu, Wen-Zhen Gui, Jonathan L. Sessler et al. |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1021/jacs.6c17854](https://doi.org/10.1021/jacs.6c17854) |
+| **作者** | Nagarjun R. Mallampudi, Yusif I. Gyasi, Gopal R. Ramidi, Veerabhadra R. Vulupala et al. |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1021/jacs.6c19043](https://doi.org/10.1021/jacs.6c19043) |
 
 **🔑 核心价值**：（暂无）
 
@@ -341,7 +341,7 @@ Evolution
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Antimicrobial tolerance (AMT) is a key mechanism by which bacteria survive antibiotic treatment. Long-term AMT can result in the emergence of populations with antimicrobial resistance (AMR). However, chemical tools for the in situ monitoring of AMT-mediated bacterial dynamics are all but unknown. Here, we develop a new super-resolution metabolic imaging strategy for the target-selective imaging of capsular polysaccharides (CPS; the outmost glycan layer surrounding pathogenic bacteria) during the AMT-to-AMR evolution of Escherichia coli (E. coli). Using stochastic optical reconstruction microscopy, we visualize accentuated CPS biosynthesis and outer-membrane localization in situ under the stress of antibiotics. Specifically, we observe a gradually thickened bacterial CPS layer from AMT to AMR, with the latter phenotype (AMR) exhibiting significantly attenuated phagocytosis by macrophages. Using RNA sequencing, we identify upregulated sugar-transport and copper ion-detoxification pathways associated with bacterial AMR, as well as evidence that copper ions enhance the susceptibility of E. coli to antibiotics.
+                   Thianthrenation has emerged as a versatile approach for alkene functionalization, but electron-deficient alkenes have remained underexplored. Their reduced electron density is expected to disfavor an inverse-electron-demand hetero-Diels–Alder cycloaddition with thianthrene dication, while achieving regiocontrol with unsymmetrical internal alkenes remains challenging. Here, we report highly regioselective thianthrenation of electron-deficient alkenes that establishes a new class of cooperatively activated alkenyl thianthrenium salts. The electron-withdrawing group plays two interconnected roles: directing an unusual, external-base-free, regioselective deprotonation of initially formed dicationic intermediates, and subsequently cooperating with the thianthrenium moiety to enhance electrophilicity and stabilize sulfonium ylides generated upon nucleophilic addition. This dual function connects electronic regiocontrol with distinct reaction pathways not readily accessible to conventional alkenyl thianthrenium salts. Under basic conditions, ylide stabilization by the neighboring electron-withdrawing group suppresses the previously dominant elimination pathway and enables metal-free cascade cyclopropanation, forming three new chemical bonds and two contiguous quaternary stereocenters with excellent diastereoselectivity. Enhanced alkene electrophilicity enables external-base-free hydrofunctionalization with diverse azoles and weak nucleophiles. Complementary annulation and diamination further broaden the synthetic scope, notably providing rapid access to cationic fluorescent pyridinium salts. Products retaining the thianthrenium group undergo substitution, cyclization, and radical functionalization, offering additional opportunities for modular diversification. This work establishes a functional-group-guided strategy that couples electronic regiocontrol with cooperative activation, transforming underexplored electron-deficient alkenes into versatile alkenyl thianthrenium intermediates for the divergent synthesis of structurally diverse, densely functionalized molecules.
 
 </details>
 
@@ -353,20 +353,20 @@ Abstract
 </details>
 
 ---
-### 2. Guest-Responsive Local
-Structural Flexibility Drives
-CO2/CH4 Adsorption Selectivity in SIFSIX-3-Zn
+### 2. Redox-Active Ligands
+Enable Fast Electrocatalytic
+Reductive Proton-Coupled Electron Transfer
 
-> **对客体有响应的局部
-结构灵活性驱动
-SIFSIX-3-Zn中的CO2/CH4吸附选择性**
+> **氧化还原活性配体
+实现快速电催化
+还原性质子耦合电子转移**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Takuya Kurihara, Kazuki Narita, Yuta Hori, Yusuke Nishiyama et al. |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1021/jacs.6c11531](https://doi.org/10.1021/jacs.6c11531) |
+| **作者** | Simon C. B. Suhr, Dana M. Feldman, Matthew J. Bird, David C. Grills et al. |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1021/jacs.6c15967](https://doi.org/10.1021/jacs.6c15967) |
 
 **🔑 核心价值**：（暂无）
 
@@ -376,7 +376,7 @@ SIFSIX-3-Zn中的CO2/CH4吸附选择性**
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Efficient separation of CO2 from flue gas and natural gas streams is essential for greenhouse gas mitigation and clean energy deployment. Advancing materials design for this purpose requires a molecular-level understanding of the mechanisms governing selectivity and separation efficiency. In this study, we elucidate the origin of the high CO2/CH4 adsorption selectivity of an ultramicroporous metal–organic framework (MOF). Combined analyses using solid-state nuclear magnetic resonance (NMR), powder X-ray diffraction, and density functional theory calculations revealed that CO2 adsorption induces slight framework contraction due to the local flexibility of the coordination structure. This contraction reduces the pore diameter from 3.84 to 3.78 Å, which suppresses the incorporation of CH4 (kinetic diameter: 3.80 Å) and thereby enhances the adsorption selectivity for CO2 (3.30 Å). Furthermore, an ex situ solid-state NMR approach was applied to track the competitive adsorption process under CO2/CH4 mixed-gas conditions. Both CO2 and CH4 are coadsorbed within the pores during the first few minutes of adsorption. Subsequently, over approximately 1 h, CO2 uptake proceeds progressively while CH4 is displaced, yielding high CO2 selectivity. This study provides the first time-tracking NMR observation of the CO2/CH4 competitive adsorption process toward equilibrium in a MOF and reveals that guest-responsive local flexibility within a rigid ultramicroporous framework is central to the emergence of high CO2/CH4 selectivity.
+                   Reductive electrocatalytic proton-coupled electron transfer (ePCET) forms weak X–H bonds for energy-storing reactions and synthetically useful reductions. However, only one class of molecular mediators for ePCET forming X–H bonds weaker than 50 kcal mol–1 has been reported. Here, we show that chromium-terpyridine complexes form a new class of modular mediators for rapid ePCET to substrates at minimal overpotential. The rates for electrocatalytic reduction of aryl ketones and fumarates, which leads to the formation of weak O–H and C–H bonds, are much faster than those in the previous system, and PCET to aryl imines is achieved at lower overpotential. A key part of the new mediator design is a redox-active terpyridine ligand, which can undergo redox to form a ligand radical anion while the chromium(III) scaffold is redox-inert. Overall, the new mediator design here is notable for fast ePCET rates, modular design, and easy synthesis.
 
 </details>
 
@@ -388,22 +388,22 @@ Abstract
 </details>
 
 ---
-### 3. Silver Triple-Walled
-Nanoframes with Multiple Face-to-Face
-Nanogaps for Surface-Enhanced Raman Scattering Based Lateral Flow
-Assay
+### 3. Charge-Driven One-Step
+Integration of 4D DLP Printing
+with Nano-Coacervate Reservoirs for Customizable, Autonomous Logic-Gated,
+Full-Lifecycle Platform
 
-> **银三壁
-具有多个面对面纳米间隙的
-用于基于表面增强拉曼散射的侧向流动
-检测**
+> **电荷驱动的一步法
+4D DLP打印与
+与纳米凝聚态储液器集成，实现可定制、自主逻辑门控、
+全生命周期平台**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Sungbeen Park, Hyobin Lee, Dahee Han, Qiang Zhao et al. |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1021/jacs.6c04780](https://doi.org/10.1021/jacs.6c04780) |
+| **作者** | Yi Hou, Pan Liao, Hao Wang, Cong Fu et al. |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1021/jacs.6c18359](https://doi.org/10.1021/jacs.6c18359) |
 
 **🔑 核心价值**：（暂无）
 
@@ -413,7 +413,7 @@ Assay
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   In this study, we present a silver (Ag) triple-walled nanoframe (TWNF) architecture comprising three hierarchically nested metallic nanoframes within a single nanoparticle. The deterministic three-layer configuration generates a sequentially interconnected network of precisely aligned face-to-face nanogaps, establishing multiple vertically stacked plasmonic cavities within one unified framework. The presence of three concentric metallic layers enables higher-order collective multiframe plasmon hybridization, in which inner, intermediate, and outer frames participate simultaneously in collective mode formation. This three-frame collective coupling produces stepwise electromagnetic field propagation across the entire nanostructure, giving rise to spatially extended and phase-correlated hot spots that cannot emerge from pairwise gap interactions alone. As a result, electromagnetic enhancement is redistributed throughout all internal interfaces rather than being confined to a single interframe region, leading to stronger and more uniform surface-enhanced Raman scattering (SERS) performance. The practical utility of Ag TWNFs is demonstrated through integration into a SERS-based lateral flow assay (LFA) platform, enabling ultrasensitive detection of low-abundance analytes and overcoming the sensitivity limitations of conventional colorimetric LFA systems. Ag TWNFs thus represent a scalable nanoplatform that advances multilayer plasmonic field engineering toward real-world diagnostic applications.
+                   Customizable, autonomous logic-gated platforms executing full-lifecycle tasks hold great potential for personalized, intervention-free precision medicine. Herein, we report solid-state, ion-responsive nanocoacervates stabilized by a triethylamine-mediated mechanism, yielding a reversible rigid Si–O–Si network and suppressing electrostatic overcomplexation. Leveraging this, we develop a scalable, charge-driven, spontaneous one-step/one-pot layer-by-layer (SOP-LbL) assembly for integrating multiplexed-cargo-loaded nanocoacervates with 4D DLP printing. The resulting “deploy-and-forget” devices autonomously execute full-lifecycle cascading tasks via endogenous physiological signals through a logic-gating framework: (1) Structural logic: mono/difunctional monomer ratio tuning yields tissue-mimetic modulus (17.3 MPa) and near-body-temperature Tg (22.3 °C) for body-temperature-triggered deformation and confined-lumen self-support; (2) Chemical logic: phosphate-functionalized devices enable SOP-LbL assembly of conformal, interlayer-diffusion-free nanocoacervate coatings for spatiotemporally programmable multiplexed-cargo release via ion-triggered disassembly and water-triggered Si–O–Si depolymerization; (3) Biological logic: enzyme-triggered degradation ensures safe clearance postdeployment. This scalable paradigm establishes an open-ended platform to customize personalized, autonomous logic-gated materials with potential multiscenario versatility.
 
 </details>
 
@@ -427,24 +427,20 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Mapping Nanoscale
-Phase Evolution of VO2 with
-                     in Situ 
-                    Strain
-in the S/TEM
+### 1. Terahertz Field-Induced
+Destabilization of Ca2+ Coordination Suppresses Ca2+–α-Synuclein
+Binding
 
-> **纳米级
-VO2的相演化
-                     原位 
-                    应变
-相演化**
+> **太赫兹场诱导的
+Ca2+配位的失稳抑制Ca2+–α-突触核蛋白
+结合**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Amanda Arteaga, Lin Tian, Christoph Flathmann, G. M. Ferguson et al. |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1021/acs.nanolett.6c04200](https://doi.org/10.1021/acs.nanolett.6c04200) |
+| **作者** | Anqi Wang, Peng Chen, Shiyu Gu, Qiushi Wang et al. |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1021/acs.nanolett.6c05498](https://doi.org/10.1021/acs.nanolett.6c05498) |
 
 **🔑 核心价值**：（暂无）
 
@@ -454,7 +450,7 @@ VO2的相演化
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Strain is a powerful route to tune quantum materials by controlling coupled lattice and electronic degrees of freedom. Scanning transmission electron microscopy (STEM) can quantitatively measure local atomic structure and lattice strain with high spatial resolution. We utilize a microelectromechanical system to apply uniaxial tension and heating to VO2, a correlated electron material with a metal–insulator transition, enabling in situ nanoscale investigation of structural phase transitions. We observe elastic monoclinic twin domains, strain-induced reduction of the monoclinic M1–rutile transition temperature by ∼20 °C and stabilization of the monoclinic M2 phase at room temperature with few-percent tensile strains along the rutile cR axis. Tracking individual domains and local lattice spacings across several measurements, we construct a comprehensive strain–temperature phase diagram. This work demonstrates in situ strain control in the STEM as a powerful approach for mapping nanoscale strain-driven structural phase transitions in quantum materials.
+                   Binding of excess Ca2+ to α-synuclein promotes its pathological aggregation associated with Parkinson’s disease and related synucleinopathies. Disrupting Ca2+–α-syn binding therefore offers a promising strategy for suppressing ion-mediated α-syn aggregation. Here, we uncover a frequency-selective, THz-driven ion-coordination destabilization mechanism. Specifically, a 10.4 THz field selectively regulates the nonbonded vibrations between bound Ca2+ and carboxylate oxygen, increasing the Ca2+–O separation by approximately 0.1–0.3 Å. This nanoscale displacement markedly destabilizes the Ca2+-centered oxygen coordination cage, attenuates local electrostatic confinement, and facilitates the transition of Ca2+ from protein-coordinated states to solvent-exposed and fully dissociated states. This destabilization is reflected in the shortened Ca2+ binding time on α-syn, indicating weakened Ca2+–α-syn binding. These findings suggest a THz-based physical route for weakening ion–protein interactions, with potential implications for mitigating ion-mediated protein misfolding and aggregation.
 
 </details>
 
@@ -466,20 +462,22 @@ Abstract
 </details>
 
 ---
-### 2. Planar Reflective
-Gratings Enabled by Spatially Resolved
-Doping of Indium-Tin-Oxide Thin Films
+### 2. Enzyme-Mimetic
+Construction of Spatially Oriented
+Proton-Coupled Electron Transfer Process for Promoting Hydrogen Peroxide
+Production
 
-> **平面反射
-通过空间分辨掺杂
-平面反射光栅**
+> **酶模拟
+构建空间定向的
+质子耦合电子转移过程以促进过氧化氢
+生产**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Jared Sisler, Komron J. Shayegan, Harry A. Atwater |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1021/acs.nanolett.6c02572](https://doi.org/10.1021/acs.nanolett.6c02572) |
+| **作者** | Long Chen, Lan Ran, Wenzhang Li, Luyao Ding et al. |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1021/acs.nanolett.6c04051](https://doi.org/10.1021/acs.nanolett.6c04051) |
 
 **🔑 核心价值**：（暂无）
 
@@ -489,7 +487,7 @@ Doping of Indium-Tin-Oxide Thin Films
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Indium-tin-oxide (ITO) is ubiquitous in consumer products and optics research due to its desirable properties such as large optical nonlinearity, ultrafast response time, and epsilon-near-zero crossing-point. It is often integrated with nanostructured resonators or etched, both of which can alter its electronic and optical properties. Here, we present a process for defining lateral doping gradients within a planar thin film of ITO to create optical resonances. Our process selectively dopes regions of ITO via patterning a low-quality oxide layer on top of ITO, annealing at a low temperature (150 °C), then oxide removal. Using this process, we fabricate reflective gratings of varying periodicity and demonstrate diffractively coupled guided modes in unpatterned ITO films. The measured mode dispersions of the periodically doped ITO thin films agree well with simulation. This work paves the way for ITO film integration in more complex photonic devices such as on-chip modulators and free-space metasurfaces.
+                   Proton-coupled electron transfer plays a decisive role in governing reaction selectivity in electrocatalysis, yet spatial control over proton coupling remains largely inaccessible in heterogeneous systems. In two-electron oxygen reduction (2e– ORR) for hydrogen peroxide (H2O2) synthesis, proton attack orientation on *OOH determines the reaction pathway. Herein, we report a polymer-enabled strategy to realize spatially oriented PCET via an enzyme-mimetic microenvironment. By integrating polyaniline as a proton manipulator around the exemplified cobalt–nitrogen–carbon single-atom catalyst, directional hydrogen-bond interactions are established that reorganize interfacial proton dynamics and guide protons preferentially toward the front-end oxygen of *OOH. This ordered proton coupling selectively promotes 2e– ORR, delivering a 1.95-fold enhancement in H2O2 selectivity up to 94.6 ± 1.2% and a H2O2 production rate of 5134.2 mmol gcat–1 h–1 in a flow cell. This work provides new insights into the design of a spatially oriented PCET process through enzyme-mimetic microenvironment engineering for H2O2 production.
 
 </details>
 
@@ -501,20 +499,16 @@ Abstract
 </details>
 
 ---
-### 3. Dynamically
-Enhanced Electron/Ion Kinetics in a Polyanion
-Cathode through Deep-Level Engineering and Oxygen Polarization
+### 3. Issue Publication Information
 
-> **通过深能级工程和氧极化
-通过深能级工程和氧极化
-阴极中的电子/离子动力学**
+> **期刊出版信息**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Huanyi Liao, Cong Liu, Hongen Fan, Zhongxi Li et al. |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1021/acs.nanolett.6c04650](https://doi.org/10.1021/acs.nanolett.6c04650) |
+| **作者** | N/A |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1021/nlv026i047_2163498](https://doi.org/10.1021/nlv026i047_2163498) |
 
 **🔑 核心价值**：（暂无）
 
@@ -523,8 +517,7 @@ Cathode through Deep-Level Engineering and Oxygen Polarization
 <details>
 <summary>📄 英文摘要</summary>
 
-Abstract 
-                   Polyanionic cathodes are severely limited by their intrinsically sluggish reaction kinetics, hindering their high-power applications in sodium-ion batteries. Conventional static doping engineering typically regards intra-band-gap “deep levels” as detrimental carrier traps and usually avoids them. Breaking this paradigm, here we propose a dynamic deep-level engineering strategy that activates deep levels as highly efficient charge transport hubs. Dynamic tests and theoretical analyses reveal that precise Nb5+ substitution in the Na4Fe3(PO4)2P2O7 framework constructs a deep localized state. During charge/discharge, Nb-induced in-gap states may facilitate short-range electron transfer through a proposed “dynamic springboard” mechanism, while the polarization of neighboring oxygen favors Na+ migration. Driven by this dual-accelerated electron/ion kinetics mechanism, the optimized NFPP-Nb cathode delivers exceptional energy and power density at an extreme rate of 50 C, and sustains robust sodium storage at a low temperature of −20 °C.
+（暂无）
 
 </details>
 
@@ -538,16 +531,16 @@ Abstract
 ---
 ## Nature
 
-### 1. Corrections to the scientific record need to be meaningful and timely, but not rushed
+### 1. Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
 
-> **对科学记录的更正需要有意义且及时，但不能仓促行事**
+> **关注的社论表达：脯氨酰异构酶Pin1揭示了在基因毒性损伤后控制p53功能的机制**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | N/A |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1038/d41586-026-03892-5](https://doi.org/10.1038/d41586-026-03892-5) |
+| **作者** | Paola Zacchi, Monica Gostissa, Takafumi Uchida, Clio Salvagno et al. |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41586-026-11476-6](https://doi.org/10.1038/s41586-026-11476-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -556,7 +549,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 02 December 2026;  doi:10.1038/d41586-026-03892-5 A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institutions, too.
+Nature, Published online: 03 December 2026;  doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
 
 </details>
 
@@ -568,16 +561,16 @@ Nature, Published online: 02 December 2026;  doi:10.1038/d41586-026-03892-5 A hi
 </details>
 
 ---
-### 2. Preprints are surging: how will science deal with the deluge?
+### 2. Photochemical isomerization of alkyl pyridines
 
-> **预印本数量激增：科学界将如何应对这一洪流？**
+> **烷基吡啶的光化学异构化**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Holly Else |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1038/d41586-026-03881-8](https://doi.org/10.1038/d41586-026-03881-8) |
+| **作者** | Colin C. Regli, Camille Pinard, Enrique Arpa, Joyce A. A. Grimm et al. |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41586-026-11500-9](https://doi.org/10.1038/s41586-026-11500-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -586,7 +579,7 @@ Nature, Published online: 02 December 2026;  doi:10.1038/d41586-026-03892-5 A hi
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 02 December 2026;  doi:10.1038/d41586-026-03881-8 Some researchers argue that unreviewed manuscripts posted online are the future of science.
+Nature, Published online: 03 December 2026;  doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines
 
 </details>
 
@@ -598,16 +591,16 @@ Nature, Published online: 02 December 2026;  doi:10.1038/d41586-026-03881-8 Some
 </details>
 
 ---
-### 3. Protected areas must take future ecosystem change into account
+### 3. Meet the moth with a magnificent moustache — November’s best science images
 
-> **保护区必须考虑到未来的生态系统变化**
+> **认识一下长着漂亮胡须的飞蛾——11月份最佳科学图片**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Yitong Han, Yanhao Wang, Xilin She, Lianzhen Li |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1038/d41586-026-03909-z](https://doi.org/10.1038/d41586-026-03909-z) |
+| **作者** | Miryam Naddaf |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/d41586-026-03794-6](https://doi.org/10.1038/d41586-026-03794-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -616,7 +609,7 @@ Nature, Published online: 02 December 2026;  doi:10.1038/d41586-026-03881-8 Some
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 01 December 2026;  doi:10.1038/d41586-026-03909-z Protected areas must take future ecosystem change into account
+Nature, Published online: 03 December 2026;  doi:10.1038/d41586-026-03794-6 The month’s sharpest science shots, selected by Nature’s photo team.
 
 </details>
 
@@ -629,6 +622,8 @@ Nature, Published online: 01 December 2026;  doi:10.1038/d41586-026-03909-z Prot
 
 ---
 ## Nature Chemistry
+
+*（当日无相关文章，以下为近期精选）*
 
 ### 1. Sustainable organofluorine challenges require teamwork
 
@@ -648,37 +643,7 @@ Nature, Published online: 01 December 2026;  doi:10.1038/d41586-026-03909-z Prot
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Chemistry, Published online: 30 November 2026;  doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to bring the various subfields of organofluorine chemistry together and why working towards its sustainable use requires a team effort.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
 （暂无）
-
-</details>
-
----
-### 2. Carbazole the hydrocarbon impostor
-
-> **咔唑：冒充碳氢化合物的“骗子”**
-
-| | |
-|---|---|
-| **期刊** | Nature Chemistry |
-| **作者** | Weibin Xie, Ryosuke Matsubara |
-| **日期** | 2026-11-30 |
-| **DOI** | [10.1038/s41557-026-02294-4](https://doi.org/10.1038/s41557-026-02294-4) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Chemistry, Published online: 30 November 2026;  doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.
 
 </details>
 
@@ -692,16 +657,16 @@ Nature Chemistry, Published online: 30 November 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination
+### 1. The cost of efficiency in flexible neural representations
 
-> **出版商勘误：通过分子间隔基进行门控空穴反向转移，实现快速微污染物净化**
+> **灵活神经表征的效率成本**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Wenyan Zhou, Chencheng Qin, Zhiyan Feng, Keru Yang et al. |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1038/s41467-026-78881-3](https://doi.org/10.1038/s41467-026-78881-3) |
+| **作者** | Wenhao Dang, Peiyu Chen, Christos Constantinidis |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41467-026-80079-6](https://doi.org/10.1038/s41467-026-80079-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -710,7 +675,7 @@ Nature Chemistry, Published online: 30 November 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-026-78881-3 Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination
+Nature Communications, Published online: 03 December 2026;  doi:10.1038/s41467-026-80079-6 Neural mechanisms underlying working memory updating are not fully understood. The authors show that the monkey prefrontal cortex reuses one neural subspace to flexibly update working memory. This efficient code is more error-prone, and nucleus basalis stimulation improves performance by expanding its dimensionality.
 
 </details>
 
@@ -722,16 +687,16 @@ Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Mind the Gap: Data disparities on antimicrobial resistance in Latin America and the Caribbean Region
+### 2. Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs
 
-> **注意差距：拉丁美洲和加勒比地区抗菌素耐药性数据差异**
+> **通过受体权衡合理设计抑制耐药性的噬菌体-抗生素混合物**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Laura Czekster Antochevis, Dariane Castro Pereira, Afonso Luís Barth |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1038/s41467-026-79980-x](https://doi.org/10.1038/s41467-026-79980-x) |
+| **作者** | Xukang Shen, Zemer Gitai |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41467-026-80161-z](https://doi.org/10.1038/s41467-026-80161-z) |
 
 **🔑 核心价值**：（暂无）
 
@@ -740,7 +705,7 @@ Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-026-79980-x In this Commentary, the authors critically discuss the challenges that Latin American and the Caribbean region face in antimicrobial resistance research, raising awareness of the fragile healthcare infrastructure and lack of systematized indicators preventing accurate quantification of health and financial impacts.
+Nature Communications, Published online: 03 December 2026;  doi:10.1038/s41467-026-80161-z The usefulness of phage therapy can be limited by the rapid evolution of bacterial resistance to phage infection. Here, Shen & Gitai establish a framework for rationally designing phage–antibiotic cotreatments that suppress resistance by leveraging receptor-associated evolutionary tradeoffs.
 
 </details>
 
@@ -752,16 +717,16 @@ Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics
+### 3. Persistent morbidity after Mpox: a framework for long Mpox
 
-> **通过将空间转录组学与人类遗传学相结合，绘制疾病关键的空间可变基因程序**
+> **猴痘后持续性发病：长期猴痘的框架**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Hanbyul Lee, Haochen Sun, Xuewei Cao, Berke Karaahmet et al. |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1038/s41467-026-79696-y](https://doi.org/10.1038/s41467-026-79696-y) |
+| **作者** | Dimie Ogoina, Jean B. Nachega, Placide Mbala Kingebeni |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41467-026-80022-9](https://doi.org/10.1038/s41467-026-80022-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -770,7 +735,7 @@ Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-026-79696-y A method called Spacelink reveals how the spatial patterns of gene activity in tissues relate to genetic disease risk, uncovering biology behind development and Alzheimer’s disease that standard analyses overlook.
+Nature Communications, Published online: 03 December 2026;  doi:10.1038/s41467-026-80022-9 Mpox is not always a short illness. Many survivors live with scars, prolonged disease, or psychological harm long after infection. We propose a framework to define this burden and argue that research in Africa is urgently needed.
 
 </details>
 
@@ -784,7 +749,37 @@ Nature Communications, Published online: 02 December 2026;  doi:10.1038/s41467-0
 ---
 ## Nature Energy
 
-### 1. Orienting molecular dipoles at soft interfaces
+### 1. Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory
+
+> **通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制**
+
+| | |
+|---|---|
+| **期刊** | Nature Energy |
+| **作者** | Seung Woo Nam, Yejin Shim, Dongkyu Lee, Geung-Jong Lee et al. |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41560-026-02168-6](https://doi.org/10.1038/s41560-026-02168-6) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Energy, Published online: 03 December 2026;  doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite electrodes with active-material fractions exceeding 90 wt%.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Orienting molecular dipoles at soft interfaces
 
 > **在软界面上定向分子偶极子**
 
@@ -814,7 +809,7 @@ Nature Energy, Published online: 02 December 2026;  doi:10.1038/s41560-026-02170
 </details>
 
 ---
-### 2. Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage
+### 3. Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage
 
 > **通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能**
 
@@ -844,16 +839,18 @@ Nature Energy, Published online: 02 December 2026;  doi:10.1038/s41560-026-02165
 </details>
 
 ---
-### 3. Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation
+## Nature Materials
 
-> **千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电**
+### 1. Publisher Correction: Spatiotemporal intensity-cycling microscopy unveils many-body interactions and correlated transport in van der Waals semiconductors
+
+> **出版商更正：时空强度循环显微镜揭示了范德瓦尔斯半导体中的多体相互作用和关联输运**
 
 | | |
 |---|---|
-| **期刊** | Nature Energy |
-| **作者** | Qiang Zhang, Minhui Yuan, Ruyuan Li, Chuan-Dong Zhou et al. |
-| **日期** | 2026-11-30 |
-| **DOI** | [10.1038/s41560-026-02167-7](https://doi.org/10.1038/s41560-026-02167-7) |
+| **期刊** | Nature Materials |
+| **作者** | Jakhangirkhodja A. Tulyagankhodjaev, Michelle E. Reynoso, Yongseok Hong, Haowen Su et al. |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41563-026-02839-5](https://doi.org/10.1038/s41563-026-02839-5) |
 
 **🔑 核心价值**：（暂无）
 
@@ -862,7 +859,7 @@ Nature Energy, Published online: 02 December 2026;  doi:10.1038/s41560-026-02165
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Energy, Published online: 30 November 2026;  doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale synthesis, enabling highly efficient, stable full-scale thermoelectric modules.
+Nature Materials, Published online: 03 December 2026;  doi:10.1038/s41563-026-02839-5 Publisher Correction: Spatiotemporal intensity-cycling microscopy unveils many-body interactions and correlated transport in van der Waals semiconductors
 
 </details>
 
@@ -874,11 +871,39 @@ Nature Energy, Published online: 30 November 2026;  doi:10.1038/s41560-026-02167
 </details>
 
 ---
-## Nature Materials
+### 2. Programmable assembly of living materials via microbial consortia
 
-### 1. Reply to: On the origin of Brownian spin-locking
+> **通过微生物群落实现活体材料的可编程组装**
 
-> **回复：关于布朗自旋锁定的起源**
+| | |
+|---|---|
+| **期刊** | Nature Materials |
+| **作者** | Lin Wang, Yanjing Wang, Qiulin Wang, Liman Ding et al. |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41563-026-02810-4](https://doi.org/10.1038/s41563-026-02810-4) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Materials, Published online: 03 December 2026;  doi:10.1038/s41563-026-02810-4 Microbial consortia encapsulated in stimulus-responsive polysaccharides form discrete niches that, through their own metabolism, fuse into compartmentalized yet interconnected living materials. These materials support patterning, communication and division of labour, and serve as automated evolutionary platforms or as living seed coatings that aid plant bioremediation and nitrogen fixation.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Reply to: On the origin of Brownian spin-locking
+
+> **回复：关于布朗旋转锁定的起源**
 
 | | |
 |---|---|
@@ -895,66 +920,6 @@ Nature Energy, Published online: 30 November 2026;  doi:10.1038/s41560-026-02167
 <summary>📄 英文摘要</summary>
 
 Nature Materials, Published online: 01 December 2026;  doi:10.1038/s41563-026-02803-3 Reply to: On the origin of Brownian spin-locking
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. On the origin of Brownian spin-locking
-
-> **关于布朗自旋锁定的起源**
-
-| | |
-|---|---|
-| **期刊** | Nature Materials |
-| **作者** | Kun-Peng Chen, Zhen-Ze Li, Benfeng Bai, Hong-Bo Sun |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1038/s41563-026-02804-2](https://doi.org/10.1038/s41563-026-02804-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Materials, Published online: 01 December 2026;  doi:10.1038/s41563-026-02804-2 On the origin of Brownian spin-locking
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Single-scan three-dimensional atomic imaging via electron ptychographic interferometry
-
-> **通过电子叠层衍射干涉法实现单次扫描三维原子成像**
-
-| | |
-|---|---|
-| **期刊** | Nature Materials |
-| **作者** | Ang Li, Shuoyuan Huang, Yinhang Ma, Tong Liu et al. |
-| **日期** | 2026-12-01 |
-| **DOI** | [10.1038/s41563-026-02817-x](https://doi.org/10.1038/s41563-026-02817-x) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Materials, Published online: 01 December 2026;  doi:10.1038/s41563-026-02817-x An electron ptychographic interferometry method is introduced, which can retrieve three-dimensional atomic coordinates with picometre axial precision and deep-sub-ångström lateral resolution in a single scan in electron microscopy.
 
 </details>
 
@@ -1028,16 +993,18 @@ Nature Nanotechnology, Published online: 02 December 2026;  doi:10.1038/s41565-0
 </details>
 
 ---
-### 3. Structural plasticity of a dissipative neuromorphic material enables temporal information processing
+## Nature Physics
 
-> **耗散型神经形态材料的结构可塑性实现了时间信息处理**
+### 1. A Planckian clock
+
+> **普朗克时钟**
 
 | | |
 |---|---|
-| **期刊** | Nature Nanotechnology |
-| **作者** | Vijay Basavaraj Banakar, Andrea Basagni, Alessandro Grinzato, Giovanni Parolin et al. |
-| **日期** | 2026-11-30 |
-| **DOI** | [10.1038/s41565-026-02333-8](https://doi.org/10.1038/s41565-026-02333-8) |
+| **期刊** | Nature Physics |
+| **作者** | Peizhi Mai |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41567-026-03550-7](https://doi.org/10.1038/s41567-026-03550-7) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1046,7 +1013,7 @@ Nature Nanotechnology, Published online: 02 December 2026;  doi:10.1038/s41565-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Nanotechnology, Published online: 30 November 2026;  doi:10.1038/s41565-026-02333-8 Electrically fuelled dissipative self-assembly of redox-active nanoparticles generates a neuromorphic material with structural plasticity, enabling memory, habituation and processing of information stored in pulse sequences.
+Nature Physics, Published online: 03 December 2026;  doi:10.1038/s41567-026-03550-7 A fluctuating spin model reveals Planckian behaviour — a quantum limit on the lifetime of quasiparticles — in d.c. and optical transport for a generic model of strongly correlated materials.
 
 </details>
 
@@ -1058,9 +1025,37 @@ Nature Nanotechnology, Published online: 30 November 2026;  doi:10.1038/s41565-0
 </details>
 
 ---
-## Nature Physics
+### 2. Superstrong dynamics and directional emission of a giant atom in a structured bath
 
-### 1. Hidden phase boundary reveals multicomponent superconductivity in UTe 2
+> **结构化环境中的巨原子的超强动力学和定向发射**
+
+| | |
+|---|---|
+| **期刊** | Nature Physics |
+| **作者** | Vincent Jouanny, Léo Peyruchat, Marco Scigliuzzo, Alberto Mercurio et al. |
+| **日期** | 2026-12-03 |
+| **DOI** | [10.1038/s41567-026-03481-3](https://doi.org/10.1038/s41567-026-03481-3) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Physics, Published online: 03 December 2026;  doi:10.1038/s41567-026-03481-3 Engineering the coupling of a transmon qubit to a structured environment realizes a giant atom and breaks spatial inversion symmetry. This enables access to the superstrong coupling crossover and directional photon emission.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Hidden phase boundary reveals multicomponent superconductivity in UTe 2
 
 > **隐藏相界揭示了UTe 2中的多组分超导性**
 
@@ -1079,66 +1074,6 @@ Nature Nanotechnology, Published online: 30 November 2026;  doi:10.1038/s41565-0
 <summary>📄 英文摘要</summary>
 
 Nature Physics, Published online: 02 December 2026;  doi:10.1038/s41567-026-03517-8 Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved difficult. Now, multicomponent superconductivity has been demonstrated in UTe2 under the application of hydrostatic pressure, as well as under an applied magnetic field.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Anomalous diffusion and localization in a disorder-free atomic mixture
-
-> **无序原子混合物中的异常扩散和局域化**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | Stefano Finelli, Beatrice Restivo, Alessio Ciamei, Andreas Trenkwalder et al. |
-| **日期** | 2026-12-02 |
-| **DOI** | [10.1038/s41567-026-03539-2](https://doi.org/10.1038/s41567-026-03539-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 02 December 2026;  doi:10.1038/s41567-026-03539-2 Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusion to subdiffusion has now been observed in an ultracold mixture of heavy and light Fermi gases.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Hall effect of trions
-
-> **三子霍尔效应**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | Jun Yan |
-| **日期** | 2026-11-30 |
-| **DOI** | [10.1038/s41567-026-03541-8](https://doi.org/10.1038/s41567-026-03541-8) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 30 November 2026;  doi:10.1038/s41567-026-03541-8 Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though the magnetic forces acting on the constituent positive and negative charges point in opposite directions.
 
 </details>
 
@@ -1188,7 +1123,7 @@ Nature Sustainability, Published online: 02 December 2026;  doi:10.1038/s41893-0
 
 ### 1. An amorphous electrocatalyst enables efficient and stable hydrogen production from seawater at 1 A cm−2 for over 9,000 h
 
-> **一种非晶态电催化剂能够在1 A cm−2的电流密度下高效且稳定地从海水中制氢超过9,000 h**
+> **一种非晶态电催化剂能够在1 A cm−2的电流密度下从海水中高效稳定地制氢超过9,000 h**
 
 | | |
 |---|---|
@@ -1218,9 +1153,11 @@ Nature Sustainability, Published online: 02 December 2026;  doi:10.1038/s41893-0
 ---
 ## Nature Water
 
+*（当日无相关文章，以下为近期精选）*
+
 ### 1. Unpredictability of intermittent water supply and associations with child health in urban India
 
-> **印度城市间歇性供水的不可预测性及其与儿童健康的关联**
+> **印度城市间歇性供水的不可预测性及其与儿童健康的关系**
 
 | | |
 |---|---|
@@ -1236,7 +1173,7 @@ Nature Sustainability, Published online: 02 December 2026;  doi:10.1038/s41893-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Water, Published online: 30 November 2026;  doi:10.1038/s44221-026-00744-4 Intermittent water supply has been associated with increased waterborne health risks, but the specific role of schedule unpredictability has been underexplored. Day-level delivery delays considerably increase diarrhoeal disease in children under five, and children with predictable intermittent supply had similar diarrhoea risk to those with continuous supply, suggesting that improving supply predictability could be a practical, low-cost strategy to reduce disease risk.
+（暂无）
 
 </details>
 
@@ -1252,16 +1189,16 @@ Nature Water, Published online: 30 November 2026;  doi:10.1038/s44221-026-00744-
 
 *（当日无相关文章，以下为近期精选）*
 
-### 1. AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer
+### 1. Senate-led persecution of Brazilian scientists
 
-> **基于人工智能的数字病理学确定三阴性乳腺癌的空间边界生态系统**
+> **参议院主导的对巴西科学家的迫害**
 
 | | |
 |---|---|
 | **期刊** | Science |
-| **作者** | Hang Zhang, Fan Yang, Pu Tian, Han Wang et al. |
+| **作者** | Lucas Ferrante, Lizandro Lui, André Luiz Marenco dos Santos, Natália Sátyro et al. |
 | **日期** | 2026-11-26 |
-| **DOI** | [10.1126/science.aei6252](https://doi.org/10.1126/science.aei6252) |
+| **DOI** | [10.1126/science.aem4452](https://doi.org/10.1126/science.aem4452) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1270,11 +1207,7 @@ Nature Water, Published online: 30 November 2026;  doi:10.1038/s44221-026-00744-
 <details>
 <summary>📄 英文摘要</summary>
 
-The invasive tumor border in triple-negative breast cancer (TNBC) is currently poorly understood. We integrated digital pathology and spatial multi-omics to define border ecosystems in TNBC. AI-based digital pathology identified five border ecosystems, three associated with prognosis. Spatial multi-omics analyses further resolved the spatial niche, molecular mechanisms and clinical relevance of these ecosystems. Immune-infiltrated borders contain a triadic immune niche associated with favorable prognosis and immunotherapy sensitivity. Tumor–stroma borders harbor a MIF
-                     + 
-                    fibroblast exclusion niche that blocks immune infiltration and suppresses T cells function, predicting poor prognosis. Tumor–adipose borders, featured an FLT1
-                     + 
-                    endothelial niche, promote hypoxia, vascular leakage, and tumor dissemination. Targeting this niche inhibits tumor progression. Collectively, these findings establish a spatial resource that might enable border-directed therapeutic strategies in TNBC.
+（暂无）
 
 </details>
 
@@ -1288,18 +1221,16 @@ The invasive tumor border in triple-negative breast cancer (TNBC) is currently p
 ---
 ## Science Advances
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Observation and control of field-free rotational dynamics in molecular ions
 
-### 1. Nanoconfined interfacial polymerization engineers thin films with interconnected angstrom pores for ion/molecule separation
-
-> **纳米限域界面聚合技术可制备具有互连埃级孔的薄膜，用于离子/分子分离**
+> **分子离子中无场旋转动力学的观测和控制**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Kai Zhang, Bingxin Gu, Fan Zheng, Zhaobin Sun et al. |
-| **日期** | 2026-11-27 |
-| **DOI** | [10.1126/sciadv.aef8931](https://doi.org/10.1126/sciadv.aef8931) |
+| **作者** | Junyang Ma, Jiujiang Wang, Yan Yang, Olivier Faucher, Zhenrong Sun |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1126/sciadv.aek5450](https://doi.org/10.1126/sciadv.aek5450) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1308,7 +1239,67 @@ The invasive tumor border in triple-negative breast cancer (TNBC) is currently p
 <details>
 <summary>📄 英文摘要</summary>
 
-Precise separation of ions and molecules in valuable ion recovery, fine chemical, and pharmaceutical manufacturing requires membranes with angstrom-scale selectivity and high permeance. Conventional polyamide (PA) membranes, limited by uncontrolled interfacial polymerization (IP), exhibit compromised microporous architectures and inadequate ion/molecule separation performance. We present a nano-template confined IP strategy using imidazole/amine-functionalized porous organic polymers (POPs) as dynamic regulators. This approach orchestrates monomer diffusion and IP reaction, enabling the growth of thin PA films with uniform, interconnected angstrom-scale pores. The resultant POP-PA membrane exhibits a salt/antibiotic selectivity of ∼80, which is twofold higher than commercial counterparts, while maintaining a water permeance of ∼15 liters per square meter per hour per bar. This performance breakthrough stems from synergistic structural refinement, where thin PA film minimizes transport resistance, and deliberately constructed interconnected uniform angstrom pores realize highly efficient ion/molecule sieving. Demonstrated in scalable membrane preparation and efficient spiral-wound module for antibiotic desalination (97.6% purity), this work provides a paradigm for next-generation membranes in high-value ion/molecule separations.
+Science Advances, Volume 12, Issue 49, December 2026.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. High-throughput antibody screening with high-quality factor nanophotonics and bioprinting
+
+> **采用高品质因子纳米光子学和生物打印技术进行高通量抗体筛选**
+
+| | |
+|---|---|
+| **期刊** | Science Advances |
+| **作者** | Sajjad Abdollahramezani, Darrell Omo-Lamai, Gerlof P. Bosman, Omid Hemmatyar, Sahil Dagli, Varun Dolia, Kai Chang, Nicholas A. Güsken, Hamish Carr Delgado, Geert-Jan Boons, Mark L. Brongersma, Fareeha Safir, Charles DeBoer, Butrus T. Khuri-Yakub, Parivash Moradifar, Jennifer Dionne |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1126/sciadv.ady1529](https://doi.org/10.1126/sciadv.ady1529) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Science Advances, Volume 12, Issue 49, December 2026.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Ad hoc conceptual pacts generalize to undiscussed objects
+
+> **临时概念契约泛化为未讨论的对象**
+
+| | |
+|---|---|
+| **期刊** | Science Advances |
+| **作者** | Anya Ji, Claire Augusta Bergey, Ron Eliav, Yoav Artzi, Robert D. Hawkins |
+| **日期** | 2026-12-02 |
+| **DOI** | [10.1126/sciadv.aed4949](https://doi.org/10.1126/sciadv.aed4949) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Science Advances, Volume 12, Issue 49, December 2026.
 
 </details>
 
