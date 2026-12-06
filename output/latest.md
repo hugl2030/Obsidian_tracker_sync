@@ -1,15 +1,15 @@
 ---
-date: 2026-12-04
+date: 2026-12-05
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-04
+# 📰 期刊每日速递 · 2026-12-05
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **39** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **37** 篇，覆盖 **17** 个期刊。
 
 ---
 
@@ -129,7 +129,7 @@ Advanced Materials, EarlyView.
 ---
 ### 3. Oxygen Vacancy‐Induced Hetero‐Interfacial Active Site Competition for Tunable Oxygen Evolution Pathways
 
-> **氧空位诱导的异质界面活性位点竞争实现可调氧析出路径**
+> **氧空位诱导的异质界面活性位点竞争，实现可调氧析出途径**
 
 | | |
 |---|---|
@@ -172,7 +172,7 @@ Advanced Materials, EarlyView.
 
 ### 1. Engineered DNA Demethylase as neo‐Writer and Reader of 5‐Hydroxymethylcytosine in the Human Genome
 
-> **工程化DNA脱甲基酶作为人类基因组中5-羟甲基胞嘧啶的新型写入酶和读取酶**
+> **工程化DNA脱甲基酶作为人类基因组中5-羟甲基胞嘧啶的新写入酶和读取酶**
 
 | | |
 |---|---|
@@ -296,20 +296,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Ion-Pairing-Induced
-Chirality Control in Dynamic Helical
-Pyrylium Salts: Molecular Design and Photophysical Properties
+### 1. Cobalt-Substitution-Induced
+Metamagnetic Tricriticality
+in a Layered van der Waals Magnet
 
-> **离子对诱导的
-手性控制
-手性控制：分子设计和光物理性质**
+> **钴取代诱导的
+变磁三临界性
+层状范德华磁体中的**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Kazuteru Usui, Keisuke Kikuchi, Ryosuke Eto, Riku Arino et al. |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1021/jacs.6c22486](https://doi.org/10.1021/jacs.6c22486) |
+| **作者** | Shaohua Fan, Baochun Wu, Haoran Guo, Ruichen Xie et al. |
+| **日期** | 2026-12-05 |
+| **DOI** | [10.1021/jacs.6c17171](https://doi.org/10.1021/jacs.6c17171) |
 
 **🔑 核心价值**：（暂无）
 
@@ -319,7 +319,7 @@ Pyrylium Salts: Molecular Design and Photophysical Properties
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Dynamic helicenes interconvert between their (P)- and (M)-forms, offering opportunities to control helicity through reversible noncovalent interactions. Chiral counteranions can bias the helicity of cationic helicenes, yet the thermodynamic preference, interconversion kinetics, and ion-pair speciation underlying this control remain insufficiently understood. Here we show that enantiomeric bis(mandelato)borate anions bias fluorescent dynamic helical pyrylium cations toward opposite helical forms through contact ion pairing in crystals and in solution. Solvent- and concentration-dependent circular dichroism (CD), an interionic rotating-frame Overhauser effect (ROE), and a borate-to-pyrylium charge-transfer Cotton effect collectively support contact ion pairs as the origin of the observed CD. Variable-temperature NMR in toluene-d8 resolves two exchanging species, assigned to the diastereomeric ion pairs in a 70:30 ratio at 25 °C (ΔGM–P = −0.51 kcal/mol). Line-broadening analysis yields an effective (M)→(P) barrier of 19 kcal/mol, consistent with equilibration within seconds at 25 °C and hence with a thermodynamic origin of the helicity bias. DFT calculations on the lowest-energy ion-pair geometries among those examined give a comparable preference (−0.58 kcal/mol), attributed to more favorable cation–anion interactions that outweigh the greater distortion of the conformationally adaptable borate. At −90 °C, the enantiomeric salts exhibit opposite-sign circularly polarized luminescence (|glum| = 6.0–9.2 × 10–4). These findings point to ion-pair speciation and counteranion adaptability as design parameters for dynamic chirality control in emissive π-cations.
+                   Fe2.4Co0.6GaTe2 is a layered van der Waals magnet in which cobalt substitution converts the ferromagnetic parent Fe3GaTe2 into an A-type antiferromagnet. Here, we combine DC magnetization measurements and first-principles calculations to systematically investigate the metamagnetic tricritical behavior of its single crystals. By constructing a complete H-T magnetic phase diagram, we locate the tricritical point at (Tt, Ht) = (178 K, 7.76 kOe). Arrott analysis confirms the crossover from first-order to second-order transitions. The magnetization discontinuity vanishes at the tricritical point following a power law with an effective exponent β2eff. The critical isotherm on the antiferromagnetic branch yields δ2 = 1.97 ± 0.01, in excellent agreement with the mean-field prediction of 2.0. The extracted exponents collectively satisfy the Widom scaling relation. First-principles calculations further confirm the A-type antiferromagnetic (AFM) ground state and reveal competing intralayer ferromagnetic and interlayer AFM exchange interactions that qualitatively meet the tricritical condition. These results establish cobalt substitution as a chemical means of inducing metamagnetic tricriticality in a layered magnet, opening avenues for the design of antiferromagnetic spintronic materials based on chemically induced tricriticality.
 
 </details>
 
@@ -331,20 +331,20 @@ Abstract
 </details>
 
 ---
-### 2. Biocatalytic Asymmetric
-Radical Dearomatization of
-Electrophilic Heterocyclic and Non-Heterocyclic Arenes
+### 2. Steatosis-Associated
+Hydroxylation Site Heterogeneity
+Revealed by Native-Preserving Isomer-Resolved Oxidized Lipid Profiling
 
-> **生物催化不对称
-亲电性杂环和非杂环芳烃的
-亲电性杂环和非杂环芳烃的**
+> **脂肪变性相关
+羟基化位点异质性
+通过保留天然结构的异构体分辨氧化脂质谱分析揭示**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Ken Lin, Pei-Pei Xie, Yu Tian, Hongda Chen et al. |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1021/jacs.6c15449](https://doi.org/10.1021/jacs.6c15449) |
+| **作者** | Chen-Hui Lu, Shu-Ting Xu, Ying-Ying Duan, Cheng Yang et al. |
+| **日期** | 2026-12-05 |
+| **DOI** | [10.1021/jacs.6c17724](https://doi.org/10.1021/jacs.6c17724) |
 
 **🔑 核心价值**：（暂无）
 
@@ -354,7 +354,7 @@ Electrophilic Heterocyclic and Non-Heterocyclic Arenes
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Catalytic asymmetric dearomatization provides a powerful strategy for converting readily available aromatic feedstocks into valuable three-dimensional molecular scaffolds. Despite substantial advances over the past several decades, general methods for catalytic asymmetric dearomatization of electrophilic arenes, particularly nonheterocyclic substrates with high aromatic stabilization energies, remain a challenging task. Here, we report the use of a hydrogen atom transfer mechanism for biocatalytic radical dearomatization of electron-deficient arenes. Repurposing and directed evolution of our previously developed P450 halogen atom transferases furnished hydrogen atom transfer dearomatases that catalyze the stereoselective dearomatization of a range of electrophilic arenes, including electron-deficient indoles, pyrroles, and simple benzene derivatives. These evolved biocatalysts facilitated both diastereodivergent and enantiodivergent radical dearomatization, providing access to fused and spirocyclic chiral scaffolds bearing challenging quaternary and/or contiguous stereocenters. Computational and experimental studies revealed that a strategically positioned active-site lysine residue enables enzyme-controlled proton transfer against the intrinsic thermodynamic stereopreference, allowing catalyst-controlled reversal of diastereoselectivity from a common radical intermediate. Importantly, the evolved dearomatases efficiently transformed challenging arene substrates that proved recalcitrant under previously optimized Fe, Mn and Co-based metal-hydride hydrogen atom transfer conditions. Collectively, these results establish new-to-nature metalloredox biocatalysis as a powerful strategy for overcoming longstanding challenges in asymmetric radical catalysis.
+                   Research targeting oxidized lipids with fine oxidation sites holds great physiological significance, yet this field has long faced a fundamental paradox: analytical measurement itself can introduce artifactual nonenzymatic oxidation and distort native isomeric profiles. Conventional strategies are plagued by inescapable oxidative artifacts generated during ambient ionization or offline derivatization, which hamper reliable isomer-resolved oxidized lipid analysis. Herein, we report a native-preserving platform for the differentiation and relative quantification of oxidized lipid isomers. The platform leverages a titanium dioxide (TiO2)-promoted online [2 + 2] cycloaddition reaction directly inside the high-vacuum MALDI ion chamber to provide an ideal anhydrous and oxygen-free environment, thus allowing the online derivatization to achieve oxidized lipid isomer discrimination and avoid artifactual oxidative interference. The 25 nm hydrophilic anatase TiO2 was discovered to specifically enhance the rate (6.5-fold) and yield (4-fold) of cycloaddition and amplify product signals (total 50-fold) for producing detectable signals in 30 s. This approach generates highly specific characteristic fragments, enabling sensitive profiling of oxidized lipid isomers in complex biological matrices with picomolar-level detection limits. Capitalizing on this native-preserving capability, the long-debated hydroxylation heterogeneity in metabolic dysfunction-associated steatotic liver disease was discerned using age-based mouse models, uncovering critical pathogenic differences between enzymatic and nonenzymatic pathways.
 
 </details>
 
@@ -366,22 +366,20 @@ Abstract
 </details>
 
 ---
-### 3. Resolving Hidden Molecular
-Orientation and Order in
-Macroscopically Similar Carbazole Monolayers for Perovskite Solar
-Cells
+### 3. Cationic Selenuranes
+Enable Direct Linchpin Formation
+in Arenes
 
-> **解析宏观上相似的咔唑单分子层中
-取向和有序性
-用于钙钛矿太阳能电池的宏观上相似的咔唑单分子层
-电池**
+> **阳离子硒脲烷
+实现芳烃中的
+直接成键**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Saunak Das, José J. Jerónimo-Rendon, Somayeh Gholipour, Yuhang Liu et al. |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1021/jacs.6c16281](https://doi.org/10.1021/jacs.6c16281) |
+| **作者** | Kirill Zhiliaev, Till Schreyer, Mihai V. Popescu, Javier Mateos |
+| **日期** | 2026-12-05 |
+| **DOI** | [10.1021/jacs.6c18929](https://doi.org/10.1021/jacs.6c18929) |
 
 **🔑 核心价值**：（暂无）
 
@@ -391,7 +389,7 @@ Cells
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Self-assembled monolayers (SAMs) based on carbazole phosphonic acids (PACz) are key hole-selective interlayers and paved the way for inverted perovskite solar cells (PSCs) to become today’s dominant architecture. However, their molecular orientation and structural order at device-relevant buried interfaces remain poorly understood. Here, we directly probe the orientation and vertical organization of PACz-based SAMs on indium-doped tin oxide (ITO) by combining synchrotron-based high-resolution X-ray photoelectron spectroscopy with angular-dependent near-edge X-ray absorption fine structure spectroscopy. By varying the preparation conditions while keeping the SAM-forming molecule unchanged, we found that SAMs with comparable thickness, surface coverage, wettability, and anchoring modes can still exhibit substantially different carbazole tilt angles and degrees of molecular order. Molecular dynamics simulations, together with density functional theory simulations support the spectroscopic analysis by identifying energetically favored adsorption geometries consistent with the observed molecular tilt angles. The combination of the surface-sensitive techniques employed here allows us to capture these subtle differences, which have not been addressed in the literature for carbazole-based SAMs, until now. When implemented in inverted PSCs, the more ordered immersion-derived SAMs enhance device performance, reaching power conversion efficiencies up to 22.9% (stabilized at 22.5%). These gains are driven primarily by improvements in short-circuit current density and fill factor, whereas average work function shifts do not translate into large changes in open-circuit voltage. Our results demonstrate that macroscopically similar SAMs can still differ substantially in molecular orientation and vertical order, and that these otherwise hidden structural differences govern interfacial charge extraction in operating devices.
+                   The formation of linchpins is a powerful strategy for increasing molecular complexity. Chalcogenonium salts have become valuable intermediates for molecular diversification, owing to their exceptional chemoselectivity in arene C–H functionalization and a synthetic versatility comparable to that of halides and pseudohalides. Sulfonium group introduction through an isohypsic process from S(IV) precursors requires activation with strong acids or anhydrides. Here, we report the direct synthesis of selenonium salts from bench-stable Se(III) cationic selenuranes using a simple “mix-and-stir” protocol. The transformation proceeds under air at ambient temperature and requires no exogenous activators. Mechanistic investigations reveal high sensitivity to electronic effects (ρ = −10), whereas site selectivity is determined by the rate-limiting deprotonation step (kH/kD = 2.3). The method is scalable to 10.0 mmol (&gt;6.2 g) and provides direct access to selenonium salts derived from complex molecules. The resulting selenonium salts serve as versatile linchpins for photochemical, nucleophilic, and transition-metal-catalyzed transformations, enabling late-stage molecular diversification.
 
 </details>
 
@@ -405,20 +403,20 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Hidden Phases
-and Natural Heterostructures in Monochalcogenide
-Crystals
+### 1. Biphenyl-Driven
+Nanoconfinement Enables Strong Adhesion
+and Low-Loss Dielectric Functionality
 
-> **单硫属化物晶体中的
-和单硫属化物晶体中的天然异质结构
-晶体**
+> **联苯驱动的
+纳米限域实现强粘附性
+和低损耗介电功能**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Hardeep, Manvi Verma, Animesh Bhui, Namadi Manoja et al. |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1021/acs.nanolett.6c04465](https://doi.org/10.1021/acs.nanolett.6c04465) |
+| **作者** | Pengyu Liu, Li Li, Zhangqin Yang, Tao Chen et al. |
+| **日期** | 2026-12-05 |
+| **DOI** | [10.1021/acs.nanolett.6c04924](https://doi.org/10.1021/acs.nanolett.6c04924) |
 
 **🔑 核心价值**：（暂无）
 
@@ -428,7 +426,7 @@ Crystals
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Layered van der Waals monochalcogenides are materials with remarkable anisotropic optoelectronic properties and have applications in third-generation photovoltaics and thermoelectrics. Existing studies use both bulk crystals and exfoliated flakes, assuming a complete phase uniformity. We discover intrinsic hidden phases in both GeSe and SnSe bulk crystals below the X-ray diffraction detection limit. Using electron and optical microscopies with spectroscopic measurements, we found secondary phases including dichalcogenides and amorphous Ge inclusions. Remarkably, naturally occurring GeSe2–GeSe heterostructures have atomically sharp vertical interfaces and diffuse lateral interfaces. We propose a universal cation vacancy-driven mechanism for local stoichiometry fluctuations that lead to secondary phase formation. We then grow self-organized phase-alternate nanolamellae in near-eutectic composition crystals. The findings suggest that the monochalcogenide–dichalcogenide system offers a rich phase space for tuning electronic, optical, and thermal properties, without extrinsic alloying, doping, or deliberate defect engineering.
+                   Polymer adhesives for emerging electronic assemblies increasingly require strong adhesion with low-loss dielectric performance, yet these functions are governed by distinct molecular motions that are difficult to regulate concurrently. Herein, we devise a biphenyl-driven nanoconfinement strategy that simultaneously restricts segmental mobility and dipolar orientational mobility within a polymer adhesive network. Biphenyl organization generates a nanoconfined environment to limit excessive segmental rearrangement while maintaining localized hysteretic accommodation, resisting deformation-induced damage, and improving adhesion strength by nearly 96% to 8.03 MPa. Meanwhile, the same confined environment restricts local dipolar orientational mobility, thereby slowing dipolar relaxation and weakening field-induced dipole alignment, which together reduce dielectric dissipation (0.005@1 MHz). The adhesive maintains low dielectric loss and effective signal transmission at GHz frequencies, demonstrating its potential for high-frequency electronic applications. This work restricts segmental mobility and dipolar orientational mobility through a common local structural origin, integrating strong adhesion and low-loss dielectric functionality in polymer adhesives.
 
 </details>
 
@@ -440,20 +438,20 @@ Abstract
 </details>
 
 ---
-### 2. Reconfigurable
-Superconducting Logic for On-Chip Photon
-Coincidence Detection
+### 2. Microstructural
+Characterization of ScAlN Thin Film
+by Cepstrum-Based Dictionary Matching of 4D-STEM Data
 
-> **可重构
-用于片上光子
-片上光子重合检测**
+> **通过对4D-STEM数据进行基于倒频谱的字典匹配，
+ScAlN薄膜的表征
+微观结构表征**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Gabriel Le Guay, Matteo Castellani, Evan B. Golden, Reed Foster et al. |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1021/acs.nanolett.6c04016](https://doi.org/10.1021/acs.nanolett.6c04016) |
+| **作者** | Kodai Niitsu, Kenji Hirata, Katsuaki Nakazawa, Kazutaka Mitsuishi et al. |
+| **日期** | 2026-12-05 |
+| **DOI** | [10.1021/acs.nanolett.6c04133](https://doi.org/10.1021/acs.nanolett.6c04133) |
 
 **🔑 核心价值**：（暂无）
 
@@ -463,7 +461,7 @@ Coincidence Detection
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Scaling photonic quantum-information platforms requires arrays of superconducting nanowire single-photon detectors (SNSPDs) for feedforward control, in which optical operations are conditioned on Bell-state measurements relying on photon-coincidence detections. On-chip superconducting cryotron electronics, performing logic on detector outputs and driving optical modulators, could reduce latency and room-temperature interconnect complexity for feedforward schemes. To date, no cryotron circuits designed for this purpose have been demonstrated. We demonstrate a bias-programmable logic gate based on three nanocryotrons (nTrons) that implements selectable AND (coincidence), XOR (odd-parity), and OR functions. It operates on two electrical pulses at 4.2 K, with bit-error rates below 10–3, bias margins up to ±20.2%, and operation extending to 25 MHz over narrower bias windows. It performs coincidence and odd-parity detection on two SNSPDs’ outputs with bit-error rates below 3.2 × 10–2. As proof-of-concept, we show that nTrons can drive capacitive loads up to 1.15 V, potentially enabling compatibility with electro-optic modulators in feedforward schemes.
+                   Cepstrum analysis provides a compact representation of diffraction information but has rarely been exploited for quantitative crystallographic mapping. Here, we develop a cepstrum-based dictionary-matching approach that combines cosine-similarity screening with sparse reconstruction using the least absolute shrinkage and selection operator (LASSO) regression for robust crystal-structure and orientation identification. Applied to a sputtered Sc0.47Al0.53N thin film, the method quantitatively resolves the spatial evolution of rocksalt-derived, wurtzite, and hexagonal boron nitride-type structures. Pole figures derived from the cepstrum-based orientation analysis reveal that the initial rocksalt-derived texture continuously reorganizes from ⟨100⟩-preferred to ⟨111⟩-preferred orientations while transferring crystallographically compatible orientations to the emerging wurtzite phase, resulting in progressive c-axis texture development. The proposed workflow provides a general framework for quantitative crystallographic analysis of 4D-STEM data sets and enables investigation of structural and crystallographic evolution that is less readily tractable by conventional approaches.
 
 </details>
 
@@ -475,18 +473,26 @@ Abstract
 </details>
 
 ---
-### 3. Electron–Hole Cascade Dynamics Leading to Critical
-Transition in van der Waals Crystals
+### 3. Angstrom-Confined
+Helix/SiN
+                     x 
+                    Nanopore: Nonlinear Ion Transport
+and Single-Molecule Redox
+Monitoring
 
-> **导致范德瓦尔斯晶体发生临界相变的
-范德华晶体中的临界跃迁**
+> **埃级限域
+螺旋/SiN
+                     x 
+                    纳米孔：非线性离子传输
+和单分子氧化还原
+监测**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Mihir Kumar Sahoo, Takuya Iwasaki, Jun-ichi Inoue, Masanobu Iwanaga |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1021/acs.nanolett.6c04936](https://doi.org/10.1021/acs.nanolett.6c04936) |
+| **作者** | Liyuan Liang, Meili Ren, Quan Gan, Limin Xiang et al. |
+| **日期** | 2026-12-05 |
+| **DOI** | [10.1021/acs.nanolett.6c04864](https://doi.org/10.1021/acs.nanolett.6c04864) |
 
 **🔑 核心价值**：（暂无）
 
@@ -496,7 +502,7 @@ Transition in van der Waals Crystals
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   2D materials have attracted significant interest over the past 20 years. Monolayers have been a major issue in the growth and characterization, whereas multilayers have been far less explored. Here, we show extremely nonlinear, critically high-density electron–hole (e-h) dynamics in van der Waals MoS2 crystals of multilayers at room temperature. A series of prominent nonlinear effects in MoS2 crystals of various nm thicknesses is substantiated under continuous-wave laser excitation, which starts at excitons and finally reaches a critically high-density state, e-h plasma (EHP) at an in-plane excitation density in the order of 1012 cm–2. The uncovered cascade dynamics holds the generality in the MoS2 crystals and is formulated using extended rate equations. Furthermore, the critical threshold to generate EHP was found to be effectively reduced by laser microfabrication of MoS2 crystalline flakes. Our findings strongly suggest the EHP generation and make it more practically feasible in microfabricated crystals.
+                   Ion transport under angstrom-scale confinement is central to nanofluidics, but how confined transport couples with single-molecule reactions remains unclear. Here, we extend our helix/SiNx hybrid nanopore platform to probe nonlinear ion transport and single-molecule redox dynamics in an ∼0.75 nm chemically defined cavity. The hybrid pore exhibits ionic Coulomb blockade (ICB)-like conductance suppression at low bias (a phenomenological signature we do not assign to a definitive single-ion charging mechanism) and photoinduced modulation of the channel current, which systematic concentration-, pH-, and ion-dependent measurements attribute to the interplay of size exclusion, ion dehydration, and interfacial electrostatics. The confined cavity further enables real-time single-molecule tracking of the oxidation of two biologically important antioxidants (epigallocatechin and glutathione), which is unattainable in bare SiNx pores. This work establishes the helix/SiNx architecture as a tunable single-molecule nanodevice, bridging angstrom-scale nanofluidics and single-molecule chemistry.
 
 </details>
 
@@ -604,7 +610,7 @@ Nature, Published online: 04 December 2026;  doi:10.1038/d41586-026-03989-x We r
 
 ### 1. Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape
 
-> **主链受限氨基酸的遗传编码拓宽了蛋白质的拉马努詹图（Ramachandran plot）**
+> **主链受限氨基酸的遗传编码拓宽了蛋白质的拉马努詹图（Ramachandran plot）景观**
 
 | | |
 |---|---|
@@ -634,16 +640,16 @@ Nature Chemistry, Published online: 04 December 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond
+### 1. Cooperative organocatalysis in polymer science
 
-> **计算振动光谱法识别六方金刚石中的键不对称性**
+> **高分子科学中的协同有机催化**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Li Zhu |
-| **日期** | 2026-12-05 |
-| **DOI** | [10.1038/s41467-026-79888-6](https://doi.org/10.1038/s41467-026-79888-6) |
+| **作者** | Xinghong Zhang, Chengjian Zhang |
+| **日期** | 2026-12-06 |
+| **DOI** | [10.1038/s41467-026-80351-9](https://doi.org/10.1038/s41467-026-80351-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -652,7 +658,7 @@ Nature Chemistry, Published online: 04 December 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-026-79888-6 The bond lengths in hexagonal diamond have been disputed. Here the author uses first-principles lattice dynamics to show that its Raman spectrum gauges the axial bond, and inverting published spectra finds it is 24 mÅ longer than the basal bond.
+Nature Communications, Published online: 06 December 2026;  doi:10.1038/s41467-026-80351-9 Cooperative organocatalysis uses two or more catalytic sites synergistically to achieve enhanced catalytic efficiency and selectivity. Here, the authors review its use in polymer synthesis, such as in hydrogen-bonding systems and borane-based Lewis pairs, providing an overview of their development, design principles and future directions.
 
 </details>
 
@@ -664,16 +670,16 @@ Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Metasurface-empowered polarization LiDAR for multi-dimensional perception
+### 2. A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes
 
-> **基于超表面的偏振LiDAR用于多维感知**
+> **用于机械平面手性轮烷的合成和多样化的分子泵**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Jitao Ji, Junyi Wang, Chengting Shen, Chen Wang et al. |
-| **日期** | 2026-12-05 |
-| **DOI** | [10.1038/s41467-026-79950-3](https://doi.org/10.1038/s41467-026-79950-3) |
+| **作者** | Honghua Zhang, Shen Sheng, Preston Shi Yang Long, Mingxin Wan et al. |
+| **日期** | 2026-12-06 |
+| **DOI** | [10.1038/s41467-026-79781-2](https://doi.org/10.1038/s41467-026-79781-2) |
 
 **🔑 核心价值**：（暂无）
 
@@ -682,7 +688,7 @@ Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-026-79950-3 A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.
+Nature Communications, Published online: 06 December 2026;  doi:10.1038/s41467-026-79781-2 Artificial molecular pumps can bias molecular motion but their application to mechanical stereochemistry remains underdeveloped. Here the authors integrate stereochemical control with a stepwise transamidation-driven molecular pump to generate and diversify mechanically planar chiral rotaxanes.
 
 </details>
 
@@ -694,16 +700,16 @@ Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries
+### 3. Decoding the global spatial patterns of surficial organic carbon content on continental margins
 
-> **生漆衍生的可持续界面实现了高倍率和低温锌离子电池的稳定锌负极**
+> **揭示大陆边缘表层有机碳含量的全球空间格局**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Fan Bu, Ting Zhang, Wenbo Zhao, Yong Gao et al. |
-| **日期** | 2026-12-05 |
-| **DOI** | [10.1038/s41467-026-80486-9](https://doi.org/10.1038/s41467-026-80486-9) |
+| **作者** | Sarah Paradis, Lisa Bröder, Nicolas Gruber, Timothy I. Eglinton |
+| **日期** | 2026-12-06 |
+| **DOI** | [10.1038/s41467-026-80030-9](https://doi.org/10.1038/s41467-026-80030-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -712,7 +718,7 @@ Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-026-80486-9 Low-temperature Zn-ion batteries are limited by corrosion and uneven Zn deposition. Here, authors develop a raw lacquer-derived interface that implements a molecular sieving effect, enabling stable and high-rate Zn-ion battery operation at −50 °C.
+Nature Communications, Published online: 06 December 2026;  doi:10.1038/s41467-026-80030-9 This data-driven study identifies global patterns of organic carbon content in continental margin sediments. Cold, low-oxygen and permafrost-fed margins hold more organic carbon, while warm, oxygen-rich and broad margins hold less organic carbon.
 
 </details>
 
@@ -725,6 +731,8 @@ Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-0
 
 ---
 ## Nature Energy
+
+*（当日无相关文章，以下为近期精选）*
 
 ### 1. Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory
 
@@ -744,7 +752,7 @@ Nature Communications, Published online: 05 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Energy, Published online: 03 December 2026;  doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite electrodes with active-material fractions exceeding 90 wt%.
+（暂无）
 
 </details>
 
@@ -852,7 +860,7 @@ Nature Materials, Published online: 04 December 2026;  doi:10.1038/s41563-026-02
 
 ### 1. Programmable extension of β-barrel nanopores enhances analyte retention and resolution
 
-> **β-桶状纳米孔的可编程延伸增强了分析物的保留和分辨率**
+> **β-桶状纳米孔的可编程性扩展增强了分析物的保留和分辨率**
 
 | | |
 |---|---|
@@ -1004,7 +1012,7 @@ Nature Physics, Published online: 04 December 2026;  doi:10.1038/s41567-026-0354
 ---
 ### 3. A millisecond pulsar in an extremely eccentric double neutron star system
 
-> **一个极度偏心的双中子星系统中的毫秒脉冲星**
+> **一颗位于极度偏心双中子星系统中的毫秒脉冲星**
 
 | | |
 |---|---|
@@ -1070,7 +1078,7 @@ Nature Physics, Published online: 04 December 2026;  doi:10.1038/s41567-026-0353
 
 ### 1. Controllable formal homologation of electron-deficient alkenes via a sew-and-cut strategy
 
-> **通过“缝合-切割”策略实现缺电子烯烃的可控正式同源化**
+> **通过“缝合-切割”策略实现缺电子烯烃的可控形式同源化**
 
 | | |
 |---|---|
@@ -1104,7 +1112,7 @@ Nature Synthesis, Published online: 04 December 2026;  doi:10.1038/s44160-026-01
 
 ### 1. Unpredictability of intermittent water supply and associations with child health in urban India
 
-> **印度城市间歇性供水的不可预测性及其与儿童健康的关联**
+> **间歇性供水的不可预测性及其与印度城市儿童健康的关联**
 
 | | |
 |---|---|
@@ -1134,16 +1142,18 @@ Nature Synthesis, Published online: 04 December 2026;  doi:10.1038/s44160-026-01
 ---
 ## Science
 
-### 1. Science must resist casting the public as passive
+*（当日无相关文章，以下为近期精选）*
 
-> **科学必须避免将公众塑造成被动角色**
+### 1. A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries
+
+> **用于全固态电池的分层结晶锂-有机骨架电解质**
 
 | | |
 |---|---|
 | **期刊** | Science |
-| **作者** | Elsa Poupardin and Nicolas Brard |
+| **作者** | Xudong Wang, Byungwook Kang, Chanwoong Park, Diancheng Chen et al. |
 | **日期** | 2026-12-03 |
-| **DOI** | [10.1126/science.aem2610](https://doi.org/10.1126/science.aem2610) |
+| **DOI** | [10.1126/science.aei8355](https://doi.org/10.1126/science.aei8355) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1152,67 +1162,9 @@ Nature Synthesis, Published online: 04 December 2026;  doi:10.1038/s44160-026-01
 <details>
 <summary>📄 英文摘要</summary>
 
-Science, Volume 394, Issue 6828, Page 1067-1068, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. A trove of antiviral TRIM family E3 ligases in reptiles
-
-> **爬行动物中发现的抗病毒TRIM家族E3连接酶宝库**
-
-| | |
-|---|---|
-| **期刊** | Science |
-| **作者** | Ian N. Boys, Meghan R. Quinlan, Nels C. Elde |
-| **日期** | 2026-12-03 |
-| **DOI** | [10.1126/science.adz8341](https://doi.org/10.1126/science.adz8341) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science, Volume 394, Issue 6828, Page 1090-1095, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia
-
-> **对东亚欧农牧交界处人口动态的基因组学洞察**
-
-| | |
-|---|---|
-| **期刊** | Science |
-| **作者** | Xiaolu Mao, Xiaomin Yang, Hongwei Hou, Yun Liang, Ruilin Mao, Liang Chen, Yan Xie, Hong Wu, Jianlong Pei, Yu Xu, Rui Wang, Kongyang Zhu, Haifeng He, Hao Ma, Le Tao, Yuchun Wang, Tianyou Bai, Yang Yang, Jiajing Zheng, Qu Shen, Shaoqing Wen, Li Jin, Guoke Chen, Chuan-Chao Wang |
-| **日期** | 2026-12-03 |
-| **DOI** | [10.1126/science.aeb5120](https://doi.org/10.1126/science.aeb5120) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science, Volume 394, Issue 6828, December 2026.
+The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO
+                     2 
+                    solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.
 
 </details>
 
@@ -1288,7 +1240,7 @@ Science Advances, Volume 12, Issue 49, December 2026.
 ---
 ### 3. Nanoscale interfaces suppress fatigue damage in mineralized tissues
 
-> **纳米级界面抑制矿化组织中的疲劳损伤**
+> **纳米级界面抑制矿化组织的疲劳损伤**
 
 | | |
 |---|---|
