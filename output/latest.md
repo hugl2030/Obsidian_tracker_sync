@@ -1,30 +1,30 @@
 ---
-date: 2026-12-07
+date: 2026-12-08
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-07
+# 📰 期刊每日速递 · 2026-12-08
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **40** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **42** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Precursor Dimensionality Governs Ion Transport in Amorphous Sodium Oxychloride Electrolytes
+### 1. Regulating the Solution-to-Solid Evolution of Thin Wide-Bandgap Perovskites for Semitransparent Photovoltaics
 
-> **前体的维数决定非晶态氯氧化钠电解质中的离子传输**
+> **调控薄宽带隙钙钛矿从溶液到固体的演变，用于半透明光伏器件**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Xuebing Yan, Qianhe Xu, Yang Huang, Liwei Jiang et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/acsenergylett.6c03198](https://doi.org/10.1021/acsenergylett.6c03198) |
+| **作者** | Mingyue Wang, Pengjie Zhang, Chenxi Li, Runbo Zhao et al. |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/acsenergylett.6c02702](https://doi.org/10.1021/acsenergylett.6c02702) |
 
 **🔑 核心价值**：（暂无）
 
@@ -34,73 +34,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Mechanochemical ball milling of sodium salts and metal halides yields amorphous Na+ solid electrolytes, yet the role of sodium-salt precursor topology remains underexplored. Here, using TaCl5 as a metal halide precursor, we identify the dimensionality of sodium salts as a key descriptor for ion transport. Comparing electrolytes derived from zero-dimensional (0D) isolated tetrahedral salts (Na3PO4, Na4SiO4) against those from one-dimensional (1D) chain-structured salts (NaPO3, Na2SiO3), we demonstrate that sodium precursor topology dictates the local coordination environment and Na+ mobility. Electrolytes synthesized from 0D salts exhibit intrinsically higher ionic conductivity compared to their 1D counterparts. Furthermore, we reveal that mechanical disruption of the 1D framework significantly enhances Na+ conductivity, confirming that the persistence of long anionic chains impedes Na+ transport. These findings establish a direct correlation between salt precursor dimensionality and the ion transport properties of the amorphous electrolytes, offering a new design paradigm for the structural engineering of high-performance solid-state sodium-ion electrolytes.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Space-Charge-Mediated Pre-lithiated
-                     n 
-                    -Type Organic Material Achieving a 3.35 V Voltage Plateau in Organic Solid Batteries
-
-> **空间电荷介导的预锂化
-                     n 
-                    型有机材料在有机固态电池中实现3.35 V电压平台**
-
-| | |
-|---|---|
-| **期刊** | ACS Energy Letters |
-| **作者** | Linwei Zhao, Conghui Zhang, Yunqi Jia, Yunshu Zeng et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/acsenergylett.6c03171](https://doi.org/10.1021/acsenergylett.6c03171) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   n-Type organic electrode materials have emerged as candidates for next-generation electrochemical energy storage, owing to their theoretical specific capacities and derivation from plant-based feedstocks. However, their intrinsically low redox potential (typically &lt;3 V vs Li+/Li) remains a long-standing bottleneck that hinders practical implementation. Herein, we report a molecular design strategy that incorporates spatially adjacent carbonyl groups onto a rigid benzene backbone, with precise proximity to the redox-active sites, enabling elevation of the operating potential. Guided by this concept, we developed lithiated 1,4-dihydroxyanthraquinone (Li2-1,4-DHAQ) as an organic cathode material. This designed compound exhibits a discharge plateau of 3.4 V vs Li+/Li, coupled with low specific cost (0.06 $ Wh−1) and ambient air stability. The space-charge-regulated organic cathode delivers gravimetric energy storage performance comparable to that of conventional LiFePO4, indicating its potential as a competitive alternative for lithium-ion batteries.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Defect-Dependent Adsorption-Site Preferences of Initial CO2 Reduction Intermediates on Cu from Embedded Correlated Wavefunction Theory
-
-> **基于嵌入相关波函数理论的初始CO2还原中间体在Cu上缺陷依赖性吸附位点偏好性**
-
-| | |
-|---|---|
-| **期刊** | ACS Energy Letters |
-| **作者** | Vidushi Sharma, John Mark P. Martirez, Emily A. Carter |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/acsenergylett.6c02940](https://doi.org/10.1021/acsenergylett.6c02940) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   Electrochemical CO2 reduction (eCO2R) on Cu depends on surface morphology, yet how point defects shape intermediate thermodynamics remains incompletely understood. Using embedded correlated wavefunction (ECW) theory with density functional embedding theory, we determine how Cu vacancies and adatoms on Cu(111) and Cu(100) alter adsorption-site thermodynamic preferences of *CO, *COH, and *CHO. *CO consistently prefers atop Cu, with undercoordinated Cu adatoms providing particularly favorable binding, consistent with experiments showing CO stabilizes low-coordination Cu motifs. *COH and *CHO exhibit stronger defect- and facet-dependent preferences: *COH favors high-coordination hollow/hollow-like environments, especially on Cu(100), whereas *CHO favors bidentate binding adjacent to vacancies or adatoms. Semilocal density-functional theory under-resolves competing adsites and sometimes predicts different site orderings, particularly for dative bonding motifs. ECW identifies defect-dependent reactant and product configurations relevant to eCO2R kinetics, motivating hypotheses that vacancies may enhance *CO reduction to *COH, adatoms may inhibit it, and both defects may favor *CHO formation relative to defect-free surfaces. Verification will require evaluation of potential-dependent kinetics.
+                   Semitransparent wide-bandgap (WBG) perovskites require thin absorbers for visible transmission, making recombination and carrier collection sensitive to solution-to-solid conversion. How a molecular regulator’s interaction environment evolves during this process and affects the final electronic and strain states remains unclear. Here, 1-(4-methoxyphenyl)-1H-imidazole (MOPI) regulates the solution-to-solid evolution of 1.72 eV WBG perovskites. MOPI perturbs FA-containing precursor species, alters intermediate-state conversion, and yields distinct intergranular, Pb/I electronic, and residual-strain responses after crystallization. We describe this phase-dependent evolution of experimentally observed molecular and structural signatures as phase-adaptive molecular regulation. The modified films exhibit reduced nonradiative recombination and improved carrier collection. Semitransparent devices reach 19.18% PCE at 35.37% AVT (6.78% LUE), while 12.8 cm2 minimodules deliver 16.21% PCE. These results identify molecular interaction evolution during film formation as a design dimension for thin semitransparent perovskites.
 
 </details>
 
@@ -114,19 +48,26 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Rational Engineering of Physical Features in Immunomodulatory Nanoparticles and Biomaterials
+### 1. Molecularly Regulated Soft Electrodes Enable High‐Efficiency Fully Stretchable Organic Photovoltaics
 
-> **免疫调节纳米颗粒和生物材料中物理特征的合理工程设计**
+> **分子调控软电极实现高效全柔性有机光伏器件**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Shashaank A. Venkatesh, 
-Alexander M. Cryer, 
-Jessie Ong, 
-Natalie Artzi |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1002/adma.75822](https://doi.org/10.1002/adma.75822) |
+| **作者** | Wenchao Zhao, 
+Linghui Qi, 
+Chenxi He, 
+Liujia Fan, 
+Shuiwang Lv, 
+Dexia Han, 
+Changlei Xia, 
+Sunsun Li, 
+Bektur Azimov, 
+Qunping Fan, 
+Long Ye |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1002/adma.76027](https://doi.org/10.1002/adma.76027) |
 
 **🔑 核心价值**：（暂无）
 
@@ -147,24 +88,21 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Extracellular Matrix Reprogramming Enables Durable Suppression of Adaptive RAS Signaling for Cancer Therapy
+### 2. Mitochondria‑Super‑Enriched Extracellular Vesicle Microspheres for Osteoarthritis Therapy
 
-> **细胞外基质重编程实现对适应性RAS信号传导的持久抑制，用于癌症治疗**
+> **线粒体超富集胞外囊泡微球用于骨关节炎治疗**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Wenbo Yin, 
-Yue Wang, 
-Wang Yu, 
-Ru Zhao, 
-Liming Miao, 
-Xiaoyu Zhao, 
-Xiaodan Jia, 
-Jinghong Li, 
-Xiue Jiang |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1002/adma.76033](https://doi.org/10.1002/adma.76033) |
+| **作者** | Qingle Ma, 
+Yihan Li, 
+Muhetaierjiang Mutailifu, 
+Chunxiang Sheng, 
+Shifeng Ling, 
+Wenguo Cui |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1002/adma.76047](https://doi.org/10.1002/adma.76047) |
 
 **🔑 核心价值**：（暂无）
 
@@ -185,20 +123,29 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Oriented and Self‐Passivated Perovskite Thick Films via Dynamic Heterotemplated Growth for Monolithic Low‐Dose X‐Ray Detectors
+### 3. Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries
 
-> **通过动态异质模板生长制备用于单片低剂量X射线探测器的取向和自钝化钙钛矿厚膜**
+> **临界缠结密度作为高能量密度锂-硫电池自支撑碳纳米管-硫正极的通用几何判据**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Hui Liu, 
-Jing Wang, 
-Ming Liu, 
-Deren Yang, 
-Yanjun Fang |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1002/adma.76026](https://doi.org/10.1002/adma.76026) |
+| **作者** | Junyoung Heo, 
+Youngoh Kim, 
+Joohyun Kim, 
+Hawon Gu, 
+Dong‐Hee Kim, 
+Geunmi Kim, 
+Suhyeon Lim, 
+You‐Jin Lee, 
+Jinhyeok Heo, 
+Doohun Kim, 
+Joong Tark Han, 
+Seung‐Wook Eom, 
+Kang‐Jun Baeg, 
+Jun‐Woo Park |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1002/adma.76041](https://doi.org/10.1002/adma.76041) |
 
 **🔑 核心价值**：（暂无）
 
@@ -221,16 +168,22 @@ Advanced Materials, EarlyView.
 ---
 ## Angewandte Chemie
 
-### 1. Correction to “Activatable Semiconducting Polymer Pro‐Nanomodulators for Deep‐Tissue Sono‐Immunotherapy of Orthotopic Pancreatic Cancer”
+### 1. Reversible Nitrogen Fixation Reaction Drives Highly Efficient Li–N2 Batteries
 
-> **“用于原位胰腺癌深部组织超声免疫治疗的可活化半导体聚合物前纳米调节剂”的勘误**
+> **可逆氮固定反应推动高效锂-N2电池的发展**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | N/A |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1002/anie.7928414](https://doi.org/10.1002/anie.7928414) |
+| **作者** | Yi Wang, 
+Xinlong Fu, 
+Changshui Huang, 
+Ruiqiao Wu, 
+Jingxiang Yang, 
+Feng He, 
+Yuliang Li |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1002/anie-26-23595](https://doi.org/10.1002/anie-26-23595) |
 
 **🔑 核心价值**：（暂无）
 
@@ -239,7 +192,7 @@ Advanced Materials, EarlyView.
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, Volume 65, Issue 50, 7 December 2026.
+Angewandte Chemie International Edition, EarlyView.
 
 </details>
 
@@ -251,30 +204,21 @@ Angewandte Chemie International Edition, Volume 65, Issue 50, 7 December 2026.
 </details>
 
 ---
-### 2. Inside Back Cover: Transient Potential‐Driven Ir‐Site Response Regulates Lattice‐Oxygen Participation (Angew. Chem. Int. Ed. 50/2026)
+### 2. Cooperative Catalysis‐Enabled Asymmetric Synthesis of Heterohelicenes Bearing Dual Helical and Axial Allene Chirality
 
-> **封底内页：瞬态电位驱动的铱位响应调节晶格氧的参与（Angew. Chem. Int. Ed. 50/2026）**
+> **具有双螺旋和轴向丙二烯手性的杂螺烯的协同催化不对称合成**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Siyu Wang, 
-Sicheng Li, 
-Zihan Yang, 
-Longfei Hu, 
-Wenzhi Li, 
-Xiangjun Wei, 
-Yong Jiang, 
-Zhen Liu, 
-Xing Chen, 
-Tiantian Li, 
-Yuanhua Sun, 
-Lanyue Zhang, 
-Wei Zhang, 
-Linlin Cao, 
-Tao Yao |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1002/anie.2026-m0111093800](https://doi.org/10.1002/anie.2026-m0111093800) |
+| **作者** | Yu‐Die Wang, 
+Jin Sun, 
+Wen‐Yu Luan, 
+Jing‐Yi Bai, 
+Chun Ma, 
+Feng Shi |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1002/anie-26-25840](https://doi.org/10.1002/anie-26-25840) |
 
 **🔑 核心价值**：（暂无）
 
@@ -283,7 +227,7 @@ Tao Yao |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, Volume 65, Issue 50, 7 December 2026.
+Angewandte Chemie International Edition, EarlyView.
 
 </details>
 
@@ -295,28 +239,23 @@ Angewandte Chemie International Edition, Volume 65, Issue 50, 7 December 2026.
 </details>
 
 ---
-### 3. Inside Front Cover: Operando Identification of Ni dz2 Orbital Descriptor Governing Urea Oxidation Electrocatalysis (Angew. Chem. Int. Ed. 50/2026)
+### 3. Conductive Mechanically Interlocked Polymer Materials: From Molecular Topology to Functional Applications
 
-> **内封：表征尿素氧化电催化的Ni dz2轨道描述符的原位鉴定（Angew. Chem. Int. Ed. 50/2026）**
+> **导电机械互锁聚合物材料：从分子拓扑到功能应用**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Tai Ying Lai, 
-Kuan‐Hsu Chen, 
-Shih‐Wei Cheng, 
-You‐Chiuan Chu, 
-Chia‐Shuo Hsu, 
-Hirofumi Ishii, 
-Nozomu Hiraoka, 
-Hsiao‐Chien Chen, 
-Kuang‐Yen Chiu, 
-Hsu‐Hsiu Cheng, 
-Heng‐Liang Wu, 
-Hui‐Lung Chen, 
-Hao Ming Chen |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1002/anie.2026-m0111094500](https://doi.org/10.1002/anie.2026-m0111094500) |
+| **作者** | Xuan Liu, 
+Jingxi Deng, 
+Xiangxiang Xu, 
+Qinyi Liu, 
+Chenyu Lu, 
+Zhaoming Zhang, 
+Xuzhou Yan, 
+Xue Yang |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1002/anie-26-24410](https://doi.org/10.1002/anie-26-24410) |
 
 **🔑 核心价值**：（暂无）
 
@@ -325,7 +264,7 @@ Hao Ming Chen |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, Volume 65, Issue 50, 7 December 2026.
+Angewandte Chemie International Edition, EarlyView.
 
 </details>
 
@@ -339,20 +278,22 @@ Angewandte Chemie International Edition, Volume 65, Issue 50, 7 December 2026.
 ---
 ## JACS
 
-### 1. DNA-Programmed Bottom-Up
-Assembly of Single-Molecule
-Electronic Devices
+### 1. Bipyridine-Crown Ethers:
+A Dual Platform for Active
+Template CuAAC and Crown Ether-Mediated Synthesis of Rotaxanes and
+Catenanes
 
-> **DNA编程的自下而上
-单分子电子器件的
-电子器件**
+> **联吡啶-冠醚：
+用于活性
+模板CuAAC和冠醚介导的索烃和
+链烷的合成**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Xiaojing Wang, Jia Wang, Yu Cao, Minqian Liu et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/jacs.6c19614](https://doi.org/10.1021/jacs.6c19614) |
+| **作者** | Fei-Yu Zhou, Peter R. Gallagher, Qilong Sun, Yi Zhang et al. |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/jacs.6c17580](https://doi.org/10.1021/jacs.6c17580) |
 
 **🔑 核心价值**：（暂无）
 
@@ -362,7 +303,7 @@ Electronic Devices
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Electronic devices operating through individual molecules provide a route to the ultimate limit of device miniaturization, but their construction still relies predominantly on top-down fabrication to define electrodes at dimensions approaching those of the molecular component. Here we develop a bottom-up strategy in which programmable DNA self-assembly defines the nanoscale source and drain electrodes of single-molecule electronic devices. The strategy is achieved by folding a DNA scaffold into a bowtie shape with atomic-scale precision, enabling two DNA-encoded gold nanorods to be placed on this bowtie as needed to form sub-2-nm electrode gaps that match the dimensions of a target functional molecule. Sub-2-nm electrode gaps can be formed in parallel through a single-step DNA-origami-directed self-assembly process. By integrating these self-assembled electrode pairs with lithographically defined electrical contacts, we demonstrate functional molecule transistors and diodes. Furthermore, by using capillary-force-driven assembly of these bowtie structures in combination with lithographic approaches, we estimate a theoretical maximum integration density of up to 6 × 107 electrode gaps per square millimeter. In addition, parallel DNA origami assembly could reduce the electrode-pair pitch to 55 nm, potentially enabling even higher integration densities. Our results establish programmable self-assembly as a bottom-up route for constructing and integrating molecular electronic devices.
+                   Active template Cu-mediated alkyne–azide cycloaddition (AT-CuAAC) and crown ether-mediated amine functionalization (AT-CEAF) reactions stand out for their efficiency, simplicity and substrate scope but rely on different macrocycle structures. We show that readily available bipyridine-crown ether macrocycles mediate both reaction manifolds, enabling the efficient synthesis of rotaxanes and catenanes using a single macrocycle platform. We further demonstrate that the bipyridine-crown motif can be readily modified to impart additional function while retaining AT-CuAAC and AT-CEAF activity, as exemplified by a macrocycle that enables the synthesis of mechanically caged rotaxanes and stereoselective mechanical bond formation.
 
 </details>
 
@@ -374,22 +315,20 @@ Abstract
 </details>
 
 ---
-### 2. Signaling-Inspired
-Synthetic GPCR–G Protein
-Miniatures for Studying Mechanistic Pharmacology and High-Throughput
-Ligand Discovery
+### 2. Selective Fluorine
+Decoration Programs Multiguest
+Encapsulation in Supramolecular Nanocages
 
-> **信号启发型
-合成GPCR–G蛋白
-用于研究作用机制药理学和高通量
-配体发现**
+> **选择性氟化
+修饰方案 多客体
+在超分子纳米笼中封装**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Ting Li, Yingyi Zhang, Yujin Lin, Mei Lv et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/jacs.6c17874](https://doi.org/10.1021/jacs.6c17874) |
+| **作者** | Tània Pèlachs, Clara Sabrià, Theresa K. Mautz, Leire Rubio et al. |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/jacs.6c21739](https://doi.org/10.1021/jacs.6c21739) |
 
 **🔑 核心价值**：（暂无）
 
@@ -399,7 +338,7 @@ Ligand Discovery
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   G protein-coupled receptors (GPCRs) provide a versatile platform for studying transmembrane signaling, interrogating pharmacological properties of different ligands and developing new methods for mechanistic characterizations and drug discovery. Inspired by transient interactions between GPCRs and the G protein α-subunit (Gα) during signal transduction following extracellular stimuli, we designed a synthetic protein miniature by tandem coupling GPCRs and Gα using a circularly permuted HaloTag (cpHalo). Using β2-adrenergic receptor (β2AR) as a template to construct Gαs-cpHalo-β2AR (βΗGs), binding of β2AR ligands could be sensed by the visible absorbance changes from the cpHalo moiety of the miniature. We next fabricated affinity chromatography columns with covalently immobilized βHGs through a biorthogonal reaction. With the column, the synergetic effects between ligand binding to the receptor and GTP association with Gα were assessed. This synthetic synergy recapitulating the interaction cascade along GPCR–Gα signaling can be quantitatively indexed for interrogating action modes of different ligand types such as agonist and antagonist, and orthosteric and allosteric. We extended this strategy for measuring ligand-stimulated couplings between muscarinic acetylcholine receptor M3 (M3R) and Gαq (MHGq) as well as between serotonin 1A receptor (5-HT1AR) and Gαi (HHGi). We further integrated this strategy with different DNA-encoded chemical libraries (DELs) and identified compounds XC267 and BPA-1 binding to β2AR and 5-HT1AR, respectively, with agonist properties in different biological models. Taken together, this study presents a signaling-inspired and structure-based synthetic protein platform for characterizing molecular binding and action mode for GPCR ligands, which could play a role in facilitating drug discovery process for identifying novel chemotypes.
+                   Fluorine decoration is a useful strategy to tune the structural and functional properties of supramolecular cavities. In this work, we explore the impact of incorporating fluorine into one or both structural synthons of Pd-based tetragonal prismatic nanocages, yielding three fluorinated cages: 1F, 2F, and 4F·(BF4)8. These systems enable fine control over cavity size, as confirmed by NMR spectroscopy, HRMS, and molecular dynamics simulations. Host–guest studies reveal that fluorination modulates binding affinity through a combination of steric and electronic effects. Incorporation of fluorine atoms on the Pd-clip (1F·(BF4)8) leads to cage expansion, suppressing C60 encapsulation while enabling the binding of larger guests such as C60⊂[10]CPP. Conversely, fluorination of the porphyrin panels preserves fullerene binding but hinders [8]CPP encapsulation (2F·(BF4)8) due to unfavorable interactions within the cavity. Moreover, Zn···N coordination promotes cooperative binding, leading to the formation of ternary matryoshka-like assemblies involving [8]CPP and adamantane derivatives. The fully fluorinated 4F·(BF4)8 cage exhibits intermediate behavior compared to 1F and 2F. The formation of these matryoshka-like assemblies reveals the remarkable capacity of fluorinated nanocages to organize into complex hierarchical architectures. By demonstrating that fluorination can precisely modulate cavity size, rigidity, and guest selectivity, this work opens new avenues for the rational design of advanced multicomponent supramolecular systems with enhanced functionality.
 
 </details>
 
@@ -411,18 +350,18 @@ Abstract
 </details>
 
 ---
-### 3. Lipid Tail Geometry
-Drives Lipoprotection
+### 3. A Silylene-Stabilized
+Silylyne
 
-> **脂质尾部几何形状
-驱动脂质保护**
+> **硅亚基稳定的
+硅亚烯**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Logan Tenney, Lukas Lüthy, Leo Qi, Carlynda Lee et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/jacs.6c20560](https://doi.org/10.1021/jacs.6c20560) |
+| **作者** | Ming Chen, Shaozhi Du, Fanshu Cao, Kaiyip Chan et al. |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/jacs.6c05120](https://doi.org/10.1021/jacs.6c05120) |
 
 **🔑 核心价值**：（暂无）
 
@@ -432,7 +371,7 @@ Drives Lipoprotection
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Human diets vary widely in their fatty acid composition. Saturated and trans-fatty acids can induce cellular stress and lipotoxicity, whereas certain unsaturated fatty acids can mitigate these effects. Lipotoxicity and lipoprotection are generally viewed as multifactorial processes, involving metabolism, redox state, protein interactions, and membrane fluidity. Here, we introduce conformationally defined fatty acids to probe if a bent lipid-tail geometry is sufficient for lipoprotection from palmitic acid-induced lipotoxicity. We find that syn-cyclopropylstearic and syn-cyclobutylstearic acids efficiently rescue lipotoxicity, whereas their corresponding anti isomers are less lipoprotective. Lipidomics analysis shows that these analogs are comparably incorporated into phospholipids and neutral lipids, while d3-palmitic acid isotope tracing demonstrates that lipoprotection does not correlate with increased routing of palmitic acid into triacylglycerols, providing new insights into the mechanism of lipotoxicity and protection. Together, our findings establish lipid tail geometry as a key determinant of fatty acid lipoprotective properties and introduce structurally defined fatty acids as chemical tools for dissecting structure-dependent lipid biology.
+                   As heavier analogues of carbynes, silylynes have long attracted scientific interest because of their unique electronic structures. They serve as important intermediates in silicon-based chemical vapor deposition processes and have potential for applications in organic synthetic chemistry. However, their typically short-lived nature and pronounced instability have hindered the detailed characterization in the condensed phase. Here, we report the isolation, characterization, and reactivity study of a silylene-stabilized silylyne. Electron paramagnetic resonance and computational analyses reveal that the silylyne possesses a doublet ground state with an unpaired electron predominantly localized at the silicon center (92%). The chemical behavior of the silylyne demonstrates facile one- and three-electron oxidation processes at the silicon center. Furthermore, the silylyne can undergo further reduction to form intriguing silacyclic compounds. This research offers fundamental insights into the electronic structure and reactivity of silylynes.
 
 </details>
 
@@ -446,20 +385,16 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Enhanced Enantiomer
-Discrimination with Chiral Surface
-Plasmons
+### 1. Twin-Boundary-Induced Nonrelativistic Spin Splitting
 
-> **手性表面等离激元
-手性表面等离激元
-增强对映异构体分辨**
+> **孪晶界诱导的非相对论性自旋劈裂**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Sang Hyun Park, Phaedon Avouris, Jennifer A. Dionne, Joshua D. Caldwell et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/acs.nanolett.6c04134](https://doi.org/10.1021/acs.nanolett.6c04134) |
+| **作者** | Kristoffer Eggestad, Marc Vila, Sverre M. Selbach, Sinéad M. Griffin |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/acs.nanolett.6c05423](https://doi.org/10.1021/acs.nanolett.6c05423) |
 
 **🔑 核心价值**：（暂无）
 
@@ -469,7 +404,7 @@ Plasmons
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Strong light–matter coupling in chiral cavities has been proposed as an effective way to selectively interact with an enantiomer that shares the same handedness as the cavity’s chiral mode. We show that surface plasmons supported by a two-dimensional chiral sheet discriminate enantiomers more efficiently than chiral optical cavities. A quantum-electrodynamic treatment is developed to incorporate the molecule’s electric and magnetic dipole moments. We show that the discrimination factor for a chiral plasmon can exceed that of the chiral-mirror cavity by almost an order of magnitude due to stronger field confinement. We also examine the effect of introducing a reflector to further enhance the field confinement and show that a chiral reflector can provide an additional few-fold enhancement to the chiral discrimination factor.
+                   Nonrelativistic spin splitting (NRSS) is drawing considerable attention due to its potential impact in next-generation spintronic devices. While NRSS is typically restricted to materials with particular symmetry constraints, here we demonstrate, using density functional theory and tight-binding transport calculations, that twin boundaries can induce NRSS in magnetic systems where it is otherwise forbidden. We study two representative systems: tetragonal perovskite oxide BiCoO3 with 90° ferroelastic domain walls and rhombohedral layered delafossite-type oxide CoO2, supporting 71°, 109°, and 135° twin boundaries. If these boundaries coexist with ferromagnetic domain walls, they produce NRSS like that of d-wave altermagnets, with nodal surfaces dictated by the symmetry of the supercell containing the twin boundary. Tight-binding models further elucidate how the NRSS and transport properties scale with domain size and density. Our results identify twin-boundary engineering as a versatile route to realize and control spin splitting in a broader class of materials.
 
 </details>
 
@@ -481,18 +416,18 @@ Abstract
 </details>
 
 ---
-### 2. Ferroelectric Tuning of Magnetic-Symmetry-Dependent
-Topological Phases in a van der Waals Multiferroic Heterobilayer
+### 2. Efficient Interlayer Interactions in Nonplanar Molecule/Transition-Metal
+Dichalcogenide Two-Dimensional Heterostructure
 
-> **磁对称性依赖性拓扑相的
-范德华多铁性异质双层中的拓扑相**
+> **非平面分子/过渡金属中的高效层间相互作用
+二硫化物二维异质结构中高效的层间相互作用**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Wei Li, Shuai Dong, Jun-Jie Zhang |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/acs.nanolett.6c05347](https://doi.org/10.1021/acs.nanolett.6c05347) |
+| **作者** | Johann Alvarez, Kamal Harrison, John Koptur-Palenchar, Miguel Gakiya-Teruya et al. |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/acs.nanolett.6c05157](https://doi.org/10.1021/acs.nanolett.6c05157) |
 
 **🔑 核心价值**：（暂无）
 
@@ -502,7 +437,7 @@ Topological Phases in a van der Waals Multiferroic Heterobilayer
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Magnetic symmetry provides an effective way to engineer diverse band topologies. Here, we identify magnetic-symmetry engineering in the multiferroic CrGeTe3/In2Se3 van der Waals heterobilayer. Ferroelectric polarization in the In2Se3 layer induces distinct interfaces and electronic structures under different magnetic ground states, enabling electrically controllable band topology. The intrinsic ferromagnetic phase is predicted to host a time-reversal-symmetry-broken quantum spin Hall state when the polarization points outward from the CrGeTe3 layer, whereas the other interface is topologically trivial. Moreover, strain-driven magnetic transitions further lead to various magnetoelectric–topological couplings and Hall transport responses. These results reveal that the combined control of ferroelectric polarization and magnetic ordering provides a promising platform for electrically tunable topological spintronics.
+                   Integration of molecules and two-dimensional (2D) atomic materials offers new opportunities for hybrid electronic devices. Most progress has focused on interfacing planar molecules. In contrast, incorporating nonplanar molecules into 2D heterostructures remains challenging due to the three-dimensional orientations of ligands. Here we investigate interlayer interactions between discrete nonplanar spin-crossover (SCO) molecules, [Fe(tBu2qsal)2] (FTBQS), monolayer transition metal dichalcogenides (TMDs), and hexagonal boron nitride (hBN) spacers through optical spectroscopies. FTBQS features bulk molecular crystal layers and can be mechanically exfoliated, enabling deterministic assembly of clean hybrid heterostructures. Robust photoluminescence (PL) quenching, even with an hBN spacer, indicates efficient Förster resonance energy transfer with a long decay distance. Gate-dependent optical spectroscopy further identifies charge transfer from the doping shifts in the TMD layers due to the TMD/FTBQS electronic band alignment. Our results establish efficient interlayer interactions between nonplanar, discrete molecules and 2D crystals for hybrid electrical, optical, and spintronic devices.
 
 </details>
 
@@ -514,22 +449,20 @@ Abstract
 </details>
 
 ---
-### 3. Multigap Superconductivity
-in Ising Superconductors:
-The Case of (LaSe)1.14(NbSe2)m Misfit
-Layer Compounds
+### 3. Reconfigurable
+Exciton–Polariton Logic Gates
+in Ultrathin Multilayer WS2 Waveguides
 
-> **伊辛超导体中的
-在伊辛超导体中：
-(LaSe)1.14(NbSe2)m错配层化合物
-层状化合物**
+> **可重构
+激子-极化子逻辑门
+超薄多层WS2波导中的**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Alexandra Palacio-Morales, Tomas Samuely, Ludovica Zullo, Raphaël T. Leriche et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1021/acs.nanolett.6c04743](https://doi.org/10.1021/acs.nanolett.6c04743) |
+| **作者** | Woo Hun Choi, Seong Won Lee, Su-Hyun Gong |
+| **日期** | 2026-12-08 |
+| **DOI** | [10.1021/acs.nanolett.6c04498](https://doi.org/10.1021/acs.nanolett.6c04498) |
 
 **🔑 核心价值**：（暂无）
 
@@ -539,7 +472,7 @@ Layer Compounds
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Strong spin–orbit coupling and broken inversion symmetry in transition metal dichalcogenides give rise to Ising superconductivity. Recently, Ising superconductivity has been demonstrated in bulk misfit-layer compounds, consisting of NbSe2 layers interleaved with structurally incommensurate rocksalt LaSe layers. Here, we investigate the superconductivity of misfit superconductors (LaSe)1.14(NbSe2) and (LaSe)1.14(NbSe2)2 using directional scanning tunneling spectroscopy. We uncover a fragile gap on the Γ-centered Fermi-surface pocket that coexists with a robust, intrinsic gap on the K and K′ pockets. These features are in quantitative agreement with momentum-resolved gaps Δ(k) obtained from anisotropic Migdal–Eliashberg calculations. The strong sensitivity of the superconducting state to a nonmagnetic disorder points to pairing beyond conventional s-wave symmetry. These results establish NbSe2-based misfit compounds as a bulk platform in which charge transfer tunes the Fermi level and enables the exploration of multigap superconductivity and potential unconventional pairing states under strong Ising spin–orbit coupling.
+                   Multilayer transition metal dichalcogenides combine high refractive indices and strong exciton resonances, enabling ultrathin waveguides supporting guided exciton–polaritons without external cavities. Such waveguides offer a compact route to on-chip nanophotonic components with subwavelength confinement, micrometer-scale footprints, and tunable effective refractive indices. In this study, we propose and experimentally demonstrate all-optical logic operations using ultrathin multilayer tungsten disulfide waveguides. By exploiting linear interference between guided exciton–polariton modes in beam-combining structures, we realize the optical logic gate operations of AND, OR, and NOT. We further demonstrate a cascaded universal NAND gate by combining these operations, establishing a functionally complete logic primitive. Local optical pumping modulates the effective refractive index and redistributes interference-dependent output intensities, enabling a transition from AND to OR-type classification with recalibration of the decision threshold. Our results highlight the potential for ultracompact, reconfigurable, all-optical logic devices and nanophotonic elements based on transition metal dichalcogenide materials.
 
 </details>
 
@@ -553,16 +486,16 @@ Abstract
 ---
 ## Nature
 
-### 1. Festive wishes from  Nature
+### 1. Cut marks and a smashed skull reveal evidence of ancient elephant butchery
 
-> **来自大自然的节日祝福**
+> **切割痕迹和破碎的头骨揭示了古代大象屠宰的证据**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | N/A |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/d41586-026-03727-3](https://doi.org/10.1038/d41586-026-03727-3) |
+| **作者** | Benjamin Thompson, Nick Petrić Howe |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/d41586-026-04029-4](https://doi.org/10.1038/d41586-026-04029-4) |
 
 **🔑 核心价值**：（暂无）
 
@@ -571,7 +504,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-03727-3 A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.
+Nature, Published online: 09 December 2026;  doi:10.1038/d41586-026-04029-4 Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.
 
 </details>
 
@@ -583,16 +516,16 @@ Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-03727-3 A sp
 </details>
 
 ---
-### 2. Research careers should extend beyond university walls
+### 2. Breakthrough ‘metalens’ tech could transform medicine — and your phone
 
-> **研究职业不应局限于大学校园**
+> **突破性的“超透镜”技术有望改变医学——以及您的手机**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Muhammed Burak Yücel |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/d41586-026-04008-9](https://doi.org/10.1038/d41586-026-04008-9) |
+| **作者** | Katherine Bourzac |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/d41586-026-03962-8](https://doi.org/10.1038/d41586-026-03962-8) |
 
 **🔑 核心价值**：（暂无）
 
@@ -601,7 +534,7 @@ Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-03727-3 A sp
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-04008-9 Research careers should extend beyond university walls
+Nature, Published online: 09 December 2026;  doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.
 
 </details>
 
@@ -613,16 +546,16 @@ Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-04008-9 Rese
 </details>
 
 ---
-### 3. We should plan for the possibility of AI suffering
+### 3. China is the global leader in clinical trials — and it’s changing what drugs get made
 
-> **我们应该为人工智能可能遭受痛苦的情况做好准备**
+> **中国是临床试验的全球领导者，正在改变药物的生产方式**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Morten Overgaard |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/d41586-026-04006-x](https://doi.org/10.1038/d41586-026-04006-x) |
+| **作者** | Mohana Basu |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/d41586-026-03918-y](https://doi.org/10.1038/d41586-026-03918-y) |
 
 **🔑 核心价值**：（暂无）
 
@@ -631,7 +564,7 @@ Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-04008-9 Rese
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 08 December 2026;  doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering
+Nature, Published online: 09 December 2026;  doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.
 
 </details>
 
@@ -737,16 +670,16 @@ Nature Chemistry, Published online: 07 December 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Mechanism of the hydrated-electron generation from organic chromophores in bulk and at the air-water interface
+### 1. Experimental observation of milliradian-resolved metasurface angular multiplexing
 
-> **有机发色团在本体和空气-水界面处产生水合电子的机理**
+> **毫弧度分辨超表面角度复用的实验观测**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Hui Dong, Hongyang Wang, Ruisi Chang, Xiufang Song et al. |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41467-026-80465-0](https://doi.org/10.1038/s41467-026-80465-0) |
+| **作者** | Yanjun Bao, Zhijun Tang, Zehao Dong, Zhengjie Liang et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41467-026-80012-x](https://doi.org/10.1038/s41467-026-80012-x) |
 
 **🔑 核心价值**：（暂无）
 
@@ -755,7 +688,7 @@ Nature Chemistry, Published online: 07 December 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-026-80465-0 Hydrated electrons drive various chemical reactions, but how organic chromophores generate them remains unclear. This study reveals that coupled solute-solvent dynamics governs the delayed charge-transfer-to-solvent and hydrated-electron formation.
+Nature Communications, Published online: 09 December 2026;  doi:10.1038/s41467-026-80012-x Using two cascaded metasurfaces, researchers switch holographic images with incidence angle steps of about 2 milliradians and encode 121 independent images within a narrow angular window, greatly expanding angle-multiplexed optical capacity.
 
 </details>
 
@@ -767,16 +700,16 @@ Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense
+### 2. Dual inhibition of radical generation enables durable diatomic catalysts for acidic oxygen reduction
 
-> **作者勘误：病毒劫持FPN1以破坏铁的潴留并抑制宿主防御**
+> **双重抑制自由基生成实现用于酸性氧还原的耐用双原子催化剂**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Li Tong, Jie Wang, Yunjin Ma, Chunying Wang et al. |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41467-026-79195-0](https://doi.org/10.1038/s41467-026-79195-0) |
+| **作者** | Hong Huang, Xinyi Li, Xiaoyuan Sun, Jizheng Feng et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41467-026-80100-y](https://doi.org/10.1038/s41467-026-80100-y) |
 
 **🔑 核心价值**：（暂无）
 
@@ -785,7 +718,7 @@ Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-026-79195-0 Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense
+Nature Communications, Published online: 09 December 2026;  doi:10.1038/s41467-026-80100-y Radical damage limits the durability of iron-cobalt catalysts for acidic oxygen reduction. Here, the authors report that iron oxide clusters suppress hydrogen peroxide formation and radical generation, improving the durability of iron-cobalt dual-atom catalysts in practical fuel cells.
 
 </details>
 
@@ -797,16 +730,16 @@ Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Encoding local error signals by breaking the balance of excitation and inhibition
+### 3. DYRK1A lactylation-driven feedback loop promotes chemotherapy resistance in esophageal cancer
 
-> **通过打破兴奋和抑制的平衡来编码局部误差信号**
+> **DYRK1A乳酸化驱动的反馈环促进食管癌的化疗耐药性**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Julian Rossbroich, Friedemann Zenke |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41467-026-79423-7](https://doi.org/10.1038/s41467-026-79423-7) |
+| **作者** | Simin Zhao, Xiangyu Wang, Chengjuan Zhang, Haibo Sun et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41467-026-80156-w](https://doi.org/10.1038/s41467-026-80156-w) |
 
 **🔑 核心价值**：（暂无）
 
@@ -815,7 +748,7 @@ Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 08 December 2026;  doi:10.1038/s41467-026-79423-7 Neurons maintain tight excitation-inhibition balance. This article shows how targeted perturbations of this balance can encode local, signed error signals that could drive synaptic plasticity and orchestrate learning in hierarchical neural networks.
+Nature Communications, Published online: 09 December 2026;  doi:10.1038/s41467-026-80156-w Metabolic changes can enable esophageal tumors to resist neoadjuvant chemotherapy. Here, the authors show that lactylation of the kinase DYRK1A promotes glycolysis and treatment resistance, while targeting this pathway improve therapeutic response in mouse models and help predict patient outcomes.
 
 </details>
 
@@ -861,7 +794,67 @@ Nature Energy, Published online: 08 December 2026;  doi:10.1038/s41560-026-02166
 ---
 ## Nature Materials
 
-### 1. Understanding the role of magnetoresistance in electrocatalysis
+### 1. Unexpected lithium-ion clusters
+
+> **意外的锂离子簇**
+
+| | |
+|---|---|
+| **期刊** | Nature Materials |
+| **作者** | Guanlan Zhao |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41563-026-02835-9](https://doi.org/10.1038/s41563-026-02835-9) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Materials, Published online: 09 December 2026;  doi:10.1038/s41563-026-02835-9 Unexpected lithium-ion clusters
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission
+
+> **超分子生物材料中的致密离子云促进神经元发育和神经递质传递**
+
+| | |
+|---|---|
+| **期刊** | Nature Materials |
+| **作者** | Zois Syrgiannis, Matías A. Alvarez-Saavedra, Nicholas Α. Sather, Ivan R. Sasselli et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41563-026-02812-2](https://doi.org/10.1038/s41563-026-02812-2) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Materials, Published online: 09 December 2026;  doi:10.1038/s41563-026-02812-2 Dense ion clouds formed around supramolecular nanostructures provide stable ion-buffering reservoirs that promote rapid neurite branching and functional development of mouse and human neurons.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Understanding the role of magnetoresistance in electrocatalysis
 
 > **了解磁阻在电催化中的作用**
 
@@ -891,78 +884,18 @@ Nature Materials, Published online: 08 December 2026;  doi:10.1038/s41563-026-02
 </details>
 
 ---
-### 2. Magnetoresistance governs apparent magnetic-field enhancements in water electrolysis catalysed by model thin-film magnetic oxides
-
-> **磁阻主导了由模型薄膜磁性氧化物催化的水电解中明显的磁场增强**
-
-| | |
-|---|---|
-| **期刊** | Nature Materials |
-| **作者** | Vadim Ratovskii, Emma van der Minne, Florian Gossing, Jelle R. H. Ruiters et al. |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41563-026-02806-0](https://doi.org/10.1038/s41563-026-02806-0) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Materials, Published online: 08 December 2026;  doi:10.1038/s41563-026-02806-0 Enhancement of the oxygen evolution reaction under magnetic fields is shown to arise from magnetoresistance effects in model epitaxial multilayer films that enable the disentanglement of intertwined magnetic, electronic and transport contributions.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Cu-ion implantation enables reversible anionic redox of Li 2 CO 3  and Li 2 SO 4  as lithium battery cathodes
-
-> **铜离子注入实现了Li 2 CO 3和Li 2 SO 4作为锂电池正极的可逆阴离子氧化还原**
-
-| | |
-|---|---|
-| **期刊** | Nature Materials |
-| **作者** | Mingliang Yu, Jing Wang, Xiaolin Liu, Bo Li et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1038/s41563-026-02818-w](https://doi.org/10.1038/s41563-026-02818-w) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Materials, Published online: 07 December 2026;  doi:10.1038/s41563-026-02818-w Layered cathodes offer high energy but contain expensive Ni and Co. Here Cu-ion implantation activates reversible anionic redox in Li2CO3 and Li2SO4, enabling inexpensive lithium salts as high-energy cathodes with extended cycling.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Nanotechnology
 
-### 1. Engineering grain boundary commensurability for ferroelectric stabilization in hafnia-based films
+### 1. Molecular spins come to the surface
 
-> **调控氧化铪基薄膜中晶界匹配性以实现铁电性稳定化**
+> **分子自旋来到表面**
 
 | | |
 |---|---|
 | **期刊** | Nature Nanotechnology |
-| **作者** | Chuqiao Shi, Xinyan Li, Xing He, Kaiji Zhao et al. |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41565-026-02354-3](https://doi.org/10.1038/s41565-026-02354-3) |
+| **作者** | Nobuhiro Yanai |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41565-026-02344-5](https://doi.org/10.1038/s41565-026-02344-5) |
 
 **🔑 核心价值**：（暂无）
 
@@ -971,7 +904,7 @@ Nature Materials, Published online: 07 December 2026;  doi:10.1038/s41563-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Nanotechnology, Published online: 08 December 2026;  doi:10.1038/s41565-026-02354-3 Commensurate grain boundaries mitigate geometric frustration in polycrystalline Hf0.5Zr0.5O2 and epitaxially grown films with preferential formation of these grain boundaries result in an ~60% ferroelectricity enhancement in devices.
+Nature Nanotechnology, Published online: 09 December 2026;  doi:10.1038/s41565-026-02344-5 Optically addressable pentacene aggregates on an hBN surface show long spin coherence times, overcoming the proximity–coherence trade-off in quantum sensing.
 
 </details>
 
@@ -983,16 +916,16 @@ Nature Nanotechnology, Published online: 08 December 2026;  doi:10.1038/s41565-0
 </details>
 
 ---
-### 2. Self-assembled nanoparticles inside mitochondria induce pyroptosis, stimulating antitumour immunity
+### 2. Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries
 
-> **线粒体内自组装纳米颗粒诱导焦亡，刺激抗肿瘤免疫**
+> **用于锂基电池的无机非晶态固体电解质溶液中的卤化物-多阴离子多面体网络**
 
 | | |
 |---|---|
 | **期刊** | Nature Nanotechnology |
-| **作者** | N/A |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1038/s41565-026-02305-y](https://doi.org/10.1038/s41565-026-02305-y) |
+| **作者** | Junyi Yue, Xingyu Wang, Simeng Zhang, Jiamin Fu et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41565-026-02345-4](https://doi.org/10.1038/s41565-026-02345-4) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1001,7 +934,37 @@ Nature Nanotechnology, Published online: 08 December 2026;  doi:10.1038/s41565-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Nanotechnology, Published online: 07 December 2026;  doi:10.1038/s41565-026-02305-y Short peptide derivatives self-assemble into nanoparticles within the mitochondria of tumour cells, physically disrupting the organelles and triggering gasdermin E (GSDME)-dependent pyroptosis. This strategy suppresses primary tumours, stimulates systemic antitumour immunity, and establishes long-term immune memory to prevent recurrence, all without requiring conventional cytotoxic payloads, external irradiation or immune adjuvants.
+Nature Nanotechnology, Published online: 09 December 2026;  doi:10.1038/s41565-026-02345-4 Halide–polyanion polyhedral networks link nanoscale structural correlations to ionic transport and mechanical properties in inorganic amorphous solid electrolyte solutions, guiding electrolyte design for all-solid-state batteries.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. A surface-scaffolded molecular qubit
+
+> **表面支架分子量子比特**
+
+| | |
+|---|---|
+| **期刊** | Nature Nanotechnology |
+| **作者** | Tian-Xing Zheng, M. Iqbal Bakti Utama, Xingyu Gao, Moumita Kar et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41565-026-02324-9](https://doi.org/10.1038/s41565-026-02324-9) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Nanotechnology, Published online: 09 December 2026;  doi:10.1038/s41565-026-02324-9 A molecular spin qubit composed of an ensemble of pentacene molecules located at a hexagonal boron nitride surface presents dynamically decoupled spin coherence times of 214 μs and 6 μs at 4 K and 295 K, respectively. Due to surface integration, it can probe the local spin environment with high sensitivity, resolving couplings to nearby nuclear and electron spins.
 
 </details>
 
@@ -1015,9 +978,69 @@ Nature Nanotechnology, Published online: 07 December 2026;  doi:10.1038/s41565-0
 ---
 ## Nature Physics
 
-### 1. Surface affairs in rhombohedral graphene
+### 1. Observation of quantum entanglement between free electrons and photons
 
-> **菱面体石墨烯的表面现象**
+> **自由电子和光子之间量子纠缠的观测**
+
+| | |
+|---|---|
+| **期刊** | Nature Physics |
+| **作者** | Jan-Wilke Henke, Hao Jeng, Murat Sivis, Claus Ropers |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41567-026-03508-9](https://doi.org/10.1038/s41567-026-03508-9) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Physics, Published online: 09 December 2026;  doi:10.1038/s41567-026-03508-9 Unlike other combinations of particles and excitations, electrons and photons have never been observed in an entangled state. Now, quantum entanglement between a free electron and the photon it generates is shown using an electron microscope.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Experimental demonstration of electron–photon entanglement
+
+> **电子-光子纠缠的实验演示**
+
+| | |
+|---|---|
+| **期刊** | Nature Physics |
+| **作者** | Alexander Preimesberger, Sergei Bogdanov, Isobel C. Bicket, Phila Rembold et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41567-026-03506-x](https://doi.org/10.1038/s41567-026-03506-x) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Physics, Published online: 09 December 2026;  doi:10.1038/s41567-026-03506-x Entanglement has been observed in various photonic systems but has yet to be realized in free-electron optics. Now, electron–photon entanglement is realized using an entanglement witness in a transmission electron microscope.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Surface affairs in rhombohedral graphene
+
+> **菱面体石墨烯的表面事项**
 
 | | |
 |---|---|
@@ -1034,66 +1057,6 @@ Nature Nanotechnology, Published online: 07 December 2026;  doi:10.1038/s41565-0
 <summary>📄 英文摘要</summary>
 
 Nature Physics, Published online: 08 December 2026;  doi:10.1038/s41567-026-03545-4 Electronic states on the top and bottom surfaces of thick rhombohedral graphene have now been probed experimentally. These states host magnetism and superconductivity, with evidence that both surfaces can become superconducting simultaneously.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Luck’s compounding effect
-
-> **运气的叠加效应**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | Mark Buchanan |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41567-026-03555-2](https://doi.org/10.1038/s41567-026-03555-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 08 December 2026;  doi:10.1038/s41567-026-03555-2 Luck’s compounding effect
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Hybridization-brightened interlayer  2p  exciton state in bilayer MoS 2
-
-> **双层MoS 2中杂化增强的层间2p激子态**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | Soonyoung Cha, Zhaoran Xu, Tianyi Ouyang, Hongyu Yao et al. |
-| **日期** | 2026-12-08 |
-| **DOI** | [10.1038/s41567-026-03536-5](https://doi.org/10.1038/s41567-026-03536-5) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 08 December 2026;  doi:10.1038/s41567-026-03536-5 Interlayer excitons have been widely studied in transition metal dichalcogenide heterostructures, but their excited states, such as the 2p state, have not been demonstrated. Now the 2p state is observed in bilayer MoS2.
 
 </details>
 
@@ -1141,9 +1104,39 @@ Nature Physics, Published online: 08 December 2026;  doi:10.1038/s41567-026-0353
 ---
 ## Nature Synthesis
 
-### 1. Synthesis covered in 2026
+### 1. Liquid-crystal-directed ambient pressing of chitin–silk networks for synthetic extracellular matrices
 
-> **2026 年将纳入合成**
+> **用于合成细胞外基质的壳多糖-丝蛋白网络的液晶定向常温压制**
+
+| | |
+|---|---|
+| **期刊** | Nature Synthesis |
+| **作者** | Fei Yao, Guobin Lai, Hanyi Hou, Xin Du et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s44160-026-01213-2](https://doi.org/10.1038/s44160-026-01213-2) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Synthesis, Published online: 09 December 2026;  doi:10.1038/s44160-026-01213-2 A liquid-crystal-guided assembly strategy enables the engineering of extracellular matrix (ECM)-mimetic biomaterial networks. Through the hierarchical organization of chitin nanofibres and silk fibroin, the resulting materials exhibit tissue-matched mechanical properties spanning soft, elastic and tough ECM environments, providing a versatile platform for regenerative biomaterials.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Synthesis covered in 2026
+
+> **2026 年将涵盖合成**
 
 | | |
 |---|---|
@@ -1173,7 +1166,37 @@ Nature Synthesis, Published online: 07 December 2026;  doi:10.1038/s44160-026-01
 ---
 ## Nature Water
 
-### 1. Preventing pet parasiticide pollution at national scales
+### 1. The importance of knowing when water will flow
+
+> **了解何时有水供应的重要性**
+
+| | |
+|---|---|
+| **期刊** | Nature Water |
+| **作者** | Karen Levy |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s44221-026-00766-y](https://doi.org/10.1038/s44221-026-00766-y) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Water, Published online: 09 December 2026;  doi:10.1038/s44221-026-00766-y Intermittent water supply systems can lead to water contamination, disease risk, and the disruption of lives and livelihoods of more than one billion people across the globe. Detailed information about when water will be available could have important implications for the health of people who rely on these intermittent systems.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Preventing pet parasiticide pollution at national scales
 
 > **在国家层面预防宠物驱虫剂污染**
 
@@ -1203,7 +1226,7 @@ Nature Water, Published online: 08 December 2026;  doi:10.1038/s44221-026-00764-
 </details>
 
 ---
-### 2. Account for the carbon cost of desalination
+### 3. Account for the carbon cost of desalination
 
 > **考虑海水淡化的碳成本**
 
@@ -1222,36 +1245,6 @@ Nature Water, Published online: 08 December 2026;  doi:10.1038/s44221-026-00764-
 <summary>📄 英文摘要</summary>
 
 Nature Water, Published online: 08 December 2026;  doi:10.1038/s44221-026-00763-1 Reliance on desalination for urban water supply is increasing around the world, yet the carbon burden of desalination is overlooked in climate mitigation planning. We call for governance interventions, including targets, timelines and financial support, to drive decarbonization and mitigate the climate and security risks to urban water supply.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Pricing is not a solution for agricultural water sustainability
-
-> **定价不是解决农业用水可持续性的方案**
-
-| | |
-|---|---|
-| **期刊** | Nature Water |
-| **作者** | Paolo D’Odorico, Jampel Dell’Angelo, R. Quentin Grafton, Davide D. Chiarelli et al. |
-| **日期** | 2026-12-07 |
-| **DOI** | [10.1038/s44221-026-00761-3](https://doi.org/10.1038/s44221-026-00761-3) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Water, Published online: 07 December 2026;  doi:10.1038/s44221-026-00761-3 Water pricing to solve water challenges is often portrayed as a silver bullet. Yet effective solutions to water insecurity require governance frameworks that account for the environmental, economic and societal dimensions of water systems.
 
 </details>
 
@@ -1301,22 +1294,16 @@ The realization of solid-state batteries has been impeded by the lack of solid e
 ---
 ## Science Advances
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Chemical diversity promotes ecosystem function in freshwater ecosystems
 
-### 1. Formation of biophotonic single gyroid nanostructures in the
-                     Parides sesostris 
-                    butterfly
-
-> **在
-                     塞索斯特里斯燕尾蝶 
-                    蝴蝶**
+> **化学多样性促进淡水生态系统的功能**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Anna-Lee Jessop, Kyle A. DeMarr, Michał Bykowski, Abby Williams et al. |
-| **日期** | 2026-12-04 |
-| **DOI** | [10.1126/sciadv.aej8717](https://doi.org/10.1126/sciadv.aej8717) |
+| **作者** | Jeremy A. Fonvielle, Sarah R. Sandor, Thorsten Dittmar, Andrew J. Tanentzap |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1126/sciadv.aef1933](https://doi.org/10.1126/sciadv.aef1933) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1325,9 +1312,67 @@ The realization of solid-state batteries has been impeded by the lack of solid e
 <details>
 <summary>📄 英文摘要</summary>
 
-Structural color in biological systems arises from nanoscale architectures that control the propagation of light. Among these, triply periodic network-like structures, such as the single gyroid, single diamond, and I-WP structures, generate intense optical responses. Although these nanostructures occur in diverse organisms, the intracellular developmental pathways that give rise to these ordered three-dimensional structures are poorly understood. Here, we show that in vivo hyperspectral microscopy can be used to monitor the formation of gyroid nanostructures in the wing scales of developing
-                     Parides sesostris 
-                    butterfly pupae. By correlating temporally evolving optical reflectance with ultrastructural observations from transmission electron microscopy, we identify distinct stages of nanostructure formation and associated shifts in reflectance and peak wavelength. In addition, we show that a transient membrane-bound gyroid precursor precedes the mature architecture. These results provide direct insight into the dynamic formation of complex photonic nanostructures within cells and demonstrate the potential of hyperspectral microscopy as a tool for elucidating intracellular self-organization in vivo.
+Science Advances, Volume 12, Issue 50, December 2026.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Engineered amphiregulin promotes tissue healing via dual regenerative and immunomodulatory actions in tissue-resident nonimmune cells
+
+> **工程化双调蛋白通过组织驻留非免疫细胞的双重再生和免疫调节作用促进组织愈合**
+
+| | |
+|---|---|
+| **期刊** | Science Advances |
+| **作者** | Julien M.D. Legrand, Celeste Piotto, Yen-Zhen Lu, Bhavana Nayer, Sin Nee Lau, Yuxuan Luo, Surojeet Das, Jacqueline A. Larouche, Trevor Wilson, Ziad Julier, Mikaël M. Martino |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1126/sciadv.aef5465](https://doi.org/10.1126/sciadv.aef5465) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Science Advances, Volume 12, Issue 50, December 2026.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Context-dependent motor choice feedback underlying decision-related signals in sensory cortices
+
+> **感觉皮层中与决策相关的信号背后的情境依赖性运动选择反馈**
+
+| | |
+|---|---|
+| **期刊** | Science Advances |
+| **作者** | Nan Zhang and Yong Gu |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1126/sciadv.aeg0525](https://doi.org/10.1126/sciadv.aeg0525) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Science Advances, Volume 12, Issue 50, December 2026.
 
 </details>
 
