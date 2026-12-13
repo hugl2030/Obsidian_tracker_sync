@@ -1,30 +1,60 @@
 ---
-date: 2026-12-10
+date: 2026-12-11
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-10
+# 📰 期刊每日速递 · 2026-12-11
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **40** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **39** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Lewis-Acidic Metal-Bromide Surface Engineering of InAs Colloidal Quantum Dots for Monolithic Infrared Image Sensors
+### 1. Issue Publication Information
 
-> **用于单片式红外图像传感器的InAs胶体量子点的路易斯酸性金属溴化物表面工程**
+> **期刊出版信息**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Young Kyun Choi, Dongmin Kim, Gyu Min Park, Byung Ku Jung et al. |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/acsenergylett.6c02970](https://doi.org/10.1021/acsenergylett.6c02970) |
+| **作者** | N/A |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/nzv011i012_1967739](https://doi.org/10.1021/nzv011i012_1967739) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+（暂无）
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Ion Aggregation Disrupts Water Hydrogen Bond Networks at Electrochemical Interfaces
+
+> **离子聚集破坏电化学界面处的水氢键网络**
+
+| | |
+|---|---|
+| **期刊** | ACS Energy Letters |
+| **作者** | Seth R. Anderson, Samuel G. Johnstone, Evan D. Grothen, Maximilian Jaugstetter et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/acsenergylett.6c03040](https://doi.org/10.1021/acsenergylett.6c03040) |
 
 **🔑 核心价值**：（暂无）
 
@@ -34,7 +64,37 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Heavy-metal-free indium arsenide (InAs) colloidal quantum dots (CQDs) have been investigated for use in infrared (IR) photodetectors (PDs); however, performance remains limited by inefficient modification of native surface chemistry. Strong coordination between native oleate ligands and surface indium hinders exchange with shorter ligands, while the oxygen affinity of arsenic facets lead to in-gap states. Here, Lewis-acidic metal bromides are used to modify InAs CQD surfaces by driving ligand exchange through metal-centered Lewis acid-base interactions. Metal centers in metal-bromide ligands provide a sufficient driving force for substitution, enabling surface passivation and removal of adsorbed oxygen species. Optimized near-infrared (NIR) and short-wave infrared (SWIR) InAs CQD thin-film PDs achieve dark current densities of 4.9 × 10−8 and 1.3 × 10−6 A/cm2 and external quantum efficiencies (EQEs) of 43% at 1010 nm and 42% at 1220 nm, respectively. A solution-processed InAs CQD imager monolithically integrated with a readout integratedcircuit demonstrates SWIR transmission imaging.
+                   Water organization into hydrogen bond networks plays a defining role in electrocatalysis. Yet, how electric fields and ion adsorption impact interfacial water hydrogen bonding remains debated. Here, we illuminate interfacial water hydrogen bonding using in situ total electron yield X-ray absorption spectroscopy to probe the oxygen K-edge of aqueous NaBF4 electrolytes within 2−3 water diameters of electrodes. We report oxygen K-edge spectra for 0.1 M, 0.2 M, and 1.0 M solutions on gold surfaces from open circuit potential (20 mV) to −500 mV vs. Ag/AgCl. We find that increasing ion concentration and applied potential suppresses interfacial hydrogen bonding, which correlates with interfacial ion aggregation. Further, we show that oxygen K-edge spectra reveal oxyanion accumulation at negative surfaces, demonstrating field-driven ion aggregation. Our results reveal that at large cathodic bias interfacial hydrogen bond disruption produces oxygen K-edge spectra that are spectroscopically analogous to those observed in saturated electrolyte solutions or supercritical water.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Issue Editorial Masthead
+
+> **期刊编委会名单**
+
+| | |
+|---|---|
+| **期刊** | ACS Energy Letters |
+| **作者** | N/A |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/nzv011i012_1967738](https://doi.org/10.1021/nzv011i012_1967738) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+（暂无）
 
 </details>
 
@@ -48,25 +108,26 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Adhesive Aerogel‐Based Permeable Interfaces for Bioelectronics
+### 1. Incorporating Spiropyran into Main Chain of Liquid Crystal Elastomers toward Photoinduced Rapidly Reprogrammable Shape Morphing of Actuators
 
-> **用于生物电子学的粘性气凝胶基渗透性界面**
+> **将螺吡喃引入液晶弹性体主链，实现致动器的光诱导快速可重编程形状变形**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Jiabei Luo, 
-Bin Zhang, 
-Boya Chang, 
-Jingjing Cai, 
-Linpeng Li, 
-Marianna Gerina, 
-Bruno F. B. Silva, 
-Jing Wang, 
-Chengyi Hou, 
-Shanyu Zhao |
+| **作者** | Xinran Zhao, 
+Yuxin Chen, 
+Wuzhen Luo, 
+Yini Hu, 
+Chaojun Yue, 
+Yu Sun, 
+Chunting Wang, 
+Zhengli Wu, 
+Zhenxing Wang, 
+Kaiyang Yin, 
+Tao Chen |
 | **日期** | 2026-12-11 |
-| **DOI** | [10.1002/adma.76022](https://doi.org/10.1002/adma.76022) |
+| **DOI** | [10.1002/adma.76082](https://doi.org/10.1002/adma.76082) |
 
 **🔑 核心价值**：（暂无）
 
@@ -87,23 +148,21 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Mechanical Bond Enhanced Entropy Change for Healable and Recyclable High‐Temperature Polymer Dielectrics
+### 2. Molecularly Encoded Thermochromic Pathways in Polymeric Photonic Films
 
-> **用于可自愈和可回收高温聚合物电介质的机械键增强熵变**
+> **聚合物光子薄膜中的分子编码热致变色途径**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Baoquan Wan, 
-Yu‐Xiao Liu, 
-Lei Huang, 
-Xiaodi Dong, 
-Li‐Juan Yin, 
-Jun‐Wei Zha, 
-Shao‐Long Zhong, 
-Zhi‐Min Dang |
+| **作者** | Dong Yang, 
+Qin Li, 
+Hao Zhang, 
+Junhao Zhao, 
+Long Jiang, 
+Ming Xiao |
 | **日期** | 2026-12-11 |
-| **DOI** | [10.1002/adma.76131](https://doi.org/10.1002/adma.76131) |
+| **DOI** | [10.1002/adma.76089](https://doi.org/10.1002/adma.76089) |
 
 **🔑 核心价值**：（暂无）
 
@@ -124,27 +183,25 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Laser‐Nanoprinted Broadband Flat Optics in Liquid‐Metal‐Derived 2D Tin Oxide
+### 3. Yarn‐Level Engineering of Industrially Weavable MXene‐Based Architected Textile for High‐Performance Terahertz Absorption
 
-> **液态金属衍生二维氧化锡中的激光纳米打印宽带平面光学器件**
+> **用于高性太赫兹吸收的工业可织MXene基结构纺织品的纱线级工程**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Xiangyang Guo, 
-Guiyuan Cao, 
-Huihui Zhang, 
-Shengyao Yang, 
-Jiahui Li, 
-Junlin Lu, 
-Yiwen Mai, 
-Chenglong Xu, 
-Zhilong Zhou, 
-Ali Zavabeti, 
-Han Lin, 
-Baohua Jia |
+| **作者** | Libo Chang, 
+Guozheng Zhang, 
+Chunhua Zhang, 
+Sitong Li, 
+Si Chen, 
+Zelin Zhao, 
+Yongzheng Wen, 
+Tianpeng Ding, 
+Weilin Xu, 
+Xu Xiao |
 | **日期** | 2026-12-11 |
-| **DOI** | [10.1002/adma.76090](https://doi.org/10.1002/adma.76090) |
+| **DOI** | [10.1002/adma.76070](https://doi.org/10.1002/adma.76070) |
 
 **🔑 核心价值**：（暂无）
 
@@ -167,25 +224,19 @@ Advanced Materials, EarlyView.
 ---
 ## Angewandte Chemie
 
-### 1. Catalyzing Anodically Multicolor Electrochromism via High‐Spin Transition Metal Center
+### 1. Ligand‐Evolved Ni‐Catalyzed Enantioselective Si─H Arylation
 
-> **通过高自旋过渡金属中心催化阳极多色电致变色**
+> **配体演化的镍催化对映选择性Si─H芳基化**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Bing Xu, 
-Bingkun Huang, 
-Weiqian Tian, 
-Jingyi Wu, 
-Minghua Huang, 
-Qiang Bai, 
-William W. Yu, 
-Yue Liu, 
-Huanlei Wang, 
-Jingwei Chen |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1002/anie.4546973](https://doi.org/10.1002/anie.4546973) |
+| **作者** | Qing Deng, 
+Li‐Qing Ren, 
+Ping Lin, 
+Chuan He |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1002/anie-26-23913](https://doi.org/10.1002/anie-26-23913) |
 
 **🔑 核心价值**：（暂无）
 
@@ -206,24 +257,19 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. From Metal‐Centered Binding to Ligand‐Centered Catalysis: Axial Chlorine Pincers on Dual‐Zn Sites for Sodium–Selenium Batteries
+### 2. Rotaxane vs. Non‐Threaded Complex: Precise Control of Threading Efficiency of Metallorotaxanes by Structural Modification of Wheel Components
 
-> **从以金属为中心的结合到以配体为中心的催化：双Zn位点上的轴向氯钳夹对于钠-硒电池的作用**
+> **索烃与非穿链络合物：通过轮状组分的结构修饰精确控制金属索烃的穿链效率**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Jie Yang, 
-Shuo Liu, 
-Bing Tang, 
-Tongzhen Wang, 
-Yulei Li, 
-Yu Yao, 
-Yan Yu, 
-Yucheng Wu, 
-Jiaqin Liu |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1002/anie-26-23987](https://doi.org/10.1002/anie-26-23987) |
+| **作者** | Yoko Sakata, 
+Toshihiro Hibi, 
+Takuho Saito, 
+Shigehisa Akine |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1002/anie.3050517](https://doi.org/10.1002/anie.3050517) |
 
 **🔑 核心价值**：（暂无）
 
@@ -244,25 +290,20 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. Confined‐Interface Hydrated Cellulose Aerogels Toward Programmable Autonomous Atmospheric Water Harvesting
+### 3. Dynamic Coordination Enables Moisture‐Tolerant Organoaluminum Catalysis for Controlled Ring‐Opening Polymerization
 
-> **用于可编程自主大气水收集的受限界面水化纤维素气凝胶**
+> **动态配位实现耐湿有机铝催化剂的受控开环聚合**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Hongbin Yang, 
-Wei Li, 
-Liyu Zhu, 
-Yinjiao Tang, 
-Xiaomin Li, 
-Xinmeng An, 
-Ting Xu, 
-Lin Dai, 
-Chuanling Si, 
-Kai Zhang |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1002/anie-26-25078](https://doi.org/10.1002/anie-26-25078) |
+| **作者** | Qin Yan, 
+Pingtao Ge, 
+Shuyi Wang, 
+Yong Shen, 
+Zhibo Li |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1002/anie.1169367](https://doi.org/10.1002/anie.1169367) |
 
 **🔑 核心价值**：（暂无）
 
@@ -285,20 +326,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Linker
-Geometry Redirects Anion-Pillared Metal–Organic
-Framework Topology for Trace SO2 Capture
+### 1. Ligand-Directed Albumin
+Remodeling Expands Nanoparticle-Based
+Plasma Proteomics
 
-> **连接体
-几何结构重定向阴离子支撑的金属-有机
-框架拓扑**
+> **配体导向型白蛋白
+重塑拓宽了基于纳米粒子的
+血浆蛋白质组学**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Zhiyu Xun, Guangtong Hai, Rundao Chen, Zhe Chu et al. |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/jacs.6c17509](https://doi.org/10.1021/jacs.6c17509) |
+| **作者** | Bahareh Ghaffari, Liuchenxin Han, Ali Tamadon, Alphan Alpaydin et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/jacs.6c19728](https://doi.org/10.1021/jacs.6c19728) |
 
 **🔑 核心价值**：（暂无）
 
@@ -308,7 +349,7 @@ Framework Topology for Trace SO2 Capture
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Tritopic-linker geometry remains underexplored as a means of controlling the topology and pore architecture of anion-pillared metal–organic frameworks. A pyramidal linker with noncoplanar donor vectors biases the assembly of Cu2+ nodes and MF62– pillars (M = Ti, Ge, and Sn), yielding three isomorphous frameworks, ZJU-Bao-293, ZJU-Bao-294, and ZJU-Bao-295, with an unreported six-nodal (2,2,2,3,5,6)-connected net. Their channel-cage pores expose fluorinated pillars and Lewis-basic P═O groups and adsorb 2.67, 2.68, and 2.39 mmol/g of SO2, respectively, at 298 K and 0.2 kPa. The corresponding ideal adsorbed solution theory SO2/CO2 selectivities are 163, 114, and 142 for a 10/90 (v/v) mixture at 298 K and 1 bar, and dynamic capacities under 2000 ppm of SO2 in CO2 are 2.15, 1.75, and 1.82 mmol/g. Simulations, solid-state 31P NMR spectroscopy, and in situ Raman spectroscopy support the involvement of both pore motifs in SO2 recognition. This study identifies linker geometry as a reticular-chemistry variable for redirecting framework connectivity and organizing adsorption environments.
+                   The human plasma proteome encodes a wealth of diagnostic information, but access to it is constrained by a concentration dynamic range spanning more than 10 orders of magnitude. Nanoparticle (NP) protein coronas partially address this bottleneck, although abundant plasma proteins continue to shape corona composition and limit proteomic depth. Here, we show that preincubating pooled healthy human plasma with a chemically diverse panel of small molecules selected to engage established ligand-binding regions of human serum albumin (HSA), including Sudlow sites I and II, subdomain IB, and the fatty-acid pockets, reshapes the composition of the NP corona. Molecular docking and dynamics, together with complementary biophysical and biochemical experiments, show that ligand binding acts through competitive site occupancy, allosteric conformational rearrangement, and electrostatic surface remodeling to lower HSA affinity for the NP surface and reorganize its associated protein interactome by “liberating” albumin-associated passenger proteins. The resulting corona remodeling depends on ligand identity and concentration and is not explained by reduced albumin incorporation alone, indicating broader changes in the competitive protein–protein and protein–NP interaction network. Applied to pooled healthy human plasma, the platform quantifies over 6,600 unique protein groups, more than 2,700 beyond those captured by standard NP enrichment, recovering low- and ultralow-abundance proteins with Human Protein Atlas-reported plasma concentrations in the ng/mL to pg/mL range, including FDA-recognized biomarkers and cytokines. These findings demonstrate the potential of ligand-directed corona engineering as a tunable chemical approach to expand proteomic depth and facilitate biomarker discovery within a single NP workflow, warranting further validation across independent plasma samples.
 
 </details>
 
@@ -320,24 +361,20 @@ Abstract
 </details>
 
 ---
-### 2. Dimerization and Transporter
-Engagement of the Energy
-Transducer TonB in Intact
-                     E. coli 
-                    Cells
+### 2. Three-Dimensional Mapping
+of Metal–Oxygen Coordination
+Environments in Mn3O4 Nanoparticle Catalysts
 
-> **二聚化和转运蛋白
-能量转导蛋白TonB的
-完整大肠杆菌细胞中
-                     大肠杆菌 
-                    细胞**
+> **Mn3O4纳米颗粒催化剂中
+三维映射
+三维映射**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Alexey S. Chubarov, Benesh Joseph |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/jacs.6c17871](https://doi.org/10.1021/jacs.6c17871) |
+| **作者** | Zixiao Shi, Lang Xu, Rui Zeng, Huiqi Li et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/jacs.6c06885](https://doi.org/10.1021/jacs.6c06885) |
 
 **🔑 核心价值**：（暂无）
 
@@ -347,7 +384,7 @@ Transducer TonB in Intact
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Protein complexes in the periplasm of Gram-negative bacteria execute essential transport and signaling functions, yet their structural dynamics within living cells remain poorly understood. Here, we report an in-cell strategy to investigate these complexes directly in Escherichia coli, focusing on the vitamin B12 transport machinery consisting of BtuB, TonB, and cyanocobalamin. By combining electroporation-mediated periplasmic delivery of spin-labeled TonB with orthogonally spin-labeled partners, we applied pulsed electron–electron double resonance (PELDOR/DEER) spectroscopy to map protein–protein interactions in E. coli. In-cell PELDOR data show that the native periplasmic environment enhances TonB dimerization and shifts the preexisting equilibrium between soft and strong dimers. Upon binding the BtuB–cyanocobalamin complex, the soft dimers preferentially dissociate to form the functional BtuB–TonB–cyanocobalamin complex. The strong dimer may serve as a stable reservoir or as a structural intermediate that facilitates complex disassembly following substrate translocation. This work presents a generalizable platform for structural characterization of protein–protein interactions and conformational changes directly within the bacterial periplasm.
+                   The catalytic activity of nanoparticles depends sensitively on the coordination environments of surface metal sites, which can vary across and within facets. Resolving these coordination environments on these facets, especially in three dimensions (3D), is therefore essential for connecting nanoparticle atomic structure with catalytic behavior. Here, we use multislice electron ptychography (MEP) to map Mn–O coordination environment distributions in MnN@Mn3O4 core–shell oxygen reduction reaction (ORR) electrocatalysts. Electrochemical reaction cycling transforms the nanoparticle surface from the original {001}-dominated Mn3O4 wetting layer into {101}-dominated nanoislands. This surface transformation increases the estimated total exposed surface area while decreasing overall ORR activity, suggesting that {001} facets are more active on average than {101} facets. Three-dimensional coordination environment maps by MEP show that the more active {001} facets are dominated by undercoordinated 5-O Mn sites, whereas the less-active {101} facets are enriched in highly undercoordinated 3-O and fully coordinated 6-O sites. Density functional theory calculations based on experimentally constrained surface models show that coordination environment changes influence the calculated ORR energetics more strongly than the strain effect from MnN core to Mn3O4 surface in our system. Together, these results reveal a facet-specific correlation between metal–oxygen coordination environment distributions and catalytic activity.
 
 </details>
 
@@ -359,20 +396,20 @@ Abstract
 </details>
 
 ---
-### 3. Accelerating
-Polyethylene Depolymerization with Tandem
-Cross-Metathesis/Hydrogenolysis
+### 3. The
+Fate of a Single Microdroplet after Entering the
+Mass Spectrometer Inlet Capillary
 
-> **通过串联
-串联交叉复分解/氢解
-交叉复分解/氢解**
+> **单个微滴
+单个微滴进入
+质谱仪进样毛细管后的命运**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Lijun Gao, Yu-Quan Zhao, Susannah L. Scott |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/jacs.6c15978](https://doi.org/10.1021/jacs.6c15978) |
+| **作者** | Youcun Li, Xufeng Gao, Guodong Hu, Xinxing Zhang |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/jacs.6c23315](https://doi.org/10.1021/jacs.6c23315) |
 
 **🔑 核心价值**：（暂无）
 
@@ -382,7 +419,7 @@ Cross-Metathesis/Hydrogenolysis
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Partial depolymerization of polyethylene (PE) by selective cleavage of C–C bonds in the polymer backbone could improve carbon circularity. A potential strategy is alkane metathesis, which redistributes alkane chain lengths and may, in the presence of suitable catalyst(s), proceed with low energy input at moderate reaction temperatures. We report that supported tungsten hydrides, [WHx]/γ-Al2O3, are single-component catalysts for PE cross-metathesis with n-heptane. The process is intrinsically inefficient even in the presence of a considerable excess of n-heptane, because preferential adsorption of the polymer chains on the catalyst surface limits access of the short alkane to the active sites. However, the catalyst is also active in PE hydrogenolysis, generating intermediate-length, polymer-derived chain fragments that are more effective for cross-metathesis. At 200 °C, PE was converted to (mostly) liquid alkanes by tandem metathesis/hydrogenolysis in the presence of an equal mass of n-heptane under 3 bar H2. The apparent rate of alkane cross-metathesis increased by an order of magnitude under tandem reaction conditions. Fast metathesis relative to hydrogenolysis limits overall H2 consumption and minimizes production of low-value hydrocarbon gases. The added H2 also serves to form active sites in situ and likely stabilizes them once formed. The tandem strategy therefore overcomes some of the kinetic limitations of heterogeneously catalyzed PE cross-metathesis with light alkanes.
+                   Heated transfer capillaries in atmospheric pressure mass spectrometers are conventionally thought to drive droplet desolvation and ion liberation via thermal evaporation and Coulombic fissions. Here, using an optically transparent quartz capillary coupled to high-speed imaging, we directly tracked the in-transit dynamics of single microdroplets in the capillary. Counter to traditional assumptions, droplets accelerated to 80 m/s over 10.7 cm without colliding with the capillary wall, stabilized by aerodynamic drag and transverse Saffman lift forces. Despite heating to 350 °C, the droplets exhibited negligible evaporative loss during transit. Numerical simulations confirm hydrodynamic centering and reveal downstream supersonic expansion, which might govern final ion formation. Furthermore, these collision-free dynamics demonstrate that the unique microdroplet chemical phenomena are intrinsic rather than artifacts of capillary contact electrification.
 
 </details>
 
@@ -396,20 +433,20 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Integration
-toward End-to-End Autonomous Development
-of 2D Devices
+### 1. Oxygen-Responsive
+Pd Dopants in RuO2 Enable
+Dynamic Oxygen Buffering for Stable Acidic Water Oxidation
 
-> **集成
-迈向 2D 器件的端到端自主开发
-集成**
+> **对氧敏感的
+RuO2中的Pd掺杂剂实现
+实现稳定酸性水氧化的动态氧缓冲**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Yong Xie, Yabin Wang, Yanan Laura Wang, Andres Castellanos-Gomez |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/acs.nanolett.6c03964](https://doi.org/10.1021/acs.nanolett.6c03964) |
+| **作者** | Xue Qing Chen, Miao Yu Lin, Song Ru Fang, Kai Wen Xiao et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/acs.nanolett.6c05063](https://doi.org/10.1021/acs.nanolett.6c05063) |
 
 **🔑 核心价值**：（暂无）
 
@@ -419,7 +456,7 @@ of 2D Devices
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Two-dimensional (2D) materials offer exceptional electronic, optical, and mechanical properties, yet their translation into reproducible devices is still limited by complex workflows. This mini-review examines integration toward end-to-end autonomy in 2D-device research, focusing on advances that convert experimental data into machine-actionable information, including automated flake recognition, multimodal spectral analysis, robotic transfer and stacking, forward and inverse device design, large language model (LLM)-orchestrated characterization, and intelligent device operation. From this perspective, we identify critical gaps in current platforms: design outputs are rarely translated directly into executable fabrication procedures, while device measurements are seldom used to autonomously guide subsequent rounds of material selection and device optimization. We therefore propose tighter integration of design, fabrication, characterization, and testing through machine-readable process instructions and feedback-driven optimization. Achieving these capabilities will be necessary to move beyond isolated automation and toward reliable, reproducible, and self-driving laboratories operating within defined experimental scopes for 2D materials and devices.
+                   For the acidic oxygen evolution reaction (OER) in proton-exchange-membrane water electrolysis (PEMWE), ruthenium oxides (RuOx) offer an active alternative to scarce iridium anodes but suffer overoxidation and dissolution. Here we report a palladium-doped RuOx (PdRuOx) electrocatalyst in which oxygen-responsive Pd sites dynamically buffer oxygen during operation. Theoretical calculations and operando characterizations show that Pd stabilizes the Ru–O framework, promotes preferential Pd redox and oxygen-coordination responses, and buffers Ru valence evolution. This Pd-regulated oxygen buffering modulates surface oxygen and hydroxyl species, thereby suppressing the overoxidation of Ru sites. The hydrated RuO2-derived surface sustains acidic OER while retarding Ru dissolution, which operates for 8000 h at 10 mA cm–2 and for 1000 h at 100 mA cm–2. In a PEMWE electrolyzer, it reaches 3 A cm–2 at 1.694 V, meeting the 2026 DOE stack performance target. This work highlights oxygen-responsive dopant sites as an effective handle to durable non-Ir acidic OER anodes.
 
 </details>
 
@@ -431,20 +468,20 @@ Abstract
 </details>
 
 ---
-### 2. How Does the
-Atomic Arrangement of the PtRu Active
-Site Influence MOR Catalysis?
+### 2. Multimode Optical
+Logic and Information Encoding Enabled
+by Brillouin-Zone Folding in Encoded Nonlocal Metasurfaces
 
-> **PtRu活性位点的
-PtRu活性位点的原子排列
-对MOR催化有何影响？**
+> **多模光学
+通过编码非局域超表面的布里渊区折叠
+逻辑和信息编码**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Xiaoran Zheng, Soshan Cheong, Richard F. Webster, Qinyu Li et al. |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/acs.nanolett.6c04881](https://doi.org/10.1021/acs.nanolett.6c04881) |
+| **作者** | Mimi Zhou, Haoxuan He, Guozhong Zhang, Jie Liu et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/acs.nanolett.6c05037](https://doi.org/10.1021/acs.nanolett.6c05037) |
 
 **🔑 核心价值**：（暂无）
 
@@ -454,7 +491,7 @@ PtRu活性位点的原子排列
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Precise control of catalytic atomic arrangements can reduce Pt and Ru usage while maximizing the atomic utilization for the methanol oxidation reaction (MOR). However, most studies compare broad structural comparisons, such as single atoms and atomic clusters, without precisely defining the role of the number of atoms in governing catalytic performance. Here, we control the number of Pt and Ru atoms in the atomic cluster on carbon nanotubes to establish a direct relationship among the number of atoms, atomic arrangement, and MOR performance. As the number of atoms per cluster increases, the atomic arrangement becomes more compact, and stronger Pt–Ru electronic interactions slightly increase the electron density at the highly exposed, oxidized Pt sites. These features enhance the active-site activity and improve MOR performance. Our findings identify the number of atoms per cluster as a key factor in determining active sites, offering a strategy for designing efficient electrocatalysts with better noble metal utilization.
+                   The excitation of multiple quasi-bound resonant modes in nonlocal metasurfaces provides a platform for optical information encoding. However, conventional designs face challenges in achieving independent control of multiple modes, limiting their applications in optical logic. In this work, we propose a Brillouin-zone folding strategy in a composite tetramer grating metasurface to generate multiple band-folding modes. By employing a single degree of freedom, mode-specific perturbations enable tuning of system symmetry and radiative decay rate, allowing independent excitation and modulation of multiple resonances. This establishes a deterministic mapping between perturbation sequences and resonance behaviors, enabling multicriteria logic operations. Using resonance count or mode-selective excitation as logical criteria, various logic gates─including NOT, OR, XOR, XNOR, and NAND─are realized. Distinct spectral signatures from different perturbation sequences further enable dual-approach encoding for optical information. This work establishes multimode logic, providing a platform for on-chip optical logic and spectral information processing.
 
 </details>
 
@@ -466,20 +503,22 @@ Abstract
 </details>
 
 ---
-### 3. Monolithically
-Integrated Dual Wavelength, Polarization
-Selective Metalenses in Silicon Carbide
+### 3. Three-Dimensional
+Electron Diffraction Analysis of
+Nanoscale Lunar Regolith from the Chang’e-5 and Chang’e-6
+Missions
 
-> **单片集成
-集成双波长、偏振
-偏振选择性超透镜**
+> **三维
+电子衍射分析
+嫦娥五号和嫦娥六号任务采集的纳米级月球风化层
+纳米级月球风化层的三维电子衍射分析**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Xiaoying Huang, Ziwei Yang, Konosuke Shimazaki, Kritsana Saego et al. |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1021/acs.nanolett.6c03936](https://doi.org/10.1021/acs.nanolett.6c03936) |
+| **作者** | Tianhao Niu, Xiaoyu Liu, Yiding Liu, Tianyi Jia et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/acs.nanolett.6c03439](https://doi.org/10.1021/acs.nanolett.6c03439) |
 
 **🔑 核心价值**：（暂无）
 
@@ -489,7 +528,7 @@ Selective Metalenses in Silicon Carbide
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Spin defects in silicon carbide (SiC) are promising candidates for integrated quantum photonics, offering long-lived spin states and near-infrared emission. However, light extraction from these defects remains challenging due the relatively high refractive index of SiC. Metalenses offer a compact approach to enhance light collection by engineering the wavefront directly at the material interface. Here, we design and fabricate monolithic metalenses from bulk SiC wafers that simultaneously operate at 860 and 1240 nm wavelengths. These bands match the emission of silicon vacancy and nitrogen vacancy color centers, respectively. By independently engineering the phase response at both wavelengths, the metalens enables direct collection through fiber and polarization manipulation of the emitted light. We further employ the metalenses to demonstrate optically detected magnetic resonance of both defects simultaneously. These monolithically integrated metalenses provide a compact optical interface with four distinct wavelength-polarization channels for scalable SiC quantum photonic devices.
+                   Lunar regolith contains diverse mineralogical components, including abundant submicron- and nanoscale particles that preserve valuable information about the Moon’s geological evolution and space weathering processes. However, conventional analytical techniques have limited capabilities for identifying and characterizing minerals at these scales, leaving their mineralogical diversity and geological significance largely unexplored. Here, three-dimensional electron diffraction (3D ED) is applied for the first time to submicron crystalline grains from lunar soils returned by the Chang’e-5 and Chang’e-6 missions to determine their mineral types through batch crystallographic analysis. The identified particles belong mainly to feldspar, pyroxene, olivine, ilmenite, apatite, and silica, and the proportions of these minerals are assessed on the basis of grain counts. Further analyses are carried out to investigate structural variations in feldspar and pyroxene solid solutions, as well as the assignment of multiple low-pressure silica polymorphs. For unclassified particles, some are identified as minor lunar minerals, and some may represent as-yet unknown nanoscale minerals with potential scientific significance. These results highlight the distinct characteristics of nanoscale lunar regolith and demonstrate the potential of 3D ED for nanoscale mineralogical investigation of planetary materials.
 
 </details>
 
@@ -503,7 +542,37 @@ Abstract
 ---
 ## Nature
 
-### 1. Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
+### 1. US lawmakers block controversial White House science overhaul
+
+> **美国国会议员阻止白宫有争议的科学改革**
+
+| | |
+|---|---|
+| **期刊** | Nature |
+| **作者** | Dan Garisto |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1038/d41586-026-04068-x](https://doi.org/10.1038/d41586-026-04068-x) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature, Published online: 12 December 2026;  doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
 
 > **作者勘误：碳化硅上的超高迁移率半导体外延石墨烯**
 
@@ -533,9 +602,9 @@ Nature, Published online: 11 December 2026;  doi:10.1038/s41586-026-11528-x Auth
 </details>
 
 ---
-### 2. How humpback whales beat the heat in tropical waters
+### 3. How humpback whales beat the heat in tropical waters
 
-> **座头鲸如何抵御热带水域的高温**
+> **座头鲸如何在热带水域消暑**
 
 | | |
 |---|---|
@@ -552,36 +621,6 @@ Nature, Published online: 11 December 2026;  doi:10.1038/s41586-026-11528-x Auth
 <summary>📄 英文摘要</summary>
 
 Nature, Published online: 11 December 2026;  doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Briefing Chat: Live from the world’s biggest AI conference
-
-> **简报聊天：来自全球最大人工智能大会的现场报道**
-
-| | |
-|---|---|
-| **期刊** | Nature |
-| **作者** | Benjamin Thompson, Elizabeth Gibney |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1038/d41586-026-04071-2](https://doi.org/10.1038/d41586-026-04071-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature, Published online: 11 December 2026;  doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.
 
 </details>
 
@@ -657,16 +696,16 @@ Nature Chemistry, Published online: 11 December 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Effects of iron combined with prebiotics or lactoferrin on anaemia and the gut microbiome in Kenyan infants: a randomized controlled trial
+### 1. Seeing through randomness with topological light
 
-> **铁与益生元或乳铁蛋白联合对肯尼亚婴儿贫血和肠道微生物组的影响：一项随机对照试验**
+> **用拓扑光看穿随机性**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | S. Nyilima, A. Giorgetti, A. Geirnaert, E. Mwasi et al. |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1038/s41467-026-80092-9](https://doi.org/10.1038/s41467-026-80092-9) |
+| **作者** | Cade Peters, Kelsey Everts, Tatjana Kleine, Pedro Ornelas et al. |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1038/s41467-026-79755-4](https://doi.org/10.1038/s41467-026-79755-4) |
 
 **🔑 核心价值**：（暂无）
 
@@ -675,7 +714,67 @@ Nature Chemistry, Published online: 11 December 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 11 December 2026;  doi:10.1038/s41467-026-80092-9 Here, in a trial in Kenyan infants, the authors show that adding galacto-oligosaccharides and lactoferrin to low-dose iron micronutrient powders improves selected gut bacteria measures and reduces anaemia compared with iron alone.
+Nature Communications, Published online: 12 December 2026;  doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information through complex, random media that distort spatially varying amplitude, phase and polarization, without active correction, enabling robust information transfer for imaging, sensing and communication.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in  Arabidopsis thaliana
+
+> **作者勘误：通过拟南芥中偶联的转导蛋白对氧传感进行分级调控**
+
+| | |
+|---|---|
+| **期刊** | Nature Communications |
+| **作者** | Isabel Manrique-Gil, Charlene Dambire, Susana Ubeda-Tomás, Gunjan Sharma et al. |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1038/s41467-026-81062-x](https://doi.org/10.1038/s41467-026-81062-x) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Communications, Published online: 12 December 2026;  doi:10.1038/s41467-026-81062-x Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in  Arabidopsis thaliana
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite
+
+> **探针-样品结态决定石墨导电原子力显微镜（AFM）中原子分辨对比度的形成**
+
+| | |
+|---|---|
+| **期刊** | Nature Communications |
+| **作者** | Yeongyu Kim, Seungbum Hong |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1038/s41467-026-79757-2](https://doi.org/10.1038/s41467-026-79757-2) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Communications, Published online: 12 December 2026;  doi:10.1038/s41467-026-79757-2 Contrast in atomic force microscopy images arises from the contact between the tip and the sample surface. Here, the authors show that the atomic current contrast of graphite reflects a junction-dependent redistribution of atomic conductance, rather than simple image blurring.
 
 </details>
 
@@ -725,7 +824,7 @@ Nature Communications, Published online: 11 December 2026;  doi:10.1038/s41467-0
 
 ### 1. Metal matrix composites towards structural applications in extreme service conditions
 
-> **用于极端使用条件下结构应用的金属基复合材料**
+> **用于极端工况下结构应用的金属基复合材料**
 
 | | |
 |---|---|
@@ -742,66 +841,6 @@ Nature Communications, Published online: 11 December 2026;  doi:10.1038/s41467-0
 <summary>📄 英文摘要</summary>
 
 Nature Materials, Published online: 11 December 2026;  doi:10.1038/s41563-026-02825-x The increasing demand for structural materials that operate under harsh and coupled service conditions is challenging conventional materials design, creating opportunities for the development of metal matrix composites that provide additional and highly tunable microstructural degrees of freedom.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Unexpected lithium-ion clusters
-
-> **意外的锂离子团簇**
-
-| | |
-|---|---|
-| **期刊** | Nature Materials |
-| **作者** | Guanlan Zhao |
-| **日期** | 2026-12-09 |
-| **DOI** | [10.1038/s41563-026-02835-9](https://doi.org/10.1038/s41563-026-02835-9) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Materials, Published online: 09 December 2026;  doi:10.1038/s41563-026-02835-9 Unexpected lithium-ion clusters
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission
-
-> **超分子生物材料中的致密离子云促进神经元发育和神经递质传递**
-
-| | |
-|---|---|
-| **期刊** | Nature Materials |
-| **作者** | Zois Syrgiannis, Matías A. Alvarez-Saavedra, Nicholas Α. Sather, Ivan R. Sasselli et al. |
-| **日期** | 2026-12-09 |
-| **DOI** | [10.1038/s41563-026-02812-2](https://doi.org/10.1038/s41563-026-02812-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Materials, Published online: 09 December 2026;  doi:10.1038/s41563-026-02812-2 Dense ion clouds formed around supramolecular nanostructures provide stable ion-buffering reservoirs that promote rapid neurite branching and functional development of mouse and human neurons.
 
 </details>
 
@@ -967,36 +1006,6 @@ Nature Physics, Published online: 10 December 2026;  doi:10.1038/s41567-026-0356
 </details>
 
 ---
-### 3. Observation of quantum entanglement between free electrons and photons
-
-> **自由电子和光子之间量子纠缠的观测**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | Jan-Wilke Henke, Hao Jeng, Murat Sivis, Claus Ropers |
-| **日期** | 2026-12-09 |
-| **DOI** | [10.1038/s41567-026-03508-9](https://doi.org/10.1038/s41567-026-03508-9) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 09 December 2026;  doi:10.1038/s41567-026-03508-9 Unlike other combinations of particles and excitations, electrons and photons have never been observed in an entangled state. Now, quantum entanglement between a free electron and the photon it generates is shown using an electron microscope.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Sustainability
 
 ### 1. Contributions of biodiversity genomics and bioinformatics to Africa’s One Health plans
@@ -1061,36 +1070,6 @@ Nature Synthesis, Published online: 11 December 2026;  doi:10.1038/s44160-026-01
 </details>
 
 ---
-### 2. Liquid-crystal-directed ambient pressing of chitin–silk networks for synthetic extracellular matrices
-
-> **用于合成细胞外基质的壳多糖-丝蛋白网络的液晶定向常温压制**
-
-| | |
-|---|---|
-| **期刊** | Nature Synthesis |
-| **作者** | Fei Yao, Guobin Lai, Hanyi Hou, Xin Du et al. |
-| **日期** | 2026-12-09 |
-| **DOI** | [10.1038/s44160-026-01213-2](https://doi.org/10.1038/s44160-026-01213-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Synthesis, Published online: 09 December 2026;  doi:10.1038/s44160-026-01213-2 A liquid-crystal-guided assembly strategy enables the engineering of extracellular matrix (ECM)-mimetic biomaterial networks. Through the hierarchical organization of chitin nanofibres and silk fibroin, the resulting materials exhibit tissue-matched mechanical properties spanning soft, elastic and tough ECM environments, providing a versatile platform for regenerative biomaterials.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Water
 
 ### 1. Making the relevance of water research explicit
@@ -1112,36 +1091,6 @@ Nature Synthesis, Published online: 09 December 2026;  doi:10.1038/s44160-026-01
 <summary>📄 英文摘要</summary>
 
 Nature Water, Published online: 11 December 2026;  doi:10.1038/s44221-026-00771-1 The proposed publication of ‘Statements of Relevance for People and Planet’ is a critical step toward translating scientific findings into solutions to water challenges.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. The importance of knowing when water will flow
-
-> **了解何时有水供应的重要性**
-
-| | |
-|---|---|
-| **期刊** | Nature Water |
-| **作者** | Karen Levy |
-| **日期** | 2026-12-09 |
-| **DOI** | [10.1038/s44221-026-00766-y](https://doi.org/10.1038/s44221-026-00766-y) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Water, Published online: 09 December 2026;  doi:10.1038/s44221-026-00766-y Intermittent water supply systems can lead to water contamination, disease risk, and the disruption of lives and livelihoods of more than one billion people across the globe. Detailed information about when water will be available could have important implications for the health of people who rely on these intermittent systems.
 
 </details>
 
