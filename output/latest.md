@@ -1,60 +1,30 @@
 ---
-date: 2026-12-11
+date: 2026-12-12
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-11
+# 📰 期刊每日速递 · 2026-12-12
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **39** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **31** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Issue Publication Information
+### 1. Time-Domain Control of Nucleation and Crystal Growth for Perovskite Photovoltaics
 
-> **期刊出版信息**
-
-| | |
-|---|---|
-| **期刊** | ACS Energy Letters |
-| **作者** | N/A |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/nzv011i012_1967739](https://doi.org/10.1021/nzv011i012_1967739) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-（暂无）
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Ion Aggregation Disrupts Water Hydrogen Bond Networks at Electrochemical Interfaces
-
-> **离子聚集破坏电化学界面处的水氢键网络**
+> **钙钛矿光伏材料成核和晶体生长的时域控制**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Seth R. Anderson, Samuel G. Johnstone, Evan D. Grothen, Maximilian Jaugstetter et al. |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/acsenergylett.6c03040](https://doi.org/10.1021/acsenergylett.6c03040) |
+| **作者** | Xin Zhao, Tengfei Pan, Mengnan Zuo, Zhipeng Lu et al. |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1021/acsenergylett.6c02980](https://doi.org/10.1021/acsenergylett.6c02980) |
 
 **🔑 核心价值**：（暂无）
 
@@ -64,37 +34,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Water organization into hydrogen bond networks plays a defining role in electrocatalysis. Yet, how electric fields and ion adsorption impact interfacial water hydrogen bonding remains debated. Here, we illuminate interfacial water hydrogen bonding using in situ total electron yield X-ray absorption spectroscopy to probe the oxygen K-edge of aqueous NaBF4 electrolytes within 2−3 water diameters of electrodes. We report oxygen K-edge spectra for 0.1 M, 0.2 M, and 1.0 M solutions on gold surfaces from open circuit potential (20 mV) to −500 mV vs. Ag/AgCl. We find that increasing ion concentration and applied potential suppresses interfacial hydrogen bonding, which correlates with interfacial ion aggregation. Further, we show that oxygen K-edge spectra reveal oxyanion accumulation at negative surfaces, demonstrating field-driven ion aggregation. Our results reveal that at large cathodic bias interfacial hydrogen bond disruption produces oxygen K-edge spectra that are spectroscopically analogous to those observed in saturated electrolyte solutions or supercritical water.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Issue Editorial Masthead
-
-> **期刊编委会名单**
-
-| | |
-|---|---|
-| **期刊** | ACS Energy Letters |
-| **作者** | N/A |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/nzv011i012_1967738](https://doi.org/10.1021/nzv011i012_1967738) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-（暂无）
+                   Controlling nucleation and crystal growth is central to perovskite film formation, but the two stages remain difficult to regulate separately during solvent removal. Here, we develop a vacuum-assisted time-domain non-equilibrium crystallization (TDC) strategy that programs solvent extraction through a pressure−time profile. Rapid initial extraction induces burst nucleation under high supersaturation, followed by moderated extraction to enable controlled crystal growth. This asymmetric crystallization pathway improves film quality and extends the average photoluminescence lifetime to 8.05 μs. The resulting inverted perovskite solar cells achieve a champion PCE of 26.87%, with uniform film deposition over 5 × 5 cm2 substrates and a 23.48% efficient for mini-module (12.6 cm2 active area). The devices retain 91.6% of their initial efficiency after 1000 h of continuous one-sun MPP tracking. This work establishes pressure-time programming of solvent extraction as a scalable strategy for high performance and durable perovskite photovoltaics.
 
 </details>
 
@@ -185,7 +125,7 @@ Advanced Materials, EarlyView.
 ---
 ### 3. Yarn‐Level Engineering of Industrially Weavable MXene‐Based Architected Textile for High‐Performance Terahertz Absorption
 
-> **用于高性太赫兹吸收的工业可织MXene基结构纺织品的纱线级工程**
+> **用于高性能够太赫兹吸收的工业可织MXene基结构纺织品的纱线级工程设计**
 
 | | |
 |---|---|
@@ -226,7 +166,7 @@ Advanced Materials, EarlyView.
 
 ### 1. Ligand‐Evolved Ni‐Catalyzed Enantioselective Si─H Arylation
 
-> **配体演化的镍催化对映选择性Si─H芳基化**
+> **配体演化型镍催化对映选择性Si─H芳基化反应**
 
 | | |
 |---|---|
@@ -259,7 +199,7 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ### 2. Rotaxane vs. Non‐Threaded Complex: Precise Control of Threading Efficiency of Metallorotaxanes by Structural Modification of Wheel Components
 
-> **索烃与非穿链络合物：通过轮状组分的结构修饰精确控制金属索烃的穿链效率**
+> **轮烷与非穿嵌络合物：通过轮状组分的结构修饰对金属轮烷穿嵌效率的精确控制**
 
 | | |
 |---|---|
@@ -326,20 +266,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Ligand-Directed Albumin
-Remodeling Expands Nanoparticle-Based
-Plasma Proteomics
+### 1. Intriguing Electronic
+Structures of C8 and
+C12 Carbon Rings
 
-> **配体导向型白蛋白
-重塑拓宽了基于纳米粒子的
-血浆蛋白质组学**
+> **C8和C12碳环的
+C8和
+C12碳环的迷人电子结构**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Bahareh Ghaffari, Liuchenxin Han, Ali Tamadon, Alphan Alpaydin et al. |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/jacs.6c19728](https://doi.org/10.1021/jacs.6c19728) |
+| **作者** | Yi-Fan Yang, Di Liu, Xiao-han Yin, Zhong-hua Cui et al. |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1021/jacs.6c14529](https://doi.org/10.1021/jacs.6c14529) |
 
 **🔑 核心价值**：（暂无）
 
@@ -349,7 +289,7 @@ Plasma Proteomics
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   The human plasma proteome encodes a wealth of diagnostic information, but access to it is constrained by a concentration dynamic range spanning more than 10 orders of magnitude. Nanoparticle (NP) protein coronas partially address this bottleneck, although abundant plasma proteins continue to shape corona composition and limit proteomic depth. Here, we show that preincubating pooled healthy human plasma with a chemically diverse panel of small molecules selected to engage established ligand-binding regions of human serum albumin (HSA), including Sudlow sites I and II, subdomain IB, and the fatty-acid pockets, reshapes the composition of the NP corona. Molecular docking and dynamics, together with complementary biophysical and biochemical experiments, show that ligand binding acts through competitive site occupancy, allosteric conformational rearrangement, and electrostatic surface remodeling to lower HSA affinity for the NP surface and reorganize its associated protein interactome by “liberating” albumin-associated passenger proteins. The resulting corona remodeling depends on ligand identity and concentration and is not explained by reduced albumin incorporation alone, indicating broader changes in the competitive protein–protein and protein–NP interaction network. Applied to pooled healthy human plasma, the platform quantifies over 6,600 unique protein groups, more than 2,700 beyond those captured by standard NP enrichment, recovering low- and ultralow-abundance proteins with Human Protein Atlas-reported plasma concentrations in the ng/mL to pg/mL range, including FDA-recognized biomarkers and cytokines. These findings demonstrate the potential of ligand-directed corona engineering as a tunable chemical approach to expand proteomic depth and facilitate biomarker discovery within a single NP workflow, warranting further validation across independent plasma samples.
+                   Since the success in synthesizing and characterizing the first carbon ring C18 in 2019, they have attracted great attention both experimentally and computationally. In this work we investigate the electronic and geometric structures of the C4n carbon rings C8 and C12 by employing state-of-the-art coupled cluster and multireference configuration interaction methods. Known is that C12 has been synthesized and characterized and an experiment on C8 has been performed. Computationally, only the global ground states of these rings have been reported in the literature. We report on the global ground and numerous excited electronic states. In the global ground state the C4n rings are closed-shell systems possessing polyynic structures and can be classified as double antiaromatic molecules. In their energetically lowest lying triplet state the rings exhibit aromatic cumulenic structures. The overall change in the electronic structures is rather dramatic upon the found moderate geometric changes from polyynic to cumulenic structure. Among others, Hund′s rule is violated in both C8 and C12 in their cumulenic structures. We mention that until now, no violations of Hund′s rule have been reported in the literature for carbon allotropes or isolated clusters. The reasons for the violation are analyzed. Much effort has been invested to understand the relaxation pathways of the low-lying states leading the C8 from polyynic to cumulenic geometry and vice versa. On its minimum energy path, the first singlet excited state changes from open-shell character in the polyynic structure to a closed-shell state in the cumulenic structure. The singlet state lowest in energy at the cumulenic structure is an open-shell transition state, which relaxes to the closed-shell polyynic global ground state. The lowest triplet polyynic state relaxes to a stable cumulenic structure energetically placed between these two singlets. The found states and interconnecting pathways allow us to construct a scheme to arrive at the cumulenic structure starting from the polyynic global ground state of the ring.
 
 </details>
 
@@ -361,20 +301,18 @@ Abstract
 </details>
 
 ---
-### 2. Three-Dimensional Mapping
-of Metal–Oxygen Coordination
-Environments in Mn3O4 Nanoparticle Catalysts
+### 2. Molecular
+Spectroscopy Insights into Cryoprotection
 
-> **Mn3O4纳米颗粒催化剂中
-三维映射
-三维映射**
+> **分子
+冷冻保护的分子光谱学见解**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Zixiao Shi, Lang Xu, Rui Zeng, Huiqi Li et al. |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/jacs.6c06885](https://doi.org/10.1021/jacs.6c06885) |
+| **作者** | Giacomo Botti, Brenda Bracco, Marco Cazzaniga, Riccardo Conte et al. |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1021/jacs.6c12292](https://doi.org/10.1021/jacs.6c12292) |
 
 **🔑 核心价值**：（暂无）
 
@@ -384,7 +322,7 @@ Environments in Mn3O4 Nanoparticle Catalysts
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   The catalytic activity of nanoparticles depends sensitively on the coordination environments of surface metal sites, which can vary across and within facets. Resolving these coordination environments on these facets, especially in three dimensions (3D), is therefore essential for connecting nanoparticle atomic structure with catalytic behavior. Here, we use multislice electron ptychography (MEP) to map Mn–O coordination environment distributions in MnN@Mn3O4 core–shell oxygen reduction reaction (ORR) electrocatalysts. Electrochemical reaction cycling transforms the nanoparticle surface from the original {001}-dominated Mn3O4 wetting layer into {101}-dominated nanoislands. This surface transformation increases the estimated total exposed surface area while decreasing overall ORR activity, suggesting that {001} facets are more active on average than {101} facets. Three-dimensional coordination environment maps by MEP show that the more active {001} facets are dominated by undercoordinated 5-O Mn sites, whereas the less-active {101} facets are enriched in highly undercoordinated 3-O and fully coordinated 6-O sites. Density functional theory calculations based on experimentally constrained surface models show that coordination environment changes influence the calculated ORR energetics more strongly than the strain effect from MnN core to Mn3O4 surface in our system. Together, these results reveal a facet-specific correlation between metal–oxygen coordination environment distributions and catalytic activity.
+                   Cryoprotectants are chemical species whose aqueous solutions are crucial in fields such as transplantation and transfusion medicine. We present a vibrational spectroscopy study involving a known cryoprotectant, namely, dimethyl sulfoxide (DMSO), and a common molecule lacking cryoprotective properties, i.e., acetone. We employ solute-correlated ATR-FTIR spectroscopy to show that, unlike in acetone solution, the OH-stretching vibrations of water molecules in the solvation shell of DMSO are similar to those in neat water. The main changes involve the hydrogen-bonding reorganization of 2–3 water molecules around the S═O group, which inhibits DMSO self-association in solution. In particular, we found that the strength of water–DMSO hydrogen bonds is comparable to that in bulk water, but relatively more hydrogen bonds are formed around DMSO. Experimental findings are corroborated by realistic ab initio calculations of the DMSO and acetone solutions in water. Specifically, DMSO(H2O)n clusters and a box mixture with periodic boundary conditions, able to reproduce long-range interactions, are simulated using plane-wave density functional theory. Our calculations show that the peculiar properties of DMSO solutions arise from its ability to replace water molecules while preserving the liquid-water network and reveal that entropy may be a factor in defining the cryoprotective behavior. In general, this study points out some general features of cryoprotective agents that may lead to a reliable prediction of sensible molecular candidates.
 
 </details>
 
@@ -396,20 +334,22 @@ Abstract
 </details>
 
 ---
-### 3. The
-Fate of a Single Microdroplet after Entering the
-Mass Spectrometer Inlet Capillary
+### 3. Electron Transfer Occurs
+with Multiple Rates in Strongly
+Coupled Systems: An Atomistic Simulation of the Creutz–Taube
+Ion in Solution
 
-> **单个微滴
-单个微滴进入
-质谱仪进样毛细管后的命运**
+> **电子转移在强耦合体系中
+在强耦合系统中
+原子模拟：溶液中克罗伊茨–陶伯
+离子在溶液中**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Youcun Li, Xufeng Gao, Guodong Hu, Xinxing Zhang |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/jacs.6c23315](https://doi.org/10.1021/jacs.6c23315) |
+| **作者** | Adam Šrut, Vera Krewald |
+| **日期** | 2026-12-12 |
+| **DOI** | [10.1021/jacs.6c12405](https://doi.org/10.1021/jacs.6c12405) |
 
 **🔑 核心价值**：（暂无）
 
@@ -419,7 +359,7 @@ Mass Spectrometer Inlet Capillary
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Heated transfer capillaries in atmospheric pressure mass spectrometers are conventionally thought to drive droplet desolvation and ion liberation via thermal evaporation and Coulombic fissions. Here, using an optically transparent quartz capillary coupled to high-speed imaging, we directly tracked the in-transit dynamics of single microdroplets in the capillary. Counter to traditional assumptions, droplets accelerated to 80 m/s over 10.7 cm without colliding with the capillary wall, stabilized by aerodynamic drag and transverse Saffman lift forces. Despite heating to 350 °C, the droplets exhibited negligible evaporative loss during transit. Numerical simulations confirm hydrodynamic centering and reveal downstream supersonic expansion, which might govern final ion formation. Furthermore, these collision-free dynamics demonstrate that the unique microdroplet chemical phenomena are intrinsic rather than artifacts of capillary contact electrification.
+                   Electron transfer between strongly coupled redox centers has posed several challenges for decades, including the relative time scales of spectroscopic measurements and the electron transfer event itself, and the interplay of a mixed-valent solute and its solvation shell regarding the degree of electronic (de)localization. Using multiscale atomistic simulations of the most prominent example of a strongly coupled mixed-valent transition metal complex, the Creutz–Taube ion, (μ-pyrazine)[Ru(NH3)5]25+, we provide an independent perspective on the roles that intramolecular vibrations and solvent motion play on its electronic structure and electron transfer events. To analyze the explicitly solvated system in atomistic detail, we developed a new methodology that yields a spectrum of electron transfer rates (which can be understood as the frequencies of specific electron transfer events) as a Fourier transform of the cross-correlation function of the spin populations at the redox centers. Surprisingly, the analysis reveals that multiple electron transfer mechanisms are operative, and that solute vibrations and solvent reorganization act independently to drive electron transfer. The methodology presented herein is general and transferrable to other strongly coupled electron transfer systems.
 
 </details>
 
@@ -439,7 +379,7 @@ Dynamic Oxygen Buffering for Stable Acidic Water Oxidation
 
 > **对氧敏感的
 RuO2中的Pd掺杂剂实现
-实现稳定酸性水氧化的动态氧缓冲**
+实现稳定的酸性水氧化动态氧缓冲**
 
 | | |
 |---|---|
@@ -468,7 +408,45 @@ Abstract
 </details>
 
 ---
-### 2. Multimode Optical
+### 2. Three-Dimensional
+Electron Diffraction Analysis of
+Nanoscale Lunar Regolith from the Chang’e-5 and Chang’e-6
+Missions
+
+> **三维
+电子衍射分析
+嫦娥五号和嫦娥六号任务采集的纳米级月球风化层
+纳米级月球尘埃的
+三维电子衍射分析**
+
+| | |
+|---|---|
+| **期刊** | Nano Letters |
+| **作者** | Tianhao Niu, Xiaoyu Liu, Yiding Liu, Tianyi Jia et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1021/acs.nanolett.6c03439](https://doi.org/10.1021/acs.nanolett.6c03439) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Abstract 
+                   Lunar regolith contains diverse mineralogical components, including abundant submicron- and nanoscale particles that preserve valuable information about the Moon’s geological evolution and space weathering processes. However, conventional analytical techniques have limited capabilities for identifying and characterizing minerals at these scales, leaving their mineralogical diversity and geological significance largely unexplored. Here, three-dimensional electron diffraction (3D ED) is applied for the first time to submicron crystalline grains from lunar soils returned by the Chang’e-5 and Chang’e-6 missions to determine their mineral types through batch crystallographic analysis. The identified particles belong mainly to feldspar, pyroxene, olivine, ilmenite, apatite, and silica, and the proportions of these minerals are assessed on the basis of grain counts. Further analyses are carried out to investigate structural variations in feldspar and pyroxene solid solutions, as well as the assignment of multiple low-pressure silica polymorphs. For unclassified particles, some are identified as minor lunar minerals, and some may represent as-yet unknown nanoscale minerals with potential scientific significance. These results highlight the distinct characteristics of nanoscale lunar regolith and demonstrate the potential of 3D ED for nanoscale mineralogical investigation of planetary materials.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Multimode Optical
 Logic and Information Encoding Enabled
 by Brillouin-Zone Folding in Encoded Nonlocal Metasurfaces
 
@@ -492,43 +470,6 @@ by Brillouin-Zone Folding in Encoded Nonlocal Metasurfaces
 
 Abstract 
                    The excitation of multiple quasi-bound resonant modes in nonlocal metasurfaces provides a platform for optical information encoding. However, conventional designs face challenges in achieving independent control of multiple modes, limiting their applications in optical logic. In this work, we propose a Brillouin-zone folding strategy in a composite tetramer grating metasurface to generate multiple band-folding modes. By employing a single degree of freedom, mode-specific perturbations enable tuning of system symmetry and radiative decay rate, allowing independent excitation and modulation of multiple resonances. This establishes a deterministic mapping between perturbation sequences and resonance behaviors, enabling multicriteria logic operations. Using resonance count or mode-selective excitation as logical criteria, various logic gates─including NOT, OR, XOR, XNOR, and NAND─are realized. Distinct spectral signatures from different perturbation sequences further enable dual-approach encoding for optical information. This work establishes multimode logic, providing a platform for on-chip optical logic and spectral information processing.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Three-Dimensional
-Electron Diffraction Analysis of
-Nanoscale Lunar Regolith from the Chang’e-5 and Chang’e-6
-Missions
-
-> **三维
-电子衍射分析
-嫦娥五号和嫦娥六号任务采集的纳米级月球风化层
-纳米级月球风化层的三维电子衍射分析**
-
-| | |
-|---|---|
-| **期刊** | Nano Letters |
-| **作者** | Tianhao Niu, Xiaoyu Liu, Yiding Liu, Tianyi Jia et al. |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1021/acs.nanolett.6c03439](https://doi.org/10.1021/acs.nanolett.6c03439) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   Lunar regolith contains diverse mineralogical components, including abundant submicron- and nanoscale particles that preserve valuable information about the Moon’s geological evolution and space weathering processes. However, conventional analytical techniques have limited capabilities for identifying and characterizing minerals at these scales, leaving their mineralogical diversity and geological significance largely unexplored. Here, three-dimensional electron diffraction (3D ED) is applied for the first time to submicron crystalline grains from lunar soils returned by the Chang’e-5 and Chang’e-6 missions to determine their mineral types through batch crystallographic analysis. The identified particles belong mainly to feldspar, pyroxene, olivine, ilmenite, apatite, and silica, and the proportions of these minerals are assessed on the basis of grain counts. Further analyses are carried out to investigate structural variations in feldspar and pyroxene solid solutions, as well as the assignment of multiple low-pressure silica polymorphs. For unclassified particles, some are identified as minor lunar minerals, and some may represent as-yet unknown nanoscale minerals with potential scientific significance. These results highlight the distinct characteristics of nanoscale lunar regolith and demonstrate the potential of 3D ED for nanoscale mineralogical investigation of planetary materials.
 
 </details>
 
@@ -636,7 +577,7 @@ Nature, Published online: 11 December 2026;  doi:10.1038/d41586-026-03995-z Larg
 
 ### 1. Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes
 
-> **不使用抗体的赖氨酸乳酸化和多样化酰基蛋白质组的超低投入谱分析**
+> **不使用抗体的赖氨酸乳酸化和多种酰基蛋白质组的超低投入谱分析**
 
 | | |
 |---|---|
@@ -696,16 +637,16 @@ Nature Chemistry, Published online: 11 December 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Seeing through randomness with topological light
+### 1. Scalable quantum sensing with robust multiparticle plasmonic systems
 
-> **用拓扑光看穿随机性**
+> **具有稳健多粒子等离激元系统的可扩展量子传感**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Cade Peters, Kelsey Everts, Tatjana Kleine, Pedro Ornelas et al. |
-| **日期** | 2026-12-12 |
-| **DOI** | [10.1038/s41467-026-79755-4](https://doi.org/10.1038/s41467-026-79755-4) |
+| **作者** | Jannatul Ferdous, Riley B. Dawkins, Cameron Bachar, Mingyuan Hong et al. |
+| **日期** | 2026-12-13 |
+| **DOI** | [10.1038/s41467-026-79931-6](https://doi.org/10.1038/s41467-026-79931-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -714,67 +655,7 @@ Nature Chemistry, Published online: 11 December 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 12 December 2026;  doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information through complex, random media that distort spatially varying amplitude, phase and polarization, without active correction, enabling robust information transfer for imaging, sensing and communication.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in  Arabidopsis thaliana
-
-> **作者勘误：通过拟南芥中偶联的转导蛋白对氧传感进行分级调控**
-
-| | |
-|---|---|
-| **期刊** | Nature Communications |
-| **作者** | Isabel Manrique-Gil, Charlene Dambire, Susana Ubeda-Tomás, Gunjan Sharma et al. |
-| **日期** | 2026-12-12 |
-| **DOI** | [10.1038/s41467-026-81062-x](https://doi.org/10.1038/s41467-026-81062-x) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Communications, Published online: 12 December 2026;  doi:10.1038/s41467-026-81062-x Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in  Arabidopsis thaliana
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite
-
-> **探针-样品结态决定石墨导电原子力显微镜（AFM）中原子分辨对比度的形成**
-
-| | |
-|---|---|
-| **期刊** | Nature Communications |
-| **作者** | Yeongyu Kim, Seungbum Hong |
-| **日期** | 2026-12-12 |
-| **DOI** | [10.1038/s41467-026-79757-2](https://doi.org/10.1038/s41467-026-79757-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Communications, Published online: 12 December 2026;  doi:10.1038/s41467-026-79757-2 Contrast in atomic force microscopy images arises from the contact between the tip and the sample surface. Here, the authors show that the atomic current contrast of graphite reflects a junction-dependent redistribution of atomic conductance, rather than simple image blurring.
+Nature Communications, Published online: 13 December 2026;  doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.
 
 </details>
 
@@ -886,7 +767,7 @@ Nature Nanotechnology, Published online: 11 December 2026;  doi:10.1038/s41565-0
 ---
 ### 2. A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking
 
-> **一种氟肽纳米颗粒通过波形蛋白介导的溶酶体转运实现细胞外蛋白质降解**
+> **一种氟肽纳米颗粒通过波形蛋白介导的溶酶体转运实现胞外蛋白降解**
 
 | | |
 |---|---|
@@ -914,48 +795,20 @@ Nature Nanotechnology, Published online: 11 December 2026;  doi:10.1038/s41565-0
 </details>
 
 ---
-### 3. Engineering life and matter with synthetic biology
-
-> **利用合成生物学来改造生命和物质**
-
-| | |
-|---|---|
-| **期刊** | Nature Nanotechnology |
-| **作者** | N/A |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1038/s41565-026-02368-x](https://doi.org/10.1038/s41565-026-02368-x) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Nanotechnology, Published online: 10 December 2026;  doi:10.1038/s41565-026-02368-x Synthetic biology is advancing towards creating programmable materials, intelligent therapeutics, and living technologies that blur the boundary between biology and engineering.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Physics
 
-### 1. Early-career researchers have a place in peer review
+*（当日无相关文章，以下为近期精选）*
 
-> **处于职业生涯早期阶段的研究人员在同行评审中有一席之地**
+### 1. Experimental demonstration of electron–photon entanglement
+
+> **电子-光子纠缠的实验演示**
 
 | | |
 |---|---|
 | **期刊** | Nature Physics |
-| **作者** | N/A |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1038/s41567-026-03568-x](https://doi.org/10.1038/s41567-026-03568-x) |
+| **作者** | Alexander Preimesberger, Sergei Bogdanov, Isobel C. Bicket, Phila Rembold et al. |
+| **日期** | 2026-12-09 |
+| **DOI** | [10.1038/s41567-026-03506-x](https://doi.org/10.1038/s41567-026-03506-x) |
 
 **🔑 核心价值**：（暂无）
 
@@ -964,37 +817,8 @@ Nature Nanotechnology, Published online: 10 December 2026;  doi:10.1038/s41565-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Physics, Published online: 10 December 2026;  doi:10.1038/s41567-026-03568-x As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Quantum materials in a different light
-
-> **从不同角度看待量子材料**
-
-| | |
-|---|---|
-| **期刊** | Nature Physics |
-| **作者** | N/A |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1038/s41567-026-03569-w](https://doi.org/10.1038/s41567-026-03569-w) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Physics, Published online: 10 December 2026;  doi:10.1038/s41567-026-03569-w This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties.
+Abstract 
+                   Entanglement describes correlations between particles that defy classical physics, and is a key resource for emerging quantum technologies. Although entanglement is routinely generated in photonic systems, this phenomenon has not yet been observed in free-electron optics. Here we demonstrate entanglement in electron–photon pairs in a transmission electron microscope equipped with a custom cathodoluminescence system. To do so, we apply an entanglement witness from photonic quantum optics to the pair state, utilizing a quantitative bound derived from the Heisenberg uncertainty relation between the transversal position and momentum. We retrieve the strength of the pair correlations for each variable by applying coincidence-based imaging techniques to electron–photon pairs generated by transition radiation. The results demonstrate a strong violation of the bound for classical states, thus revealing the presence of entanglement with a statistical significance exceeding 24 standard deviations. Our work confirms quantum correlations in free-electron–photon systems, bridging the fields of electron microscopy and photonic quantum optics and marking a step towards entanglement-based imaging.
 
 </details>
 
@@ -1008,16 +832,18 @@ Nature Physics, Published online: 10 December 2026;  doi:10.1038/s41567-026-0356
 ---
 ## Nature Sustainability
 
-### 1. Contributions of biodiversity genomics and bioinformatics to Africa’s One Health plans
+*（当日无相关文章，以下为近期精选）*
 
-> **生物多样性基因组学和生物信息学对非洲“同一个健康”计划的贡献**
+### 1. Superspreading droplets for scalable and green perovskite photovoltaics
+
+> **用于可扩展和绿色钙钛矿光伏器件的超扩散液滴**
 
 | | |
 |---|---|
 | **期刊** | Nature Sustainability |
-| **作者** | Josiah Ochieng Kuja, Cecilia Rumberia Waruhiu, Ichrak Hayah, Hewan Demissie Degu et al. |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1038/s41893-026-01995-5](https://doi.org/10.1038/s41893-026-01995-5) |
+| **作者** | Tao Zhu, Peng Bai, Boyang Yu, Hongxiang Li et al. |
+| **日期** | 2026-11-25 |
+| **DOI** | [10.1038/s41893-026-01991-9](https://doi.org/10.1038/s41893-026-01991-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1026,7 +852,7 @@ Nature Physics, Published online: 10 December 2026;  doi:10.1038/s41567-026-0356
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Sustainability, Published online: 10 December 2026;  doi:10.1038/s41893-026-01995-5 Biodiversity is a critical component of ecosystems, supporting the collective health of animals, humans, plants and the environment. This Review explores the contributions of biodiversity genomics and bioinformatics in building and strengthening One Health efforts across Africa.
+（暂无）
 
 </details>
 
@@ -1104,16 +930,18 @@ Nature Water, Published online: 11 December 2026;  doi:10.1038/s44221-026-00771-
 ---
 ## Science
 
-### 1. Simulation theory goes to space
+*（当日无相关文章，以下为近期精选）*
 
-> **模拟理论走向太空**
+### 1. Geometric-phase resonators
+
+> **几何相位谐振器**
 
 | | |
 |---|---|
 | **期刊** | Science |
-| **作者** | Matthew Kleban |
+| **作者** | Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva et al. |
 | **日期** | 2026-12-10 |
-| **DOI** | [10.1126/science.ael6226](https://doi.org/10.1126/science.ael6226) |
+| **DOI** | [10.1126/science.aej9101](https://doi.org/10.1126/science.aej9101) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1122,67 +950,7 @@ Nature Water, Published online: 11 December 2026;  doi:10.1038/s44221-026-00771-
 <details>
 <summary>📄 英文摘要</summary>
 
-Science, Volume 394, Issue 6829, Page 1194-1194, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Animating Earth
-
-> **地球动画**
-
-| | |
-|---|---|
-| **期刊** | Science |
-| **作者** | Nathaniel Comfort |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1126/science.aej0110](https://doi.org/10.1126/science.aej0110) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science, Volume 394, Issue 6829, Page 1193-1193, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers
-
-> **肿瘤-脑干环路驱动BAP1缺陷型癌症中的交感神经流出和髓细胞生成**
-
-| | |
-|---|---|
-| **期刊** | Science |
-| **作者** | Xupeng Yang, Chen Yang, Yingcheng Wu, Wenying Xu, Haoyu Zhang, Bozhi Luo, Xifu Cheng, Jiaqiang Ma, Yanan Xu, Yuanzhou Zhang, Jingying Hu, Ningzhe Li, Dan Zhao, Zheng Gao, Jian Zhou, Rutao Cui, Daming Gao, Wenxin Qin, Wei Hua, Jia Fan, Cun Wang, Qiang Gao |
-| **日期** | 2026-12-10 |
-| **DOI** | [10.1126/science.aed1271](https://doi.org/10.1126/science.aed1271) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science, Volume 394, Issue 6829, December 2026.
+Geometric phases govern wave and quantum dynamics in systems ranging from optical waveguides and metasurfaces to topological materials. Unlike conventional propagation phases, they arise from the path traced by a multimodal state during adiabatic evolution and can reshape interference and resonance. We introduce a geometric-phase resonator, whose resonance is set solely by a geometric phase. Implemented in a photonic topological metasurface, the resonator guides modes through an evolution that accumulates a 2π geometric phase, producing resonance without a dynamical propagation phase. As a result, the resonant frequency is independent of the resonator’s shape and length. Experiments on resonators with distinct geometries reveal a stable geometric resonance pinned to the frequency dictated by the geometric phase alone. This mechanism offers a route to spectrally robust photonic and wave-based devices.
 
 </details>
 
