@@ -9,7 +9,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **30** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **35** 篇，覆盖 **17** 个期刊。
 
 ---
 
@@ -79,36 +79,20 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Interfacial Reconstruction Unlocks Electron‐Rich Pt for Glycolic Acid Production
+### 1. Simultaneous Micropatterning of Distinct Colloidal Crystals via Reciprocal Like‐on‐Like Crystallization
 
-> **界面重构释放富电子铂用于乙醇酸生产**
+> **通过类同性结晶实现不同胶体晶体的同步微图案化**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Chaofan Liu, 
-Tian Xie, 
-Kaihang Yue, 
-JiaJia Huang, 
-Hele Guo, 
-Feng Cao, 
-Jiaming Gong, 
-Yawen Guan, 
-Haoxiang Chen, 
-Zhongyang Pan, 
-Yining Lv, 
-Yujie Chen, 
-Hongliang Dong, 
-Yazhou Zhou, 
-Ya Yan, 
-Hezhou Liu, 
-Johan Hofkens, 
-Klaus Müllen, 
-Liming Dai, 
-Xiaoqin Zeng, 
-Feili Lai |
+| **作者** | Yongseok Jung, 
+Sehee Yang, 
+Hyejin Roh, 
+Alexander J. C. Kuehne, 
+Shin‐Hyun Kim |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1002/adma.75968](https://doi.org/10.1002/adma.75968) |
+| **DOI** | [10.1002/adma.76112](https://doi.org/10.1002/adma.76112) |
 
 **🔑 核心价值**：（暂无）
 
@@ -129,22 +113,21 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Shallow Lithium Chemical Potential Underlies Charge Storage in Lithium Iron Chlorides
+### 2. On‐Chip Solvated Electron Chemistry
 
-> **浅层锂化学势是氯化铁锂中电荷储存的基础**
+> **芯片上溶剂化电子化学**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Julian F. Baumgärtner, 
-Chris Černe, 
-Daniel Isler, 
-Jaka Šivavec, 
-Matthias Klimpel, 
-Maksym V. Kovalenko, 
-Kostiantyn V. Kravchyk |
+| **作者** | Natalie Galfe, 
+Florian Herdl, 
+Ksenija Arslanova, 
+Silke Boche, 
+Michael Bachmann, 
+Georg S. Duesberg |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1002/adma.76071](https://doi.org/10.1002/adma.76071) |
+| **DOI** | [10.1002/adma.75925](https://doi.org/10.1002/adma.75925) |
 
 **🔑 核心价值**：（暂无）
 
@@ -165,19 +148,33 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Acoustic Color Holography With RGB‐Encoded Visualization by Top‐Down Inverse Design of Metasurfaces
+### 3. Quantitative Size Effect in Carbon Anodes for Alkali Metal‐Ion Batteries
 
-> **通过超表面的自上而下逆向设计实现RGB编码可视化的声学彩色全息**
+> **碱金属离子电池用碳阳极的定量尺寸效应**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Hong‐Gen Chen, 
-Yu Liu, 
-Hao‐Wen Dong, 
-Yue‐Sheng Wang |
+| **作者** | Yirong Wang, 
+Yaxin Chen, 
+Liluo Shi, 
+Yazhan Liang, 
+Rui Ma, 
+Nannan Guo, 
+Luxiang Wang, 
+Lifeng Wang, 
+Chao Geng, 
+Qi Liu, 
+Rui Zhou, 
+Lei Zhu, 
+Quanchao Zhuang, 
+Peizhong Feng, 
+Zhijian Wang, 
+Liang Dong, 
+Zhicheng Ju, 
+Shenglin Xiong |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1002/adma.76080](https://doi.org/10.1002/adma.76080) |
+| **DOI** | [10.1002/adma.76122](https://doi.org/10.1002/adma.76122) |
 
 **🔑 核心价值**：（暂无）
 
@@ -200,29 +197,21 @@ Advanced Materials, EarlyView.
 ---
 ## Angewandte Chemie
 
-### 1. El Agente Estructural: An Artificially Intelligent Molecular Editor
+### 1. Outside Front Cover: A 68Ga‐Substituted Keggin Phosphotungstate as an Intrinsically Radiolabeled Inorganic PET Tracer for Cell Tracking (Angew. Chem. Int. Ed. 51/2026)
 
-> **El Agente Estructural：一款人工智能分子编辑器**
+> **外封面：68Ga取代的Keggin型磷钨酸盐作为用于细胞示踪的固有放射性标记无机PET示踪剂（Angew. Chem. Int. Ed. 51/2026）**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Changhyeok Choi, 
-Yunheng Zou, 
-Marcel Müller, 
-Han Hao, 
-Yeonghun Kang, 
-Juan B. Pérez‐Sánchez, 
-Ignacio Gustin, 
-Hanyong Xu, 
-Andrew Wang, 
-Aiwei Yin, 
-Mohammad Ghazi Vakili, 
-Chris Crebolder, 
-Alán Aspuru‐Guzik, 
-Varinia Bernales |
+| **作者** | Ella Duvanova, 
+Joshua Rieger, 
+Karsten Bamminger, 
+Nadiia I. Gumerova, 
+Markus Mitterhauser, 
+Annette Rompel |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1002/anie.8919170](https://doi.org/10.1002/anie.8919170) |
+| **DOI** | [10.1002/anie.2026-m0111102600](https://doi.org/10.1002/anie.2026-m0111102600) |
 
 **🔑 核心价值**：（暂无）
 
@@ -231,7 +220,7 @@ Varinia Bernales |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, EarlyView.
+Angewandte Chemie International Edition, Volume 65, Issue 51, 14 December 2026.
 
 </details>
 
@@ -243,24 +232,16 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. Unveiling Near‐Infrared Photothermal Conversion Mechanism From Au42 and Au60 Quantum Rods: Roles of Triplet Yield and Nonradiative Relaxation
+### 2. The Crystal Structural Foundation of the “Rippled” Beta‐Sheet
 
-> **揭示Au42和Au60量子棒的近红外光热转化机制：三重态产率和非辐射弛豫的作用**
+> **“波纹状”β-折叠的晶体结构基础**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Abhrojyoti Mazumder, 
-Lianshun Luo, 
-Guiying He, 
-Avirup Sardar, 
-Cici Yau, 
-Yitong Wang, 
-Weijie Ji, 
-Linda A. Peteanu, 
-Rongchao Jin |
+| **作者** | Jevgenij A. Raskatov |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1002/anie.3792108](https://doi.org/10.1002/anie.3792108) |
+| **DOI** | [10.1002/anie.5445857](https://doi.org/10.1002/anie.5445857) |
 
 **🔑 核心价值**：（暂无）
 
@@ -269,7 +250,7 @@ Rongchao Jin |
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, EarlyView.
+Angewandte Chemie International Edition, Volume 65, Issue 51, 14 December 2026.
 
 </details>
 
@@ -281,16 +262,16 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. Ricardo J. Fernández‐Terán
+### 3. James M. Hodges
 
-> **Ricardo J. Fernández‐Terán**
+> **James M. Hodges**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Ricardo J. Fernández‐Terán |
+| **作者** | James M. Hodges |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1002/anie-26-26548](https://doi.org/10.1002/anie-26-26548) |
+| **DOI** | [10.1002/anie-26-24431](https://doi.org/10.1002/anie-26-24431) |
 
 **🔑 核心价值**：（暂无）
 
@@ -299,7 +280,7 @@ Angewandte Chemie International Edition, EarlyView.
 <details>
 <summary>📄 英文摘要</summary>
 
-Angewandte Chemie International Edition, EarlyView.
+Angewandte Chemie International Edition, Volume 65, Issue 51, 14 December 2026.
 
 </details>
 
@@ -318,7 +299,7 @@ Assembling Surface-Dominated Structures
 from a Non-Layered Oxide into Ordered Structures
 
 > **全表面氧化铈：
-将非层状氧化物组装成有序结构
+将非层状氧化物组装成有序结构，
 从非层状氧化物组装成有序结构**
 
 | | |
@@ -389,7 +370,7 @@ Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
 
 > **笼约束酶模拟物
 光催化实现
-用于对映选择性[4 + 2]光环加成的反应网络编辑**
+实现对映选择性[4 + 2]光环加成的反应网络编辑**
 
 | | |
 |---|---|
@@ -459,7 +440,7 @@ Abstract
 Inspired by Lepidopteran Scales
 for a Compatible Modulation toward Visible and Thermal Infrared Regions
 
-> **动态超构表皮
+> **动态超构表面
 灵感源自鳞翅目鳞片
 实现对可见光和热红外区域的兼容调制**
 
@@ -527,16 +508,16 @@ Abstract
 ---
 ## Nature
 
-### 1. Retraction Note: In vivo base editing of  Chd3  rescues behavioural abnormalities in mice
+### 1. Power to the PhDs: early-career researchers must organize for greater research autonomy
 
-> **撤稿声明：对Chd3进行体内碱基编辑可挽救小鼠的行为异常**
+> **赋予博士生权力：处于职业生涯早期的研究人员必须组织起来，争取更大的研究自主权**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Kan Yang, Wei-Ke Li, Yi-Xiao Geng, Shu-Qian Zhang et al. |
+| **作者** | Vincent Straub |
 | **日期** | 2026-12-15 |
-| **DOI** | [10.1038/s41586-026-11525-0](https://doi.org/10.1038/s41586-026-11525-0) |
+| **DOI** | [10.1038/d41586-026-04088-7](https://doi.org/10.1038/d41586-026-04088-7) |
 
 **🔑 核心价值**：（暂无）
 
@@ -545,7 +526,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 15 December 2026;  doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of  Chd3  rescues behavioural abnormalities in mice
+Nature, Published online: 15 December 2026;  doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy
 
 </details>
 
@@ -557,16 +538,16 @@ Nature, Published online: 15 December 2026;  doi:10.1038/s41586-026-11525-0 Retr
 </details>
 
 ---
-### 2. Author Correction: Mitochondrial origins of the pressure to sleep
+### 2. Who gets trusted access to frontier AI during a disease outbreak?
 
-> **作者更正：睡眠压力的线粒体起源**
+> **在疾病爆发期间，谁可以获得对尖端人工智能的受信任访问权限？**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Raffaele Sarnataro, Cecilia D. Velasco, Nicholas Monaco, Anissa Kempf et al. |
-| **日期** | 2026-12-14 |
-| **DOI** | [10.1038/s41586-026-11527-y](https://doi.org/10.1038/s41586-026-11527-y) |
+| **作者** | Anthony Ruesta-Maijala, Ciara Judge, Valentin Disashi |
+| **日期** | 2026-12-15 |
+| **DOI** | [10.1038/d41586-026-04086-9](https://doi.org/10.1038/d41586-026-04086-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -575,7 +556,7 @@ Nature, Published online: 15 December 2026;  doi:10.1038/s41586-026-11525-0 Retr
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep
+Nature, Published online: 15 December 2026;  doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?
 
 </details>
 
@@ -587,16 +568,16 @@ Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11527-y Auth
 </details>
 
 ---
-### 3. Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice
+### 3. Pay reviewers for quality, not just speed
 
-> **撤稿声明：释放泛素刹车激活水稻中OsCERK1诱导的免疫**
+> **为优质的审核工作付费，而不仅仅是为速度付费**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Gang Wang, Xi Chen, Chengzhi Yu, Xiaobao Shi et al. |
-| **日期** | 2026-12-14 |
-| **DOI** | [10.1038/s41586-026-11517-0](https://doi.org/10.1038/s41586-026-11517-0) |
+| **作者** | Jiangwei Zhu |
+| **日期** | 2026-12-15 |
+| **DOI** | [10.1038/d41586-026-04089-6](https://doi.org/10.1038/d41586-026-04089-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -605,7 +586,7 @@ Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11527-y Auth
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11517-0 Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice
+Nature, Published online: 15 December 2026;  doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed
 
 </details>
 
@@ -623,7 +604,7 @@ Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11517-0 Retr
 
 ### 1. Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes
 
-> **不使用抗体的赖氨酸乳酸化和多种酰基蛋白质组的超低投入谱分析**
+> **不使用抗体的赖氨酸乳酸化和多样化酰基蛋白质组的超低投入谱分析**
 
 | | |
 |---|---|
@@ -653,16 +634,16 @@ Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11517-0 Retr
 ---
 ## Nature Communications
 
-### 1. Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping
+### 1. Warming over 2 °C reduces plant sexual reproductive success in water-limited regions: a meta-analysis
 
-> **基于组件级测绘，重新审视中国大型光伏电站的发展历程**
+> **气温升高超过2 ℃会降低水分有限地区植物的有性生殖成功率：一项荟萃分析**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Xinyi Tang, Qingrui Wang, Huabo Duan, Yinhe Liu et al. |
-| **日期** | 2026-12-15 |
-| **DOI** | [10.1038/s41467-026-80392-0](https://doi.org/10.1038/s41467-026-80392-0) |
+| **作者** | Jian Sun, Tiancai Zhou, Miao Liu, Peter B. Reich et al. |
+| **日期** | 2026-12-14 |
+| **DOI** | [10.1038/s41467-026-80081-y](https://doi.org/10.1038/s41467-026-80081-y) |
 
 **🔑 核心价值**：（暂无）
 
@@ -671,7 +652,7 @@ Nature, Published online: 14 December 2026;  doi:10.1038/s41586-026-11517-0 Retr
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-026-80392-0 Panel-level mapping of China’s utility-scale solar farms reveals a 29.9% rise in land use efficiency from 2001 to 2021. Yet newer farms in several regions occupy sites with lower solar potential, partly offsetting gains from better panels.
+（暂无）
 
 </details>
 
@@ -683,16 +664,16 @@ Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Genomic stability shapes fate of native and non-native  E. coli  in the gut microbiome
+### 2. Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters
 
-> **基因组稳定性决定了肠道微生物组中本土和大肠杆菌的命运**
+> **作者勘误：由GaN/Si光电极催化的硝酸盐还原为氨**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Celeste Allaband, M. Omar Din, Maria D. Tiu, Ahmed A. Zayed et al. |
-| **日期** | 2026-12-15 |
-| **DOI** | [10.1038/s41467-026-80031-8](https://doi.org/10.1038/s41467-026-80031-8) |
+| **作者** | Wan Jae Dong, Jan Paul Menzel, Kejian Li, Zhengwei Ye et al. |
+| **日期** | 2026-12-14 |
+| **DOI** | [10.1038/s41467-026-80606-5](https://doi.org/10.1038/s41467-026-80606-5) |
 
 **🔑 核心价值**：（暂无）
 
@@ -701,7 +682,7 @@ Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-026-80031-8 Here, the authors characterize more than 3,100 Escherichia coli genomes recovered from mouse feces over ten months, showing that a gut-native strain colonizes better and keeps a more stable genome than a non-native strain, suggesting native strains make better live therapeutics.
+（暂无）
 
 </details>
 
@@ -713,16 +694,16 @@ Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Suppressing tyrosine hydroxylase enhances CAR T-cell efficacy in solid tumor mouse models
+### 3. Overcoming size effects in all-solid-state batteries with micron-sized single-crystal Li-rich Mn-based oxide positive electrodes
 
-> **抑制酪氨酸羟化酶可增强实体瘤小鼠模型中CAR T细胞的疗效**
+> **使用微米级单晶富锂锰基氧化物正极克服全固态电池中的尺寸效应**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Huazhen Xu, Zhihong Ren, Xiaojun Chen, Jingyi Shi et al. |
-| **日期** | 2026-12-15 |
-| **DOI** | [10.1038/s41467-026-80666-7](https://doi.org/10.1038/s41467-026-80666-7) |
+| **作者** | Ximing Geng, Jiayi Wang, Xiaoping Hu, Yulong Zhu et al. |
+| **日期** | 2026-12-14 |
+| **DOI** | [10.1038/s41467-026-80201-8](https://doi.org/10.1038/s41467-026-80201-8) |
 
 **🔑 核心价值**：（暂无）
 
@@ -731,7 +712,15 @@ Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 15 December 2026;  doi:10.1038/s41467-026-80666-7 Catecholamines have been implicated in restraining T cell activation, with tyrosine hydroxylase (TH) as rate-limiting enzyme in catecholamine biosynthesis. Here, the authors target TH in CAR T cells, finding improved CAR T cell characteristics and anti-tumor efficacy in glioma and osteosarcoma mouse models.
+Abstract 
+                   
+                    All-solid-state batteries offer a promising route toward safer, next-generation energy storage with high energy density. Single crystal Li-rich Mn-based oxide positive electrodes have emerged as attractive positive electrode candidates due to the cationic and anionic redox behaviors. However, the anionic redox suffers from severe limits in all-solid-state systems, and the influence of positive electrode particle size on this process requires further understanding. Here we show that enlarging single-crystal particle size from the nanoscale (0.2 μm) to the microscale (1 μm) boosts the electrochemical performance. Contrary to liquid-electrolyte systems where smaller particles reduce Li diffusion distances, micron-sized particles establish continuous, long-range pathways for ion transport across the solid-state composite positive electrodes, effectively activating anionic redox behaviors. Consequently, without any additional bulk or surface modifications, the optimized positive electrodes deliver a discharge capacity of 200.2 mAh g
+                     −1 
+                    (10 mA g
+                     −1 
+                    ) at 30 °C with an 80 wt% active material ratio and a mass loading of 15.9 mg cm
+                     −2 
+                    , maintaining robust operation from −20 °C to 60 °C. These findings decouple the size effects of single crystal Li-rich Mn-based oxide positive electrodes and provide practical design principles for advancing high-energy all-solid-state batteries.
 
 </details>
 
@@ -807,9 +796,69 @@ Nature Energy, Published online: 14 December 2026;  doi:10.1038/s41560-026-02176
 ---
 ## Nature Materials
 
-### 1. Low-energy in-memory computing with high-resistance and low-current memristor arrays
+### 1. Bacteria trigger lipopeptide assembly for immune memory
 
-> **采用高阻值和低电流忆阻器阵列的低能耗内存内计算**
+> **细菌触发脂肽组装以形成免疫记忆**
+
+| | |
+|---|---|
+| **期刊** | Nature Materials |
+| **作者** | Yueming Wu, Runhui Liu |
+| **日期** | 2026-12-15 |
+| **DOI** | [10.1038/s41563-026-02831-z](https://doi.org/10.1038/s41563-026-02831-z) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Materials, Published online: 15 December 2026;  doi:10.1038/s41563-026-02831-z A pathogen-triggered lipopeptide reorganizes extracellular DNA into a durable scaffold that clears drug-resistant bacteria and trains innate immunity against later infection.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis
+
+> **协同B-to-Z DNA转变实现对多重耐药性细菌性败血症的病原体响应性治疗**
+
+| | |
+|---|---|
+| **期刊** | Nature Materials |
+| **作者** | Chuanxu Cheng, Jian Li, Pengfei Zou, Quanxin Ning et al. |
+| **日期** | 2026-12-15 |
+| **DOI** | [10.1038/s41563-026-02823-z](https://doi.org/10.1038/s41563-026-02823-z) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Materials, Published online: 15 December 2026;  doi:10.1038/s41563-026-02823-z A pathogen-responsive peptide material reshapes DNA traps released by immune cells, helping clear drug-resistant bacteria and promote lasting immune protection in mouse models of sepsis.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Low-energy in-memory computing with high-resistance and low-current memristor arrays
+
+> **采用高电阻和低电流忆阻器阵列的低能耗内存内计算**
 
 | | |
 |---|---|
@@ -1000,22 +1049,16 @@ Abstract
 ---
 ## Nature Synthesis
 
-*（未找到相关文章）*
+### 1. Recreating tissue-like mechanical properties through liquid-crystal organization of natural polymers
 
-## Nature Water
-
-*（当日无相关文章，以下为近期精选）*
-
-### 1. Making the relevance of water research explicit
-
-> **明确水资源研究的相关性**
+> **通过天然聚合物的液晶排列重现组织样力学性能**
 
 | | |
 |---|---|
-| **期刊** | Nature Water |
+| **期刊** | Nature Synthesis |
 | **作者** | N/A |
-| **日期** | 2026-12-11 |
-| **DOI** | [10.1038/s44221-026-00771-1](https://doi.org/10.1038/s44221-026-00771-1) |
+| **日期** | 2026-12-15 |
+| **DOI** | [10.1038/s44160-026-01227-w](https://doi.org/10.1038/s44160-026-01227-w) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1024,7 +1067,39 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
+Nature Synthesis, Published online: 15 December 2026;  doi:10.1038/s44160-026-01227-w Natural extracellular matrices in vertebrate tissues achieve remarkable mechanical diversity through hierarchical organization of proteins and glycans. Inspired by this natural blueprint, we used liquid crystals to align chitin and silk fibroin, creating sustainable polymer networks with customizable mechanics that span the full range of the features of biological tissues.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
 （暂无）
+
+</details>
+
+---
+## Nature Water
+
+### 1. A new piece of the methane puzzle
+
+> **甲烷之谜的新线索**
+
+| | |
+|---|---|
+| **期刊** | Nature Water |
+| **作者** | Leonard Ernst |
+| **日期** | 2026-12-15 |
+| **DOI** | [10.1038/s44221-026-00757-z](https://doi.org/10.1038/s44221-026-00757-z) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature Water, Published online: 15 December 2026;  doi:10.1038/s44221-026-00757-z Methane emissions from oxygenated surface waters contribute to the global methane budget, with microbial methylphosphonate degradation providing one established source. Now, an experimental study reveals that non-methylphosphonate dissolved organic phosphorus can also fuel methane formation in freshwater.
 
 </details>
 
@@ -1038,9 +1113,71 @@ Abstract
 ---
 ## Science
 
-*（未找到相关文章）*
+*（当日无相关文章，以下为近期精选）*
 
+### 1. Geometric-phase resonators
+
+> **几何相位谐振器**
+
+| | |
+|---|---|
+| **期刊** | Science |
+| **作者** | Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva et al. |
+| **日期** | 2026-12-10 |
+| **DOI** | [10.1126/science.aej9101](https://doi.org/10.1126/science.aej9101) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Geometric phases govern wave and quantum dynamics in systems ranging from optical waveguides and metasurfaces to topological materials. Unlike conventional propagation phases, they arise from the path traced by a multimodal state during adiabatic evolution and can reshape interference and resonance. We introduce a geometric-phase resonator, whose resonance is set solely by a geometric phase. Implemented in a photonic topological metasurface, the resonator guides modes through an evolution that accumulates a 2π geometric phase, producing resonance without a dynamical propagation phase. As a result, the resonant frequency is independent of the resonator’s shape and length. Experiments on resonators with distinct geometries reveal a stable geometric resonance pinned to the frequency dictated by the geometric phase alone. This mechanism offers a route to spectrally robust photonic and wave-based devices.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
 ## Science Advances
 
-*（未找到相关文章）*
+*（当日无相关文章，以下为近期精选）*
 
+### 1. Structural principles of transcriptional collisions
+
+> **转录碰撞的结构原理**
+
+| | |
+|---|---|
+| **期刊** | Science Advances |
+| **作者** | John W. Watters, Andreas U. Mueller, Xiangwu Ju, Stephany J. Chuquimarca et al. |
+| **日期** | 2026-12-11 |
+| **DOI** | [10.1126/sciadv.aek4849](https://doi.org/10.1126/sciadv.aek4849) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+RNA polymerase (RNAP) must navigate crowded genomic tracks to robustly produce transcripts. DNA-bound proteins act as transcription-impeding roadblocks, which can be overcome by RNAPs through unclear mechanisms. Here, we use cryo–electron microscopy to visualize actively transcribing
+                     Escherichia coli 
+                    RNAP upon collision with an inactivated restriction enzyme (EcoRI*) or with another converging RNAP. Both collisions induce RNAP backtracking into an inactive swiveled state. Swiveling is coupled to DNA deformation through a characteristic structural landscape, mediating RNAP pause stabilization across distinct collision geometries. EcoRI* roadblock bypass efficiency is affected by factors that modulate RNAP swiveling, backtracking rescue, and roadblock stability. In comparison, head-on RNAP-RNAP collisions feature substantial heterogeneity suggestive of sustained dynamics, with variable inter-RNAP distances that are modulated by nascent transcript hairpins that position bidirectional termination sites. By resolving structures of actively transcribing RNAP undergoing collisions, we provide a mechanistic framework for interpreting mechanical conflicts during transcription.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
