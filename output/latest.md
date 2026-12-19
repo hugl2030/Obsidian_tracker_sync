@@ -1,30 +1,30 @@
 ---
-date: 2026-12-17
+date: 2026-12-18
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-17
+# 📰 期刊每日速递 · 2026-12-18
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **41** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **37** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Thermodynamic Activation and Kinetic Locking of Molecular Dynamics for Robust Buried Interfaces in Perovskite Solar Cells
+### 1. Efficient and Stable Inverted Perovskite Solar Cells through AlCeO3 Buried Interface Engineering
 
-> **钙钛矿太阳能电池中稳健埋置界面的分子动力学热力学活化和动力学锁定**
+> **通过AlCeO3埋置界面工程实现高效稳定的反式钙钛矿太阳能电池**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Chunming Liu, Zilong Zhang, Can Wang, Lusheng Liang et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/acsenergylett.6c03365](https://doi.org/10.1021/acsenergylett.6c03365) |
+| **作者** | Xiyao Zhang, Shuai You, He Wang, Haixin Zhang et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/acsenergylett.6c02956](https://doi.org/10.1021/acsenergylett.6c02956) |
 
 **🔑 核心价值**：（暂无）
 
@@ -34,7 +34,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Efficient inverted perovskite solar cells require buried molecular contacts that simultaneously facilitate charge extraction and ensure mechanical integrity. Here, we demonstrate an initiator-free thermal crosslinking strategy using a vinyl-functionalized molecular precursor (STC). Treatment at 150 °C increases the apparent polar surface energy component from 7.99 to 20.22 mN m−1. Sequential annealing reveals that this more polar surface state can develop after prior annealing at 100 °C, supporting thermally activated surface modification coupled with network-mediated stabilization. The resulting contact promotes uniform perovskite growth, suppresses interfacial Pb0 species, and homogenizes surface potential. Meanwhile, the apparent fracture energy of the multilayer increases by 129%, with approximately 72% of its initial mean value retained after 100 thermal cycles. Champion devices achieve power conversion efficiencies of 26.22% and 23.37% for 1.55 and 1.68 eV absorbers, respectively, with the former retaining approximately 85% of its initial efficiency after 1400 h of operation.
+                   Buried interfaces play a critical role in determining the device performance of inverted perovskite solar cells (PSCs). Here, we introduce a localized aluminum cerium oxide (AlCeO3) modification at the buried interface between the hole-extraction layer and perovskite to regulate interfacial formation, electrostatics, and carrier dynamics. The AlCeO3 modification improves interfacial wettability and contact, while Kelvin probe force microscopy reveals a downward shift in surface potential, indicating favorable modulation of buried-interface electrostatics. Steady-state and time-resolved spectroscopies, transient absorption spectroscopy, space-charge-limited current measurement, and impedance analysis consistently demonstrate suppressed trap-assisted nonradiative recombination without compromising carrier extraction dynamics at the buried contact. Consequently, PSCs achieve a power conversion efficiency of 26.69%, compared with 25.21% for the control device owing to simultaneous improvements in open-circuit voltage and fill factor, together with reduced photocurrent hysteresis. Furthermore, mechanical lap-shear measurements demonstrate substantially enhanced buried-interface adhesion, while maximum power point tracking confirms improved operational stability. These findings establish localized AlCeO3 buried-interface engineering as an effective strategy for simultaneously enhancing PSC device performance.
 
 </details>
 
@@ -46,16 +46,16 @@ Abstract
 </details>
 
 ---
-### 2. Exceeding 25% Efficiency in Four-Terminal Perovskite/Organic Tandems through Deep-Near-Infrared Harvesting with a Ternary Organic Subcell
+### 2. Triflate-Induced Valence Band Tuning for Improved HTL/Perovskite Energy-Level Alignment in Tin Perovskite Solar Cells
 
-> **通过三元有机子电池的深近红外吸收，四端钙钛矿/有机串联电池的效率超过25%**
+> **通过三氟甲磺酸酯诱导的价带调控改善锡钙钛矿太阳能电池中的HTL/钙钛矿能级对准**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Anuj Kumar Palariya, Anurag Dehingia, Atanu Purkayastha, Jyoti Saxena et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/acsenergylett.6c03236](https://doi.org/10.1021/acsenergylett.6c03236) |
+| **作者** | Rabeb Issaoui, Debendra Prasad Panda, Zafar Iqbal, Federico Pitzalis et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/acsenergylett.6c02737](https://doi.org/10.1021/acsenergylett.6c02737) |
 
 **🔑 核心价值**：（暂无）
 
@@ -65,38 +65,7 @@ Abstract
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Perovskite/organic four-terminal (4T) tandem solar cells can exceed the single-junction Shockley−Queisser limit while retaining the advantages of thin-film photovoltaics. The major challenge is efficiently harvesting near-infrared (NIR) photons (beyond 900 nm) in the organic subcell. Here, we introduce IEICO-4F as an NIR-selective guest acceptor into the PM6:Y6 matrix. Photoluminescence quenching analysis and compositional screening identify PM6:Y6:IEICO-4F (1:0.6:0.6) as the optimal composition to maximize deep-NIR external quantum efficiency. The semitransparent perovskite top cell, incorporating a pulsed-laser-deposited indium-zinc oxide (IZO) electrode, delivers a maximum power conversion efficiency (PCE) of 21.62% with negligible hysteresis. Transfer-matrix simulations of the complete stack guide the IZO thickness optimization by balancing optical interference with parasitic losses. IEICO-4F extends the organic spectral response beyond 900 nm, so the ternary bottom cell clearly outperforms a binary reference under filtered illumination, and mechanically stacking both subcells yields a 4T tandem with a maximum PCE of 25.19%.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Dynamic Photocurrent Generation Beyond the Steady-State Framework in Perovskite Solar Cells
-
-> **钙钛矿太阳能电池中超越稳态框架的动态光电流产生**
-
-| | |
-|---|---|
-| **期刊** | ACS Energy Letters |
-| **作者** | Qianwen Wei, Guijun Zhang, Junlin Lu, Qi Li et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/acsenergylett.6c03590](https://doi.org/10.1021/acsenergylett.6c03590) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   The mismatch between the short-circuit current density (JSC) obtained from J−V measurements (JSC-JV) and EQE integration (JSC-EQE) complicates perovskite solar cell characterization. Bias-light-assisted EQE measurements reveal a slow photoinduced response overlooked by conventional protocols, increasing JSC-EQE from 22.46 to 24.75 mA/cm2 (10.2%), with a strong dependence on bias-light intensity. During 12 min of time-dependent photoluminescence (PL) measurements, pristine FAPbI3 perovskite (PVK) films exhibit normalized PL intensities of 2.92, 2.79, and 4.36 under 450, 550, and 650 nm excitation, respectively, compared with 1.43, 0.96, and 1.29 for PVK/C60/bathocuproine films. Thus, the spectral photocurrent depends on the illumination-conditioned state, and controlled bias illumination offers a route to reconcile JSC-JV and JSC-EQE. A phenomenological lattice energy reservoir (LER) model is proposed to describe the coupled photocurrent and PL evolution. These findings underscore the urgent need to develop dynamic, illumination-history-aware characterization methods for perovskite solar cells beyond conventional steady-state protocols.
+                   Tin perovskite solar cells (tin-PSCs) are a promising alternative to the Pb-perovskites; however, energy-level mismatch at the buried hole transport layer (HTL)/perovskite interface remains a major contributor to the interfacial nonradiative recombination and voltage loss. While current strategies predominantly improve energy-level alignment through HTL engineering or interfacial treatment, tuning the absorber valence band (VB) represents an attractive alternative but remains fundamentally limited because the halide-derived VB is difficult to raise through conventional halide engineering. Here, we introduce pyridinium triflate (Py(OTF)) into the perovskite precursor to induce VB tuning for improved energy-level alignment at the HTL/perovskite interface. The triflate anion passivates iodide-vacancy defects, shifting the VB toward the Fermi level and thereby reducing the energetic offset with the HTL. Consequently, interfacial nonradiative recombination is suppressed, yielding a 50 mV enhancement in open-circuit voltage and improved power conversion efficiency in tin-PSCs. This work highlights absorber electronic-structure tuning as an alternative paradigm for engineering interface energetics in lead-free PSCs.
 
 </details>
 
@@ -110,7 +79,41 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. A Task‐Chained Framework for Artificial Intelligence‐Driven Electrolyte Discovery
+### 1. Harnessing Self‐Regulated Crystallization in Amorphous IrLaOx for Durable Proton Exchange Membrane Water Electrolysis
+
+> **在非晶态IrLaOx中利用自调节结晶实现耐用质子交换膜水电解**
+
+| | |
+|---|---|
+| **期刊** | Advanced Materials |
+| **作者** | Jiaxi Sui, 
+Yali Li, 
+Hao Sun, 
+Xiaoxiao Huang, 
+Xiaoyan Luo |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1002/adma.76179](https://doi.org/10.1002/adma.76179) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Advanced Materials, EarlyView.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. A Task‐Chained Framework for Artificial Intelligence‐Driven Electrolyte Discovery
 
 > **一种用于人工智能驱动的电解质发现的任务链框架**
 
@@ -151,7 +154,7 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing
+### 3. A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing
 
 > **用于治疗和伤口愈合原位监测的智能缝合平台**
 
@@ -187,64 +190,25 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Synthesis of Localized Edge‐Fluorinated Boron Nitride for Giant Dielectric Constant and Energy Harvesting
-
-> **具有巨大介电常数和能量采集能力的局部边缘氟化氮化硼的合成**
-
-| | |
-|---|---|
-| **期刊** | Advanced Materials |
-| **作者** | Jiaxiang Liu, 
-Kun Fan, 
-Maoqi Bian, 
-Zifan Wang, 
-Xujia Wang, 
-Yinan Chai, 
-Junhui Luo, 
-Kang Zhang, 
-Xu Wang, 
-Xiangyang Liu |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1002/adma.76192](https://doi.org/10.1002/adma.76192) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Advanced Materials, EarlyView.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Angewandte Chemie
 
-### 1. A Stress‐Dissipating Interface Layer With Dynamic Disulfide Bonds for Stable Zinc Anodes Under High Utilization
+### 1. Design of 𝝅‑Conjugated Mesostructured Conductive Polymers as Novel Dual‐Mode Matrices for MALDI‐MS
 
-> **具有动态二硫键的应力消散界面层，用于高利用率下的稳定锌阳极**
+> **𝝅‑共轭介观结构导电聚合物作为新型双模基质的设计，用于MALDI-MS**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Yixing Wang, 
-Yuchen Zhang, 
-Sidan He, 
-Yuxiao Lin, 
-Xiu Li, 
-Yuxuan Zhu, 
-Jianmin Ma, 
-Qinghong Wang |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1002/anie.2971489](https://doi.org/10.1002/anie.2971489) |
+| **作者** | Qi Zhao, 
+Yanxi Yang, 
+Jiayu Wang, 
+Zhonghua Tao, 
+Kun Qian, 
+Xue Zhao, 
+Rui Zhang, 
+Jian Liu |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1002/anie.5045168](https://doi.org/10.1002/anie.5045168) |
 
 **🔑 核心价值**：（暂无）
 
@@ -265,20 +229,26 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. Orthogonal Enzyme–Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF–ON–OFF Gene Silencing in Living Cells
+### 2. Hydrogen Bond Modulated Dopant‑Free Hole Transport Materials for High‑Performance Perovskite Solar Cells
 
-> **正交酶–对合成核酸功能的调控实现活细胞中可编程的OFF–ON–OFF基因沉默**
+> **用于高性能钙钛矿太阳能电池的氢键调制无掺杂空穴传输材料**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Nan Zhang, 
-Chuangui Sheng, 
-Lijuan Qi, 
-Yingfu Li, 
-Mengyuan Li |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1002/anie.6104899](https://doi.org/10.1002/anie.6104899) |
+| **作者** | Gang Xie, 
+Wei Yi, 
+Yongjie Cui, 
+Xing Chen, 
+Sheng Fang, 
+Shenbo Zhu, 
+Yonglong Yang, 
+Chunle Yuan, 
+Xunchang Wang, 
+Xunfan Liao, 
+Aihui Liang |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1002/anie.7529418](https://doi.org/10.1002/anie.7529418) |
 
 **🔑 核心价值**：（暂无）
 
@@ -299,27 +269,20 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. An Integrated Low‐Overpotential Bioelectrochemical System for NADH and ATP Co‐Regeneration Enables Tandem Enzymatic Synthesis
+### 3. Atomic Coupling of Intralayer and Interlayer Electron Transport in Carbon Nitride for H2O2 Photosynthesis
 
-> **用于NADH和ATP协同再生的集成低过电位生物电化学系统实现了串联酶促合成**
+> **氮化碳中层内和层间电子传输的原子耦合用于H2O2光合作用**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Hailong Li, 
-Muhammad Haroon, 
-Chong Xie, 
-Tao Gu, 
-Jin Zhu, 
-Zhangyi Yang, 
-Yuqing Ni, 
-Yuan Ji, 
-Mingjie Ma, 
-Kuan Chen, 
-Xiao You, 
-Yajie Wang |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1002/anie.4142604](https://doi.org/10.1002/anie.4142604) |
+| **作者** | Enguo Xiang, 
+Ruchun Li, 
+Yu Jiang, 
+Zicong Jiang, 
+Mingshan Zhu |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1002/anie.5452777](https://doi.org/10.1002/anie.5452777) |
 
 **🔑 核心价值**：（暂无）
 
@@ -342,20 +305,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Fullerene Fence-Buffered
-and -Shielded Interfaces
-Enable Active and Durable Hydrogen Fuel Cells
+### 1. Basic Amines Confer
+Exceptional Potency to Ferroptosis
+Inhibitors
 
-> **富勒烯屏障缓冲
-和屏蔽界面
-实现活性和耐用的氢燃料电池**
+> **碱性胺赋予
+赋予铁死亡抑制剂
+抑制剂**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Zhongliang Huang, Nannan Zhao, Yu Chen, Yunfei Li et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/jacs.6c20307](https://doi.org/10.1021/jacs.6c20307) |
+| **作者** | Aditya Upadhyay, Luke A. Farmer, Svenja M. Lorenz, Alireza Dehdari et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/jacs.6c14133](https://doi.org/10.1021/jacs.6c14133) |
 
 **🔑 核心价值**：（暂无）
 
@@ -365,7 +328,7 @@ Enable Active and Durable Hydrogen Fuel Cells
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   It is a critical challenge to simultaneously achieve high efficiency and longevity in proton exchange membrane fuel cell (PEMFC) stacks, wherein the intractable trade-off between activity and stability of Pt-type fuel cell catalysts has become the primary roadblock to the commercialization of PEMFC stacks. Here, we present a pioneering interfacial “fullerene-fence” strategy to tackle this long-standing trade-off issue by engineering a sterically exclusive carbon–metal microenvironment. Within this design, C70 with unique asymmetric electron-accepting properties functions both as an electronic-buffering sink that down-shifts Pt d-states to balance *O/*OH adsorption and as a geometric shield that mitigates ionomer adsorption on Pt nanoparticles. As a result, the C70-PtCo-based fuel cell achieves a record-breaking peak power density (PPD) of 4.27 W cm–2 (0.1 mgPt cm–2) in H2/O2 and an unprecedented rated power density (RPD) of 1.61 W cm–2 (0.1 mgPt cm–2) at 0.67 V in H2/air, outperforming state-of-the-art PEMFCs. Meanwhile, C70-PtCo retains 99.1% of its mass activity (MA) after 30k-cycle standardized accelerated stress tests, significantly exceeding the US Department of Energy (DOE) target (MA loss &lt;40%). More importantly, we have pioneered the engineering of a 20-cell C70-PtCo fuel cell stack that delivers remarkable power outputs of 2.32 kW in H2/O2 and 0.82 kW in H2/air, and demonstrates practical viability as the primary power source in standalone microdistributed power systems.
+                   Ferroptosis, a cell death modality driven by iron-dependent lipid peroxidation (LPO), has been implicated in numerous pathologies, including neurodegeneration and ischemia-reperfusion injury. Although LPO proceeds via a well-established radical chain reaction, the molecular design principles governing the efficacy of radical-trapping antioxidant (RTA) inhibitors of LPO within living cells remain poorly understood. Here we show that installation of appropriately positioned basic amines on the lipophilic phenoxazine scaffold markedly enhanced their antiferroptotic activity, suggesting that lysosomal membranes are privileged targets. Extension of the same design strategy to chemically distinct RTA scaffolds – including phenols, organoboranes, and metal thiosemicarbazones – produced corresponding increases in potency, demonstrating the generality of the approach. Molecular dynamics simulations reveal that these RTAs accumulate near the membrane–water interface, positioning them adjacent to the bis-allylic sites of ferroptosis-relevant polyunsaturated phospholipids. In an inducible GPX4-deficient model of acute kidney injury, a phenoxazine featuring a pendant piperazine moiety afforded unprecedented protection against renal failure and mortality. Underscoring the key role of the basic amine, simply replacing the basic nitrogen atom in the targeting moiety with oxygen abolished the potency enhancement, yielding activity comparable to previously reported inhibitors. These findings suggest subcellular membrane localization is a fundamental determinant of RTA-based ferroptosis inhibitor function, implicate lysosomal membranes as a privileged site for intercepting LPO-propagating radicals, and provide a widely bioavailable scaffold for interrogating ferroptosis in disease.
 
 </details>
 
@@ -377,20 +340,22 @@ Abstract
 </details>
 
 ---
-### 2. Microdroplets Drive
-Micropollutant Self-Purification
-via Catalyst-Free Interfacial Polymerization
+### 2. Double-Locked Supramolecular
+Networking for Highly
+Efficient Circularly Polarized Luminescence in 3D Metal-Free Chiral
+Perovskite
 
-> **微滴驱动
-微污染物自净化
-通过无催化剂界面聚合**
+> **双锁超分子
+网络，用于实现
+高效圆偏振发光
+钙钛矿**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Haoran Yu, Longgang Chu, Ruobing Wang, Zhaoyue Sun et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/jacs.6c21633](https://doi.org/10.1021/jacs.6c21633) |
+| **作者** | Zhaoyu Wang, Xin Zeng, Wenkai Zhao, Haolin Lu et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/jacs.6c24239](https://doi.org/10.1021/jacs.6c24239) |
 
 **🔑 核心价值**：（暂无）
 
@@ -400,7 +365,7 @@ via Catalyst-Free Interfacial Polymerization
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Phenolic micropollutants are widespread in aquatic environments, yet their removal in conventional water purification processes relies on intensive addition of catalysts and oxidants to drive pollutant degradation. Here, we discover a rapid polymeric conversion of phenolic contaminants at the air–water interface of irradiated microdroplets independent of catalyst or oxidant addition, with one to two orders of magnitude higher decontamination rates than in bulk water. We reveal the underlying mechanism: phenols spontaneously enrich and adopt a preferred orientation at the AWI, where a strong interfacial electric field modulates the spatial distribution and energy levels of the frontier molecular orbitals, thereby facilitating photoexcitation, phenoxy radical formation, and subsequent radical coupling. This self-purification pathway extends to a wide range of structurally diverse phenols and a continuous microdroplet reactor. These findings establish microdroplet interfaces as previously overlooked reactive hotspots for spontaneous elimination of phenolic micropollutants, opening a catalyst-free, sustainable paradigm of water self-purification based on microdroplet photochemistry.
+                   Circularly polarized luminescence (CPL) is valuable for information encryption and three-dimensional (3D) displays, yet simultaneously achieving both high photoluminescence quantum yields (PLQY) and large dissymmetry factors (glum) in metal-free systems remains an enduring challenge due to the large nonradiative loss and inefficient chirality transfer. Here, we report a “double-locked supramolecular networking” strategy to construct the 3D metal-free chiral perovskite by achieving an ideal geometric match (davg(B–X)/davg(N···X) ≈ 1) between chiral organic cations and the [NH4I6]5– framework. This structure establishes a 3D interpenetrating network where the rigid [NH4I6]5– octahedral skeleton (Lock A) and the extensive N–H···I intermolecular hydrogen-bond network (Lock B) synergistically anchor the chiral cations. Consequently, the “double-locked” architecture suppresses the nonradiative decay, yielding a high PLQY of 85.62% and an exceptional glum of −0.049, which is one of the highest values reported for metal-free perovskites to date. Detailed spectroscopic studies and theoretical calculations reveal that our strategy induces significant organic–inorganic orbital hybridization at the conduction band minimum (CBM), facilitating both the high-yield self-trapped exciton (STE) emission and robust chirality transfer. Our work provides a novel strategy for the rational design of a high-performance, sustainable circularly polarized light source via synergistic supramolecular engineering.
 
 </details>
 
@@ -412,20 +377,20 @@ Abstract
 </details>
 
 ---
-### 3. Probing Ammonia Decomposition:
-How Light Reveals Multiple
-Rate Limitations
+### 3. Pore Geometry-Driven
+Discovery of a Benchmark Anion-Pillar
+MOF for Ultradilute CO2 Capture
 
-> **探究氨分解：
-光是如何揭示多个
-速率限制**
+> **孔隙几何驱动的
+发现基准阴离子柱
+用于超低浓度CO2捕集的MOF**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Karan Menon, Yi Fen Zhu, Priyank Kumar, Jason Scott et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/jacs.6c17384](https://doi.org/10.1021/jacs.6c17384) |
+| **作者** | Anastasia Permyakova, Ankit K. Yadav, Mourad Younes, Andrzej Gładysiak et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/jacs.6c14429](https://doi.org/10.1021/jacs.6c14429) |
 
 **🔑 核心价值**：（暂无）
 
@@ -435,7 +400,7 @@ Rate Limitations
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Despite being an attractive hydrogen carrier, ammonia decomposition requires high temperatures (&gt;500 °C), with conflicting assignments of the rate-limiting process hindering catalyst optimization. In the present work, light is used as a probe in ammonia decomposition over a Ni/Ceria catalyst to show two rate-limiting regimes. In regime 1, at 375 °C under illumination, H2 production increases 4-fold while N2 formation remains undetectable, giving nonstoichiometric H2:N2 evolution instead of the expected 3:1 ratio. Nitrogen removal limits the rate below 430 °C, with excess nitrogen accumulating under illumination. In regime 2, once sufficient surface nitrogen and adequate thermal energy are achieved, the rate control becomes influenced by ammonia adsorption and activation. In this catalyst system, the transition in rate control occurs at similar temperatures, independent of support composition, suggesting that operating conditions, not only catalyst identity, influence rate control.
+                   The continued rise in atmospheric CO2 concentrations presents a critical challenge, demanding sorbent platforms capable of efficient capture under ultradilute conditions. Here, we report the discovery of GeFSIX-3-Cu (Cu(pyz)2(GeF6), pyz = pyrazine), a rationally designed fluorometalate hybrid ultramicroporous material that sets a new benchmark for physisorptive direct air capture (DAC) of CO2. GeFSIX-3-Cu delivers a CO2 uptake of 1.42 mmol/g at 400 ppm and 298 K, representing the highest value reported to date for a single-component physisorbent under DAC-relevant conditions. Single-crystal X-ray diffraction, variable-temperature structural analysis, spectroscopy, ab initio molecular dynamics, and electronic-structure calculations reveal the molecular origin of this performance. In GeFSIX-3-Cu, Cu2+-centered Jahn–Teller distortion drives anisotropic framework contraction, while the larger GeF62– pillars position the equatorial F atoms further into the pore interior. Together, these two structural parameters compress the channel diagonal to dF···F = 3.2701(15) Å, the smallest among GeFSIX-3 and SIFSIX-3 materials, creating a confined CO2-binding environment. Comparative calculations with SIFSIX-3-Cu show that the enhancement originates mainly from pore geometry rather than charge-distribution differences, with the contracted fluorine-lined environment generating a stronger electric-field gradient and electrostatic interaction with the CO2 quadrupole. These findings establish the cooperative control of framework distortion and pore-lining geometry as key structural parameters for physisorbents targeting ultradilute CO2 capture.
 
 </details>
 
@@ -449,20 +414,22 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Symmetry Criterion
-for Stacking-Enabled Ferroelectric
-Metals in Trilayers
+### 1. In Situ 
+                    Transformable Bispecific
+Peptide Fluorescence Probe for Image-Guided  Surgery of Clear Cell
+Renal Cell Carcinoma
 
-> **对称性准则
-用于堆叠型铁电
-对称性准则**
+> **原位 
+                    可转化双特异性
+用于透明细胞影像引导手术的肽类荧光探针
+肾细胞癌**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Meng-hui Wang, Jian Zhou, Zhong-hua Cui |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/acs.nanolett.6c04688](https://doi.org/10.1021/acs.nanolett.6c04688) |
+| **作者** | Xiu-Hai Wu, Si-Kai Cao, Hui-Zhao Duan, Yue Teng et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/acs.nanolett.6c05435](https://doi.org/10.1021/acs.nanolett.6c05435) |
 
 **🔑 核心价值**：（暂无）
 
@@ -472,7 +439,7 @@ Metals in Trilayers
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Electric dipole moment is generally suppressed in metals by carrier screening, making intrinsic polar metals rare in nature. It remains challenging to rationally design ferroelectric metals and ferroelectric superconductors. Here, we present a general group-theoretical strategy for designing ferroelectric metals with out-of-plane polarization (Pz) by stacking metallic van der Waals monolayers into trilayers. Using the middle layer as a fixed reference, we show that Pz is symmetry-allowed when the stacking removes all monolayer-inherited operations exchanging the outer layers. Guided by this criterion, first-principles calculations predict AAB-stacked trilayer δ5-borophene and NbSe2 as electrically switchable ferroelectric metals, with spontaneous out-of-plane polarizations of 1.52 and 0.26 pC/m, respectively. Notably, AAB-stacked δ5-borophene also exhibits strong electron–phonon coupling and three-gap superconductivity with an estimated transition temperature of 25 K. These findings establish trilayer stacking as a general design principle for two-dimensional ferroelectric metals and reveal a platform for coexisting ferroelectricity and superconductivity.
+                   Nephron-sparing surgery represents the first-line curative treatment for localized clear cell renal cell carcinoma (ccRCC), yet accurate intraoperative delineation of tumor margins remains a major clinical hurdle. Clinically available fluorescent probes such as indocyanine green (ICG) suffer from poor tumor specificity and rapid renal clearance. Herein, we report an in situ transformable bispecific peptide probe (TDCP) for high-performance fluorescence-guided surgery of ccRCC. TDCP is modularly constructed to simultaneously target carbonic anhydrase IX (CAIX) on tumor cells and delta-like ligand 4 (DLL4) on tumor endothelial cells. Upon dual target binding, TDCP NPs undergo in situ transformation, eliciting a strong assembly- induced retention effect. In mouse ccRCC models, TDCP achieves an extended imaging window and clearly visualizes small orthotopic tumors with high contrast, effectively reducing positive surgical margins under fluorescence guidance. The clinical translatability of TDCP NPs is further validated in an ex vivo human kidney perfusion model.
 
 </details>
 
@@ -484,22 +451,20 @@ Abstract
 </details>
 
 ---
-### 2. Proximal Siloxane
-Hybridization of Tin–Oxo
-Clusters for Improved Nanopatterning Performance in Electron-Beam
-and Extreme Ultraviolet Lithography
+### 2. Potentiating
+Cross-Dressing for Cancer Vaccination
+via Spatiotemporally Programmed Microneedles
 
-> **近端硅氧烷
-锡–氧杂簇的杂化
-用于改善电子束和极紫外光刻中纳米图案化性能的
-纳米图案化性能**
+> **通过时空编程微针
+通过时空编程微针
+通过时空编程微针**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Jian Wei, Jun-Jie Li, Zuo-Hu Zhou, Fang-Fang Liu et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/acs.nanolett.6c05646](https://doi.org/10.1021/acs.nanolett.6c05646) |
+| **作者** | Shengfei Yang, Nan Wang, Yawei Yu, Wenzhen Zhou et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/acs.nanolett.6c03505](https://doi.org/10.1021/acs.nanolett.6c03505) |
 
 **🔑 核心价值**：（暂无）
 
@@ -509,7 +474,7 @@ and Extreme Ultraviolet Lithography
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Tin–oxo clusters (TOCs) are promising extreme ultraviolet (EUV) photoresists whose coordination environments provide a means to tune their electronic structures and nanopatterning performance. Here, we investigate proximal Si–O incorporation in a structurally defined cluster series comprising Sn6Ph6, Sn4Ph2–Si5Ph10, and Sn4–Si6Ph12. Increasing Si–O incorporation enhances electron-beam lithography (EBL) performance, with Sn4–Si6Ph12 achieving 11.43 nm isolated line width and 1.81 nm line-edge roughness (LER). It also resolved 22 nm half-pitch EUV lithography patterns, whereas Sn6Ph6 and Sn4Ph2–Si5Ph10 exhibited severe bridging. Spectroscopic analyses reveal exposure-induced chemical changes, including an increased Si–O–Si contribution consistent with siloxane network formation. Monte Carlo simulations predict composition-dependent secondary-electron yields and spatial distributions, while density functional theory calculations reveal that Si–O incorporation lowers LUMO energies and increases vertical electron affinities and electrophilicity. These findings establish proximal Si–O incorporation as a molecular design strategy for modulating the lithography activities of TOC photoresists.
+                   Cross-dressing, the direct acquisition of intact peptide-major histocompatibility complex class I complexes (pMHC-I) by antigen-presenting cells, enables rapid tumor antigen presentation on dendritic cell (DC) surfaces. Recent evidence indicates that cross-dressing contributes substantially to CD8+ T cell responses in parallel with cross-presentation. However, targeting this pathway for vaccine design remains challenging, as intercellular pMHC-I transfer defies precise control in vivo. Given that effective cross-dressing depends on DC activation state and contact with tumor cell membrane vesicles (TMVs), we herein developed a programmed double-layered microneedle that sequentially releases polyinosinic-polycytidylic acid to recruit and activate DCs, followed by on-demand release of TMVs into an inflammatory microenvironment. This staged paradigm enhances cross-dressing by improving the spatiotemporal precision of DC activation and antigen exposure. Our study represents a proof-of-concept that the programmed vaccine delivery strategy can exploit the cross-dressing pathway to enhance antigen presentation for next-generation cancer vaccines.
 
 </details>
 
@@ -521,20 +486,20 @@ Abstract
 </details>
 
 ---
-### 3. Enhanced Optical
-Nonlinearity via Hybrid Electric
-and Magnetic Mie–Epsilon-Near-Zero Modes
+### 3. Boosting Single-Particle
+Thermometry Stability through
+Excitation-Wavelength Optimization
 
-> **通过混合电场和磁场
-非线性
-和磁性Mie–Epsilon-近零模式**
+> **通过激发波长优化
+温度测量稳定性
+提高单粒子测温稳定性**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Mahdieh Chartab Jabbari, Theng-Loo Lim, Yaswant Vaddi, Mohammad Karimi et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1021/acs.nanolett.6c05159](https://doi.org/10.1021/acs.nanolett.6c05159) |
+| **作者** | Jialin Chen, Jin-Wen Zhang, Benchun Li, Dajing Wang et al. |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1021/acs.nanolett.6c05437](https://doi.org/10.1021/acs.nanolett.6c05437) |
 
 **🔑 核心价值**：（暂无）
 
@@ -544,7 +509,7 @@ and Magnetic Mie–Epsilon-Near-Zero Modes
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Four-wave mixing (FWM) is a key third-order nonlinear process for optical signal processing. Optically resonant metasurfaces offer a FWM platform, but their subwavelength interaction lengths limit reported conversion efficiencies to 2 × 10–8–4 × 10–3. Coupling nanostructure resonances to epsilon-near-zero (ENZ) modes in ultrathin indium tin oxide (ITO) enhances local fields within the nonlinear material and improves nonlinear conversion. Plasmonic nanostructures provide this confinement but suffer from absorptive losses. Here, we demonstrate an all-dielectric metasurface that reduces absorptive losses while spectrally overlapping electric- and magnetic-dipole Mie resonances to the ENZ mode of a 23-nm-thick ITO layer, producing Mie–ENZ polaritons with a 29 THz splitting exceeding the Mie line width without ITO and significantly enhancing the longitudinal field in ITO. Under these conditions, we measured enhanced third-harmonic generation (THG) and an FWM conversion efficiency of (4.7 ± 0.3)%, over 10-fold the best reported metasurface value.
+                   Nano/microscale optical thermometry enables noncontact, high-resolution temperature detection. Yet, fluorescence ratiometric thermometry can suffer from excitation-power-induced measurement errors and reduced sensitivity at high excitation power, posing a major challenge for achieving high-spatial-precision laser scanning thermometry. Herein, we demonstrate that appropriate excitation-wavelength selection can improve measurement stability and accuracy while mitigating sensitivity degradation. Combining single-particle spectroscopy with rate-equation modeling, we elucidate the power-dependent behavior of the fluorescence intensity ratio and its underlying mechanism. We find that under 1020 nm excitation, the fluorescence intensity ratio increased by only 1.1% as the laser power density increased from 0.2608 to 1.3041 MW/cm2, corresponding to a negligible temperature error of approximately 0.09 °C. This excitation wavelength can suppress temperature-measurement errors arising from laser focusing position. This study deepens the understanding of upconversion luminescence mechanisms and provides a new strategy for constructing highly accurate, low-interference optical thermometric probes for complex environments.
 
 </details>
 
@@ -558,9 +523,39 @@ Abstract
 ---
 ## Nature
 
-### 1. Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
+### 1. 100 Years of Attenborough: a festive song by  Nature
 
-> **作者勘误：线粒体融合蛋白2将内质网与线粒体连接起来**
+> **阿滕伯勒百岁诞辰：一首来自大自然的欢庆之歌**
+
+| | |
+|---|---|
+| **期刊** | Nature |
+| **作者** | Nick Petrić Howe, Maren Hunsberger, Catriona Clarke |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1038/d41586-026-04164-y](https://doi.org/10.1038/d41586-026-04164-y) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Nature, Published online: 19 December 2026;  doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
+
+> **作者更正：线粒体融合蛋白2将内质网与线粒体连接起来**
 
 | | |
 |---|---|
@@ -588,7 +583,7 @@ Nature, Published online: 18 December 2026;  doi:10.1038/s41586-026-11216-w Auth
 </details>
 
 ---
-### 2. Magical leaves and dug-up poetry: Books in brief
+### 3. Magical leaves and dug-up poetry: Books in brief
 
 > **神奇的叶子和被挖掘的诗歌：书籍简介**
 
@@ -618,99 +613,11 @@ Nature, Published online: 18 December 2026;  doi:10.1038/d41586-026-04046-3 Andr
 </details>
 
 ---
-### 3. Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
-
-> **作者勘误：扭曲菱面石墨烯中的分数高陈数绝缘体**
-
-| | |
-|---|---|
-| **期刊** | Nature |
-| **作者** | Zexu Li, Wenxuan Wang, Fajie Wang, Zaizhe Zhang et al. |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41586-026-11410-w](https://doi.org/10.1038/s41586-026-11410-w) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature, Published online: 18 December 2026;  doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Chemistry
 
-### 1. Desymmetrization of  N -heterocycles enabled by  N -oxoammoniums
+*（当日无相关文章，以下为近期精选）*
 
-> **由N-氧代铵实现的N-杂环的去对称化**
-
-| | |
-|---|---|
-| **期刊** | Nature Chemistry |
-| **作者** | Nicolas G.-Simonian, Géraldine Masson |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1038/s41557-026-02305-4](https://doi.org/10.1038/s41557-026-02305-4) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Chemistry, Published online: 16 December 2026;  doi:10.1038/s41557-026-02305-4 Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched lactams through oxoammonium-catalysed oxidative desymmetrization, providing a useful route to valuable pharmaceutical building blocks.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Scalable enantioselective oxidation of aliphatic  N -heterocycles via catalytic hydride abstraction
-
-> **通过催化性氢化物夺氢实现脂肪族N-杂环的可扩展性对映选择性氧化**
-
-| | |
-|---|---|
-| **期刊** | Nature Chemistry |
-| **作者** | Nguyen Le, Javier Izquierdo-Ferrer, Flora Fan, Bartosz Górski et al. |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1038/s41557-026-02296-2](https://doi.org/10.1038/s41557-026-02296-2) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Chemistry, Published online: 16 December 2026;  doi:10.1038/s41557-026-02296-2 Enantioselective C–H functionalization typically relies on non-selective activation followed by asymmetric transformation of a prochiral intermediate. Now chiral oxoammonium catalysts have been developed for direct asymmetric C–H activation of cyclic amines via hydride abstraction, providing chiral lactams with scalability demonstrated at the multi-kilogram scale for the synthesis of pharmaceutical intermediates.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Access to alkylthianthrenium salts for challenging  O -,  N - and  C - alkylation
+### 1. Access to alkylthianthrenium salts for challenging O-, N- and C-alkylation
 
 > **获得用于具有挑战性的O-、N-和C-烷基化的烷基噻蒽鎓盐**
 
@@ -728,7 +635,29 @@ Nature Chemistry, Published online: 16 December 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Chemistry, Published online: 16 December 2026;  doi:10.1038/s41557-026-02323-2 Alkylthianthrenium salts offer opportunities to address challenging alkylation reactions but remain difficult to prepare. Now, structurally diverse alkylthianthrenium salts can be accessed from abundant carboxylic acids through a radical-based decarboxylative thianthrenation strategy. Their synthetically useful redox reactivity can then be utilized, as demonstrated by modular O-, N- and C-alkylation reactions.
+Abstract 
+                   
+                    Organothianthrenium chemistry can diversify functionally complex molecules and give access to reactivity not currently covered by other electrophiles. Both aryl and alkenyl functionalizations are available through thianthrenation, but methods to access complex alkylthianthrenium (alkyl-TT
+                     + 
+                    ) salts are lacking. As such, the synthetic utility of alkyl-TT
+                     + 
+                    salts to address desirable but challenging cross-coupling reactivity has not been probed. Here we report access to diverse alkyl-TT
+                     + 
+                    salts from abundant carboxylic acids, for primary, secondary and even tertiary alkyl groups. We then leverage the synthetically useful redox reactivity of thianthrenium salts and demonstrate modular
+                     O 
+                    -,
+                     N 
+                    - and
+                     C 
+                    -alkylation reactions, including tertiary–secondary C(
+                     sp 
+                     3 
+                    )–C(
+                     sp 
+                     3 
+                    ) cross-coupling reaction and oxygen alkylation with fully substituted carbon atoms. The redox and stereoelectronic properties of the thianthrene unit are essential for both the preparation and the reactivity of alkyl-TT
+                     + 
+                    salts, and particularly useful for the functionalization and elaboration of small and bicyclic alkyl substituents that function as desirable bioisosteres.
 
 </details>
 
@@ -742,16 +671,16 @@ Nature Chemistry, Published online: 16 December 2026;  doi:10.1038/s41557-026-02
 ---
 ## Nature Communications
 
-### 1. Photocatalyzed tail-to-tail olefin cross-coupling
+### 1. Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms
 
-> **光催化尾对尾烯烃交叉偶联**
+> **用于闭环可回收和数字可追溯电子皮肤平台的生态设计柔性压力传感器**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Qin Zheng, Guoqiang Lin, Valerio Morlacci, Luna Raineri et al. |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41467-026-80605-6](https://doi.org/10.1038/s41467-026-80605-6) |
+| **作者** | Haechan Park, Donghyung Shin, Hyegyeong Hwang, Kihyun Sim et al. |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1038/s41467-026-80566-w](https://doi.org/10.1038/s41467-026-80566-w) |
 
 **🔑 核心价值**：（暂无）
 
@@ -760,7 +689,7 @@ Nature Chemistry, Published online: 16 December 2026;  doi:10.1038/s41557-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-026-80605-6 Olefin cross-coupling offers a versatile route to C(sp³)–C(sp³) bond formation, but controlling tail-to-tail regioselectivity remains challenging. Here, the authors report a modular photoredox strategy that harnesses in situ hydroboration and radical addition to enable regioselective coupling of abundant alkenes into sp³-rich molecules.
+Nature Communications, Published online: 19 December 2026;  doi:10.1038/s41467-026-80566-w Soft pressure sensors are promising for interactive tactile systems, though conventional architectures pose challenges for sustainable electronics design. Here, the authors design a recyclable soft pressure sensor system using nonsolvent-induced phase separation to form a hollow dome-shaped dielectric layer, based solely on styrene-isoprene-styrene and silver flakes.
 
 </details>
 
@@ -772,16 +701,16 @@ Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Adaptive restructuring of  Plasmodium falciparum  populations associated with malaria resurgence in Rwanda
+### 2. Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning
 
-> **与卢旺达疟疾卷土重来相关的恶性疟原虫种群的适应性重组**
+> **腔肠动物HOX-DNA结合偏好揭示了真后生动物轴向模式化的共同逻辑**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Mariama Telly Diallo, Edgar Mutebwa Kalimba, Jean-Bosco Mbonimpa, Aimee Nadine Nsengiyumva Ishimwe et al. |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41467-026-80698-z](https://doi.org/10.1038/s41467-026-80698-z) |
+| **作者** | Carlos Sanchez-Higueras, Shaoxun Liu, Melanie Weilert, Julia Zeitlinger et al. |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1038/s41467-026-81005-6](https://doi.org/10.1038/s41467-026-81005-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -790,7 +719,7 @@ Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-026-80698-z The authors analyse 1,176 malaria parasite isolates from Rwanda and identify temporal genomic restructuring and enrichment of K189-containing backgrounds in culture, highlighting variants requiring functional validation
+Nature Communications, Published online: 19 December 2026;  doi:10.1038/s41467-026-81005-6 Here they reveal shared DNA-binding preferences between sea anemone and bilaterian HOX proteins, supporting an ancient molecular framework for animal body-axis patterning.
 
 </details>
 
@@ -802,16 +731,16 @@ Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Anthropogenic emissions amplify global soil moisture seasonality
+### 3. Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination
 
-> **人为排放加剧了全球土壤水分的季节性变化**
+> **二磺酸化芪促进钴单原子COF中的激子解离，用于类光芬顿水净化**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Zimeng Wang, Jiangfeng Wei, Yufeng Shan, Hongyun Ma et al. |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41467-026-80370-6](https://doi.org/10.1038/s41467-026-80370-6) |
+| **作者** | Minghao Fan, Conghui Wang, Zhuoya Fang, Junjun Pei et al. |
+| **日期** | 2026-12-19 |
+| **DOI** | [10.1038/s41467-026-80998-4](https://doi.org/10.1038/s41467-026-80998-4) |
 
 **🔑 核心价值**：（暂无）
 
@@ -820,7 +749,7 @@ Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 18 December 2026;  doi:10.1038/s41467-026-80370-6 Wang et al. show that greenhouse gases and aerosols alter precipitation and evapotranspiration, driving asymmetric changes in wet- and dry-season water balances. Soil moisture integrates these signals, enhancing global soil moisture seasonality.
+Nature Communications, Published online: 19 December 2026;  doi:10.1038/s41467-026-80998-4 Incorporating a disulfonated stilbene skeleton within cobalt single-atom COFs strengthens the internal electric field, to achieve ultrafast charge transfer and accelerated catalytic kinetics for selective photocatalytic pollutant oxidation.
 
 </details>
 
@@ -1020,36 +949,6 @@ Nature Nanotechnology, Published online: 17 December 2026;  doi:10.1038/s41565-0
 </details>
 
 ---
-### 3. Talin oxidation regulates cellular mechanotransduction
-
-> **塔林蛋白氧化调节细胞力学传导**
-
-| | |
-|---|---|
-| **期刊** | Nature Nanotechnology |
-| **作者** | Marc Mora, Rafael Tapia-Rojo, Natalie Milmoe, Georgia Cohen et al. |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1038/s41565-026-02317-8](https://doi.org/10.1038/s41565-026-02317-8) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Nature Nanotechnology, Published online: 16 December 2026;  doi:10.1038/s41565-026-02317-8 Mechanically unfolded talin exposes a cryptic methionine whose oxidation triggers vinculin release, weakening focal adhesions and traction forces, revealing a chemomechanical switch linking oxidative stress to cellular force sensing and mechanotransduction.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Nature Physics
 
 ### 1. Fluctuation engineering in cavity quantum materials
@@ -1084,16 +983,18 @@ Nature Physics, Published online: 17 December 2026;  doi:10.1038/s41567-026-0352
 ---
 ## Nature Sustainability
 
-### 1. Pyrotechnic threats
+*（当日无相关文章，以下为近期精选）*
 
-> **烟火威胁**
+### 1. Superspreading droplets for scalable and green perovskite photovoltaics
+
+> **用于可扩展和绿色钙钛矿光伏器件的超扩散液滴**
 
 | | |
 |---|---|
 | **期刊** | Nature Sustainability |
-| **作者** | N/A |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1038/s41893-026-02012-5](https://doi.org/10.1038/s41893-026-02012-5) |
+| **作者** | Tao Zhu, Peng Bai, Boyang Yu, Hongxiang Li et al. |
+| **日期** | 2026-11-25 |
+| **DOI** | [10.1038/s41893-026-01991-9](https://doi.org/10.1038/s41893-026-01991-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1102,7 +1003,7 @@ Nature Physics, Published online: 17 December 2026;  doi:10.1038/s41567-026-0352
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Sustainability, Published online: 16 December 2026;  doi:10.1038/s41893-026-02012-5 The beauty of fireworks is fleeting, but their impacts on human health, animals and the environment can persist long after the celebrations. Developing more sustainable alternatives can help reconcile safety and environmental concerns with cultural traditions.
+（暂无）
 
 </details>
 
@@ -1244,7 +1145,7 @@ Science, Volume 394, Issue 6830, Page 1337-1341, December 2026.
 ---
 ### 3. Repeated evolution of sociality is associated with reduced mutation rates in spiders
 
-> **蜘蛛的社会性反复进化与突变率降低相关**
+> **蜘蛛社会性的反复进化与突变率的降低相关**
 
 | | |
 |---|---|
@@ -1274,16 +1175,16 @@ Science, Volume 394, Issue 6830, December 2026.
 ---
 ## Science Advances
 
-### 1. Direct imaging of enantiomer-specific orientation dynamics in unidirectionally rotating chiral molecules
+### 1. Distinct phenotype and effector function of CD4 coreceptor-disparate iNKT cell subsets
 
-> **单向旋转手性分子中对映体特异性取向动力学的直接成像**
+> **CD4共受体差异性iNKT细胞亚群的独特表型和效应功能**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Kenta Mizuse, Ilia Tutunnikov, Long Xu, Yuhei Oyagi, Naoya Sakamoto, Ryo Kondo, Allan Huang, Roman V. Krems, Ilya Sh. Averbukh, Yasuhiro Ohshima |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1126/sciadv.aej9976](https://doi.org/10.1126/sciadv.aej9976) |
+| **作者** | Nurcin Liman, Shunqun Luo, Min-Kyung Joo, Can Li, Hee Yeun Won, Megan A. Luckey, Dominic Lanasa, Yixing Han, Myeong-seok Lee, Sihyung Joo, You Jeong Lee, Joo-Young Park, Jung-Hyun Park |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1126/sciadv.aea4857](https://doi.org/10.1126/sciadv.aea4857) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1304,16 +1205,16 @@ Science Advances, Volume 12, Issue 51, December 2026.
 </details>
 
 ---
-### 2. A 10-pl autonomous CMOS mote for intracellular bioelectronics
+### 2. SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots
 
-> **用于细胞内生物电子学的10皮升自主式CMOS微型传感器**
+> **SPTP1 对 C20 脂肪族前体表现出底物选择性活性，并促进根部极化木栓质沉积**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Girish Ramakrishnan, Filipe Cardoso, William Stoy, Victoria Andino-Pavlovsky, Joaquim Goes, Kenneth Shepard |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1126/sciadv.adw1292](https://doi.org/10.1126/sciadv.adw1292) |
+| **作者** | Xuge Lou, Lanyang Ren, Xulv Cao, Jiahui Wang, Yu Chen, Yongfeng Wang, Anle Chen, Xianglei Wei, Lingyu Mi, Yingying Tian, Ting Zhang, Daojie Wang, Shiqiang Wei, Ronghui Pan, Xinping Chen, Fangjie Zhao, Nannan Li |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1126/sciadv.aeb4157](https://doi.org/10.1126/sciadv.aeb4157) |
 
 **🔑 核心价值**：（暂无）
 
@@ -1334,16 +1235,16 @@ Science Advances, Volume 12, Issue 51, December 2026.
 </details>
 
 ---
-### 3. Activity-dependent node of Ranvier shortening and myelin increases enhance thalamocortical synchrony in motor learning
+### 3. Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle
 
-> **朗飞结缩短和髓鞘增加的活动依赖性增强了运动学习中的丘脑-皮质同步性**
+> **单悬浮苯冰晶的光化学及其对土卫六大气碳氢循环的影响**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Shouta Sugio, Takahiro Tsuji, Lingnan Hou, Noriaki Fukatsu, Jinglei Cheng, Mio Inoue, Ikuko Takeda, Yumika Motooka, Dennis L. Cheung, Andrew J. Moorhouse, Hiroaki Wake |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1126/sciadv.aed1983](https://doi.org/10.1126/sciadv.aed1983) |
+| **作者** | Souvick Biswas, Koushik Mondal, Jia Wang, Dababrata Paul, Ralf I. Kaiser |
+| **日期** | 2026-12-18 |
+| **DOI** | [10.1126/sciadv.aec6421](https://doi.org/10.1126/sciadv.aec6421) |
 
 **🔑 核心价值**：（暂无）
 
