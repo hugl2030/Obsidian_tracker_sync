@@ -1,15 +1,15 @@
 ---
-date: 2026-12-19
+date: 2026-12-20
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-19
+# 📰 期刊每日速递 · 2026-12-20
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **31** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **29** 篇，覆盖 **17** 个期刊。
 
 ---
 
@@ -48,16 +48,20 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Issue Information
+### 1. High‐Entropy Engineering Modulates Fe Spin‐State Reconstruction and Accelerates Oxygen Reduction Reaction in Cobalt‐Free Perovskite Cathodes for Solid Oxide Fuel Cells
 
-> **问题信息**
+> **高熵工程调控铁自旋态重构，加速无钴钙钛矿阴极中固体氧化物燃料电池的氧还原反应**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | N/A |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1002/adma.76054](https://doi.org/10.1002/adma.76054) |
+| **作者** | Zunxing Chu, 
+Yingnan Dou, 
+Tian Xia, 
+Hui Zhao, 
+Qiang Li |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1002/adma.76180](https://doi.org/10.1002/adma.76180) |
 
 **🔑 核心价值**：（暂无）
 
@@ -66,7 +70,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Advanced Materials, Volume 38, Issue 71, 18 December 2026.
+Advanced Materials, EarlyView.
 
 </details>
 
@@ -78,16 +82,29 @@ Advanced Materials, Volume 38, Issue 71, 18 December 2026.
 </details>
 
 ---
-### 2. Correction to “Soft Lithographic Patterning of Hyaluronic Acid on Hydrophilic Substrates Using Molding and Printing”
+### 2. Dynamic Bond Chemistry Regulated Self‐Healing Poly(thiourea) Electrolyte for Solid‐State Lithium‐Metal Batteries
 
-> **“使用模塑和印刷技术在亲水性基材上进行透明质酸的软光刻图案化”的勘误**
+> **用于固态锂金属电池的动态键化学调控自愈聚（硫脲）电解质**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | N/A |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1002/adma.75750](https://doi.org/10.1002/adma.75750) |
+| **作者** | Kunchi Xie, 
+Yimu Zhang, 
+Wenjie Lin, 
+Qiang Gao, 
+Jie Zhao, 
+Zhenyu Huang, 
+Yi Zhang, 
+Fenghua Zhang, 
+Jun Liu, 
+Henghui Xu, 
+Yulong Liu, 
+Lixia Yuan, 
+Yunhui Huang, 
+Fei Pei |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1002/adma.76200](https://doi.org/10.1002/adma.76200) |
 
 **🔑 核心价值**：（暂无）
 
@@ -96,7 +113,7 @@ Advanced Materials, Volume 38, Issue 71, 18 December 2026.
 <details>
 <summary>📄 英文摘要</summary>
 
-Advanced Materials, Volume 38, Issue 71, 18 December 2026.
+Advanced Materials, EarlyView.
 
 </details>
 
@@ -108,20 +125,30 @@ Advanced Materials, Volume 38, Issue 71, 18 December 2026.
 </details>
 
 ---
-### 3. Hypoxia‐Tolerant Supramolecular Nanomicelles for Pyroptosis‐Enhanced NIR‐II Phototheranostics (Adv. Mater. 71/2026)
+### 3. On‐Chip Thermal Reconfiguration and Nernst Readout of Skyrmion States in a Room‐Temperature van der Waals Magnet
 
-> **用于焦亡增强的NIR-II光热诊断的缺氧耐受超分子纳米胶束（《先进材料》71/2026）**
+> **室温范德华磁体中斯格明子态的片上热重构和能斯特读出**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Xing Wang, 
-Kunyan Dong, 
-Zhichao Wang, 
-Yuqi Tang, 
-Quan Li |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1002/adma.76049](https://doi.org/10.1002/adma.76049) |
+| **作者** | Jieun Lee, 
+Jinwon Gu, 
+Myeonghwan Kang, 
+Yubin Ji, 
+Geon‐Woo Baek, 
+Dae‐Han Jung, 
+Jisung Lee, 
+Seung‐Young Park, 
+Yong Jin Jeong, 
+Ji‐Eun Lee, 
+Weilun Chao, 
+Kab‐Jin Kim, 
+Ziqiang Qiu, 
+Mi‐Young Im, 
+Hee‐Sung Han |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1002/adma.76183](https://doi.org/10.1002/adma.76183) |
 
 **🔑 核心价值**：（暂无）
 
@@ -130,7 +157,7 @@ Quan Li |
 <details>
 <summary>📄 英文摘要</summary>
 
-Advanced Materials, Volume 38, Issue 71, 18 December 2026.
+Advanced Materials, EarlyView.
 
 </details>
 
@@ -144,23 +171,28 @@ Advanced Materials, Volume 38, Issue 71, 18 December 2026.
 ---
 ## Angewandte Chemie
 
-### 1. Hydrogen‐Bonding Isoindigo‐Based Covalent Organic Frameworks for O2‐Tolerant Electrochemical CO2 Capture
+### 1. Constructing One‐Dimensional Organic Architectures Through Light‐Driven Dimensional Reduction of Self‐Assemblies
 
-> **用于O2耐受性电化学CO2捕集的氢键异靛蓝基共价有机框架**
+> **通过光驱动自组装降维构建一维有机结构**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Phuong H. Le, 
-Andong Liu, 
-Alison Wang, 
-Long Chen, 
-Nathaniel J. Schuster, 
-Phoebe Chu, 
-Yayuan Liu, 
-Dianne J. Xiao |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1002/anie.5974856](https://doi.org/10.1002/anie.5974856) |
+| **作者** | Xinyan Gu, 
+Wei Li, 
+Mouwei Liu, 
+Ihor Sahalianov, 
+Yulong Shi, 
+Xiaoya Zhao, 
+Wenyan Ye, 
+Wanting Yu, 
+Shan Li, 
+Hans Ågren, 
+Glib Baryshnikov, 
+Yu Sun, 
+Liangliang Zhu |
+| **日期** | 2026-12-20 |
+| **DOI** | [10.1002/anie-26-23874](https://doi.org/10.1002/anie-26-23874) |
 
 **🔑 核心价值**：（暂无）
 
@@ -181,23 +213,18 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. Design of 𝝅‑Conjugated Mesostructured Conductive Polymers as Novel Dual‐Mode Matrices for MALDI‐MS
+### 2. Magnetic Ultra‐High‐Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)
 
-> **𝝅‑共轭介观结构导电聚合物作为新型双模式基质的设计，用于MALDI-MS**
+> **用于试管中真正定向进化的磁性超高通量筛选（GENie）**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Qi Zhao, 
-Yanxi Yang, 
-Jiayu Wang, 
-Zhonghua Tao, 
-Kun Qian, 
-Xue Zhao, 
-Rui Zhang, 
-Jian Liu |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1002/anie.5045168](https://doi.org/10.1002/anie.5045168) |
+| **作者** | Lilin Feng, 
+Maochao Mao, 
+Ulrich Schwaneberg |
+| **日期** | 2026-12-20 |
+| **DOI** | [10.1002/anie.2818500](https://doi.org/10.1002/anie.2818500) |
 
 **🔑 核心价值**：（暂无）
 
@@ -218,26 +245,20 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. Hydrogen Bond Modulated Dopant‑Free Hole Transport Materials for High‑Performance Perovskite Solar Cells
+### 3. Nanosensors and Theranostics for Plant Abiotic Stress Management
 
-> **用于高性能钙钛矿太阳能电池的氢键调制无掺杂空穴传输材料**
+> **用于植物非生物胁迫管理的纳米传感器和诊疗技术**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Gang Xie, 
-Wei Yi, 
-Yongjie Cui, 
-Xing Chen, 
-Sheng Fang, 
-Shenbo Zhu, 
-Yonglong Yang, 
-Chunle Yuan, 
-Xunchang Wang, 
-Xunfan Liao, 
-Aihui Liang |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1002/anie.7529418](https://doi.org/10.1002/anie.7529418) |
+| **作者** | Mohammad Nauman Khan, 
+Jiaqi Li, 
+Belen Parra‐Torrejon, 
+Honghong Wu, 
+Sebastian Kruss |
+| **日期** | 2026-12-20 |
+| **DOI** | [10.1002/anie-26-25438](https://doi.org/10.1002/anie-26-25438) |
 
 **🔑 核心价值**：（暂无）
 
@@ -264,7 +285,7 @@ Angewandte Chemie International Edition, EarlyView.
 Oxygen Solvation in Water
 
 > **纳米限域重新定义
-水中的氧溶剂化**
+水中氧气的溶剂化**
 
 | | |
 |---|---|
@@ -297,9 +318,9 @@ Abstract
 Binding in Hydrophilic
 and Hydrophobic Media via Solvent-Adaptive Conformational Switching
 
-> **通过溶剂适应性构象转换
+> **通过溶剂自适应构象转换
 在亲水性和疏水性介质中
-和疏水介质中的通用主体-客体结合**
+和疏水介质中的通用主客体结合**
 
 | | |
 |---|---|
@@ -333,9 +354,9 @@ Glycan Function in Intact
 Protein Assemblies by Limited Deglycosylation and Native Ion Mobility-Mass
 Spectrometry
 
-> **通过有限脱糖基化和天然离子淌度质谱
+> **通过有限脱糖和天然离子淌度质谱
 完整蛋白质组装中的
-通过有限脱糖和天然离子淌度-质谱分析
+通过有限脱糖基化和天然离子淌度-质谱分析
 质谱分析**
 
 | | |
@@ -404,16 +425,16 @@ Abstract
 ---
 ## Nature
 
-### 1. 100 Years of Attenborough: a festive song by  Nature
+### 1. Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes
 
-> **阿滕伯勒100周年：一首来自大自然的欢庆之歌**
+> **作者勘误：持续性神经元应激信号传导是天使综合征表型的基础**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Nick Petrić Howe, Maren Hunsberger, Catriona Clarke |
-| **日期** | 2026-12-19 |
-| **DOI** | [10.1038/d41586-026-04164-y](https://doi.org/10.1038/d41586-026-04164-y) |
+| **作者** | Kwang-Soo Kim, Cory Gardner, Alissa Cullen, Jalin A. Stelzer et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41586-026-11555-8](https://doi.org/10.1038/s41586-026-11555-8) |
 
 **🔑 核心价值**：（暂无）
 
@@ -422,7 +443,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 19 December 2026;  doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.
+Nature, Published online: 21 December 2026;  doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes
 
 </details>
 
@@ -434,16 +455,16 @@ Nature, Published online: 19 December 2026;  doi:10.1038/d41586-026-04164-y To c
 </details>
 
 ---
-### 2. Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
+### 2. Rest Ye Merry, Scientists: a song for this year's science news
 
-> **作者勘误：线粒体融合蛋白2将内质网与线粒体连接起来**
+> **科学家们，请尽情欢庆吧：一首献给今年科学新闻的歌曲**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Olga Martins de Brito, Luca Scorrano |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41586-026-11216-w](https://doi.org/10.1038/s41586-026-11216-w) |
+| **作者** | Maren Hunsberger, Nick Petrić Howe, Catriona Clarke, Shamini Bundell |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/d41586-026-04166-w](https://doi.org/10.1038/d41586-026-04166-w) |
 
 **🔑 核心价值**：（暂无）
 
@@ -452,7 +473,7 @@ Nature, Published online: 19 December 2026;  doi:10.1038/d41586-026-04164-y To c
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 18 December 2026;  doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
+Nature, Published online: 21 December 2026;  doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.
 
 </details>
 
@@ -464,16 +485,16 @@ Nature, Published online: 18 December 2026;  doi:10.1038/s41586-026-11216-w Auth
 </details>
 
 ---
-### 3. Magical leaves and dug-up poetry: Books in brief
+### 3. US NSF pushes for fast-track PhDs for science students
 
-> **神奇的叶子和被挖掘的诗歌：书籍简介**
+> **美国国家科学基金会推动为理科学生提供快速攻读博士学位的途径**
 
 | | |
 |---|---|
 | **期刊** | Nature |
-| **作者** | Andrew Robinson |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/d41586-026-04046-3](https://doi.org/10.1038/d41586-026-04046-3) |
+| **作者** | Kaia Glickman |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/d41586-026-04133-5](https://doi.org/10.1038/d41586-026-04133-5) |
 
 **🔑 核心价值**：（暂无）
 
@@ -482,7 +503,7 @@ Nature, Published online: 18 December 2026;  doi:10.1038/s41586-026-11216-w Auth
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature, Published online: 18 December 2026;  doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.
+Nature, Published online: 21 December 2026;  doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.
 
 </details>
 
@@ -496,18 +517,16 @@ Nature, Published online: 18 December 2026;  doi:10.1038/d41586-026-04046-3 Andr
 ---
 ## Nature Chemistry
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Retraction Note: Janus-type emission from a cyclometalated iron( iii ) complex
 
-### 1. Access to alkylthianthrenium salts for challenging O-, N- and C-alkylation
-
-> **获得用于具有挑战性的O-、N-和C-烷基化的烷基噻蒽鎓盐**
+> **撤稿声明：环金属化铁（III）络合物的Janus型发射**
 
 | | |
 |---|---|
 | **期刊** | Nature Chemistry |
-| **作者** | Yuanhao Xie, Yazhinimuthu C M, Tobias Ritter |
-| **日期** | 2026-12-16 |
-| **DOI** | [10.1038/s41557-026-02323-2](https://doi.org/10.1038/s41557-026-02323-2) |
+| **作者** | Jakob Steube, Ayla Kruse, Olga S. Bokareva, Thomas Reuter et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41557-026-02335-y](https://doi.org/10.1038/s41557-026-02335-y) |
 
 **🔑 核心价值**：（暂无）
 
@@ -516,29 +535,7 @@ Nature, Published online: 18 December 2026;  doi:10.1038/d41586-026-04046-3 Andr
 <details>
 <summary>📄 英文摘要</summary>
 
-Abstract 
-                   
-                    Organothianthrenium chemistry can diversify functionally complex molecules and give access to reactivity not currently covered by other electrophiles. Both aryl and alkenyl functionalizations are available through thianthrenation, but methods to access complex alkylthianthrenium (alkyl-TT
-                     + 
-                    ) salts are lacking. As such, the synthetic utility of alkyl-TT
-                     + 
-                    salts to address desirable but challenging cross-coupling reactivity has not been probed. Here we report access to diverse alkyl-TT
-                     + 
-                    salts from abundant carboxylic acids, for primary, secondary and even tertiary alkyl groups. We then leverage the synthetically useful redox reactivity of thianthrenium salts and demonstrate modular
-                     O 
-                    -,
-                     N 
-                    - and
-                     C 
-                    -alkylation reactions, including tertiary–secondary C(
-                     sp 
-                     3 
-                    )–C(
-                     sp 
-                     3 
-                    ) cross-coupling reaction and oxygen alkylation with fully substituted carbon atoms. The redox and stereoelectronic properties of the thianthrene unit are essential for both the preparation and the reactivity of alkyl-TT
-                     + 
-                    salts, and particularly useful for the functionalization and elaboration of small and bicyclic alkyl substituents that function as desirable bioisosteres.
+Nature Chemistry, Published online: 21 December 2026;  doi:10.1038/s41557-026-02335-y Retraction Note: Janus-type emission from a cyclometalated iron( iii ) complex
 
 </details>
 
@@ -552,16 +549,16 @@ Abstract
 ---
 ## Nature Communications
 
-### 1. MACE-MDP: a general dipole and polarizability model for organic molecules and materials
+### 1. Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture
 
-> **MACE-MDP：适用于有机分子和材料的一般偶极子和极化率模型**
+> **通过电化学碳捕集实现可持续尿素电合成的时空编程**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Nils Gönnheimer, Karsten Reuter, Venkat Kapil, Johannes T. Margraf |
-| **日期** | 2026-12-20 |
-| **DOI** | [10.1038/s41467-026-80460-5](https://doi.org/10.1038/s41467-026-80460-5) |
+| **作者** | Qingshuo Li, Bincheng Xu, Yahui Li, Jinli Fan et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41467-026-80780-6](https://doi.org/10.1038/s41467-026-80780-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -570,7 +567,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-026-80460-5 Accurate prediction of molecular electronic response properties remains computationally demanding. MACE-MDP enables fast and accurate prediction of dipole moments and polarizabilities of organic molecules for IR and Raman spectroscopy.
+Nature Communications, Published online: 21 December 2026;  doi:10.1038/s41467-026-80780-6 Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.
 
 </details>
 
@@ -582,16 +579,16 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 2. Cryo-EM structure of native heterotetrameric vitellogenin from  Bombyx mori  reveals a glycosylated, cargo-loaded nanocage
+### 2. Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein
 
-> **来自家蚕的天然异四聚体卵黄磷蛋白的冷冻电镜结构揭示了一个糖基化、载有货物的纳米笼**
+> **作者勘误：抑制胞浆EZH2通过稳定DLC1抑癌蛋白诱导抗肿瘤活性**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Jiapei Huang, Yossef de los López de los Santos, Emmanuel Heilmann, Xukun Yuan et al. |
-| **日期** | 2026-12-20 |
-| **DOI** | [10.1038/s41467-026-79585-4](https://doi.org/10.1038/s41467-026-79585-4) |
+| **作者** | Brajendra K. Tripathi, Meghan F. Anderman, Disha Bhargava, Luciarita Boccuzzi et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41467-026-78750-z](https://doi.org/10.1038/s41467-026-78750-z) |
 
 **🔑 核心价值**：（暂无）
 
@@ -600,7 +597,7 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-026-79585-4 The cryo-EM structure of silkworm vitellogenin reveals a sugar-coated biological nanocage that carries lipids to developing eggs. The attached sugars stabilize the cage, control its shape and help prevent cargo leakage.
+Nature Communications, Published online: 21 December 2026;  doi:10.1038/s41467-026-78750-z Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein
 
 </details>
 
@@ -612,16 +609,16 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 </details>
 
 ---
-### 3. Catalytic  Z -Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation
+### 3. Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators
 
-> **由钪/磷协同作用实现的催化Z-选择性炔烃半氢化**
+> **作者勘误：通过电光谐振器中的靶向离子迁移实现频谱解耦调控**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Yiwen Guan, Xinyu Tan, Haowen Shi, Shengjie Jiang et al. |
-| **日期** | 2026-12-20 |
-| **DOI** | [10.1038/s41467-026-80847-4](https://doi.org/10.1038/s41467-026-80847-4) |
+| **作者** | Min Li, Yaowu Li, Shan Cong, Jing Zhang et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41467-026-80584-8](https://doi.org/10.1038/s41467-026-80584-8) |
 
 **🔑 核心价值**：（暂无）
 
@@ -630,7 +627,7 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-026-80847-4 The selective semi-hydrogenation of alkynes remains challenging owing to difficulties in controlling stereoselectivity and suppressing side reactions. Here, the authors report a scandium phosphinite catalyst enabling Z-selective alkene synthesis and stereodefined diene formation through a cooperative mechanism involving hydrogen activation and concerted hydride–proton transfer.
+Nature Communications, Published online: 21 December 2026;  doi:10.1038/s41467-026-80584-8 Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators
 
 </details>
 
@@ -644,18 +641,16 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 ---
 ## Nature Energy
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules
 
-### 1. Trimodal particle packing preserves ion transport in high-loading solid-state cathodes
-
-> **三峰型颗粒堆积可保持高负载固态正极中的离子传输**
+> **使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气处理的钙钛矿-有机串联组件**
 
 | | |
 |---|---|
 | **期刊** | Nature Energy |
-| **作者** | N/A |
-| **日期** | 2026-12-14 |
-| **DOI** | [10.1038/s41560-026-02169-5](https://doi.org/10.1038/s41560-026-02169-5) |
+| **作者** | Xiaodong Hu, Xiaoxiao Peng, Feifei Wang, Sanwan Liu et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41560-026-02140-4](https://doi.org/10.1038/s41560-026-02140-4) |
 
 **🔑 核心价值**：（暂无）
 
@@ -664,7 +659,7 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-（暂无）
+Nature Energy, Published online: 21 December 2026;  doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with cations, enabling balanced crystallization kinetics.
 
 </details>
 
@@ -678,16 +673,16 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 ---
 ## Nature Materials
 
-### 1. In-body printing
+### 1. Unlocking rechargeable fluorinated carbon
 
-> **正文内打印**
+> **解锁可充电氟化碳**
 
 | | |
 |---|---|
 | **期刊** | Nature Materials |
-| **作者** | Ruimin Wang, Jianhong Zhang, Xinge Yu |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41563-026-02845-7](https://doi.org/10.1038/s41563-026-02845-7) |
+| **作者** | Marc Dubois, Katia Guérin |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41563-026-02791-4](https://doi.org/10.1038/s41563-026-02791-4) |
 
 **🔑 核心价值**：（暂无）
 
@@ -696,7 +691,7 @@ Nature Communications, Published online: 20 December 2026;  doi:10.1038/s41467-0
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02845-7 A near-infrared photopolymerization strategy enables non-invasive bioprinting of soft, biodegradable bioelectronics directly inside the body for continuous physiological monitoring.
+Nature Materials, Published online: 21 December 2026;  doi:10.1038/s41563-026-02791-4 A solid halide catholyte generates an interhalogen species in situ that weakens carbon–fluorine bonding and facilitates lithium fluoride oxidation, enabling reversible fluorine conversion in a fluorinated graphite cathode.
 
 </details>
 
@@ -708,16 +703,16 @@ Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02
 </details>
 
 ---
-### 2. Ultrastrong light–matter coupling in materials
+### 2. Mapping mechanics of collagen fibres
 
-> **材料中的超强光-物质耦合**
+> **胶原纤维的力学映射**
 
 | | |
 |---|---|
 | **期刊** | Nature Materials |
-| **作者** | Niclas Sven Mueller, Eduardo Bedê Barros, Stephanie Reich |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41563-026-02811-3](https://doi.org/10.1038/s41563-026-02811-3) |
+| **作者** | Stacey M. Chin |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41563-026-02843-9](https://doi.org/10.1038/s41563-026-02843-9) |
 
 **🔑 核心价值**：（暂无）
 
@@ -726,7 +721,7 @@ Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02811-3 This Perspective reframes ultrastrong light–matter coupling as an intrinsic property of bulk solids, revealing how light–matter hybridization shapes excited and ground states and can enable the design of material phases and photonic functionalities.
+Nature Materials, Published online: 21 December 2026;  doi:10.1038/s41563-026-02843-9 Mapping mechanics of collagen fibres
 
 </details>
 
@@ -738,16 +733,16 @@ Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02
 </details>
 
 ---
-### 3. Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor
+### 3. Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries
 
-> **使用非厄米MXene光电生物传感器灵敏检测外泌体**
+> **全固态锂金属电池石墨阴极中的可逆氟化学**
 
 | | |
 |---|---|
 | **期刊** | Nature Materials |
-| **作者** | Ziqin Meng, Jing Lou, Yuanyuan Yang, Heng Wei et al. |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1038/s41563-026-02833-x](https://doi.org/10.1038/s41563-026-02833-x) |
+| **作者** | Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41563-026-02814-0](https://doi.org/10.1038/s41563-026-02814-0) |
 
 **🔑 核心价值**：（暂无）
 
@@ -756,7 +751,7 @@ Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02833-x Detecting biomarkers at ultralow concentrations remains challenging with conventional biosensing approaches. A biosensor integrating spray-coated MXene nanosheets with a non-Hermitian platform detects exosomes derived from human gastric carcinoma and gastric epithelial cells at concentrations as low as 103 particles per millilitre.
+Nature Materials, Published online: 21 December 2026;  doi:10.1038/s41563-026-02814-0 Fluorinated graphite Li||CF1.1 batteries can have a high energy density but typically cannot be recharged. Here reversible fluorine intercalation in all-solid-state cells is enabled using bromine and iodine agents in a halide catholyte.
 
 </details>
 
@@ -770,18 +765,16 @@ Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02
 ---
 ## Nature Nanotechnology
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Label-free optical differentiation of single diffusing amino acids at picomolar concentrations
 
-### 1. Construction of an efficient electrode with ionomer binding sites for stable water electrolysis
-
-> **具有离子聚合物结合位点的有效电极的构建，用于稳定的水电解**
+> **在皮摩尔浓度下对单扩散氨基酸进行无标记光学区分**
 
 | | |
 |---|---|
 | **期刊** | Nature Nanotechnology |
-| **作者** | Kejie Lao, Linrui Wen, Huihong Lin, Linyuan Chen et al. |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1038/s41565-026-02343-6](https://doi.org/10.1038/s41565-026-02343-6) |
+| **作者** | Julia K. Rasch, Anna L. Clayborn, Daniel Sole-Barber, Carlos A. Saavedra et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s41565-026-02364-1](https://doi.org/10.1038/s41565-026-02364-1) |
 
 **🔑 核心价值**：（暂无）
 
@@ -790,7 +783,7 @@ Nature Materials, Published online: 18 December 2026;  doi:10.1038/s41563-026-02
 <details>
 <summary>📄 英文摘要</summary>
 
-（暂无）
+Nature Nanotechnology, Published online: 21 December 2026;  doi:10.1038/s41565-026-02364-1 Fibre Fabry–Perot microcavities enable label-free discrimination of diffusing single amino acids, including glycine, in a rolling detection window, with characteristic neuromorphic transmission bursts.
 
 </details>
 
@@ -873,18 +866,16 @@ Abstract
 ---
 ## Nature Synthesis
 
-*（当日无相关文章，以下为近期精选）*
+### 1. An emergent shield for seawater electrolysis
 
-### 1. Mechanoradical benzylation of polycyclic aromatic hydrocarbons
-
-> **多环芳烃的机械自由基苯基化**
+> **用于海水电解的应急屏障**
 
 | | |
 |---|---|
 | **期刊** | Nature Synthesis |
-| **作者** | Roman Boulatov |
-| **日期** | 2026-12-17 |
-| **DOI** | [10.1038/s44160-026-01237-8](https://doi.org/10.1038/s44160-026-01237-8) |
+| **作者** | Conner J. Soderstedt, Ivan A. Moreno-Hernandez |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s44160-026-01239-6](https://doi.org/10.1038/s44160-026-01239-6) |
 
 **🔑 核心价值**：（暂无）
 
@@ -893,7 +884,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-（暂无）
+Nature Synthesis, Published online: 21 December 2026;  doi:10.1038/s44160-026-01239-6 The in situ formation of an amorphous Ni@Mo–CoOx complex promotes efficient electrocatalytic hydrogen evolution while acting as a protection layer against chloride corrosion.
 
 </details>
 
@@ -907,18 +898,16 @@ Abstract
 ---
 ## Nature Water
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Author Correction: Large-scale deployment of single-atom catalysts via cross-scale confinement in ceramic membranes for advanced water treatment
 
-### 1. A new piece of the methane puzzle
-
-> **甲烷之谜的新线索**
+> **作者勘误：通过陶瓷膜中的跨尺度限域实现单原子催化剂的大规模应用，用于先进的水处理**
 
 | | |
 |---|---|
 | **期刊** | Nature Water |
-| **作者** | Leonard Ernst |
-| **日期** | 2026-12-15 |
-| **DOI** | [10.1038/s44221-026-00757-z](https://doi.org/10.1038/s44221-026-00757-z) |
+| **作者** | Yulong Yang, Hao Li, Wanyi Fu, Zhiwen Hu et al. |
+| **日期** | 2026-12-21 |
+| **DOI** | [10.1038/s44221-026-00774-y](https://doi.org/10.1038/s44221-026-00774-y) |
 
 **🔑 核心价值**：（暂无）
 
@@ -927,7 +916,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-（暂无）
+Nature Water, Published online: 21 December 2026;  doi:10.1038/s44221-026-00774-y Author Correction: Large-scale deployment of single-atom catalysts via cross-scale confinement in ceramic membranes for advanced water treatment
 
 </details>
 
@@ -975,16 +964,22 @@ Advancement of in-body biomedical devices toward sustainable operation and minia
 ---
 ## Science Advances
 
-### 1. Distinct phenotype and effector function of CD4 coreceptor-disparate iNKT cell subsets
+*（当日无相关文章，以下为近期精选）*
 
-> **CD4共受体差异性iNKT细胞亚群的独特表型和效应功能**
+### 1. Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS
+                     2 
+                    thin films
+
+> **块状单层MoS 2薄膜中高阶非线性光产生的亚波长相干缩放
+                     2 
+                    薄膜**
 
 | | |
 |---|---|
 | **期刊** | Science Advances |
-| **作者** | Nurcin Liman, Shunqun Luo, Min-Kyung Joo, Can Li, Hee Yeun Won, Megan A. Luckey, Dominic Lanasa, Yixing Han, Myeong-seok Lee, Sihyung Joo, You Jeong Lee, Joo-Young Park, Jung-Hyun Park |
+| **作者** | Boxuan Zhou, Yuancheng Jing, Chun-Chieh Yu, Haoyang Li et al. |
 | **日期** | 2026-12-18 |
-| **DOI** | [10.1126/sciadv.aea4857](https://doi.org/10.1126/sciadv.aea4857) |
+| **DOI** | [10.1126/sciadv.aei0898](https://doi.org/10.1126/sciadv.aei0898) |
 
 **🔑 核心价值**：（暂无）
 
@@ -993,67 +988,23 @@ Advancement of in-body biomedical devices toward sustainable operation and minia
 <details>
 <summary>📄 英文摘要</summary>
 
-Science Advances, Volume 12, Issue 51, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots
-
-> **SPTP1 对 C20 脂肪族前体表现出底物选择性活性，并促进根部极化木栓质沉积**
-
-| | |
-|---|---|
-| **期刊** | Science Advances |
-| **作者** | Xuge Lou, Lanyang Ren, Xulv Cao, Jiahui Wang, Yu Chen, Yongfeng Wang, Anle Chen, Xianglei Wei, Lingyu Mi, Yingying Tian, Ting Zhang, Daojie Wang, Shiqiang Wei, Ronghui Pan, Xinping Chen, Fangjie Zhao, Nannan Li |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1126/sciadv.aeb4157](https://doi.org/10.1126/sciadv.aeb4157) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science Advances, Volume 12, Issue 51, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle
-
-> **单悬浮苯冰晶的光化学及其对土卫六大气层烃循环的影响**
-
-| | |
-|---|---|
-| **期刊** | Science Advances |
-| **作者** | Souvick Biswas, Koushik Mondal, Jia Wang, Dababrata Paul, Ralf I. Kaiser |
-| **日期** | 2026-12-18 |
-| **DOI** | [10.1126/sciadv.aec6421](https://doi.org/10.1126/sciadv.aec6421) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science Advances, Volume 12, Issue 51, December 2026.
+Monolayer transition metal dichalcogenides (e.g., MoS
+                     2 
+                    ) exhibit exceptionally large optical nonlinearities for high-order nonlinear light generation (NLG), yet their inherent atomic thickness fundamentally limits light-matter interactions and thus conversion efficiency. Here, we overcome this intrinsic trade-off using a solution-processed bulk monolayer MoS
+                     2 
+                    (BM-MoS
+                     2 
+                    ) architecture composed of electronically decoupled MoS
+                     2 
+                    monolayers separated by organic interlayers. This layered superstructure preserves the exceptional intrinsic nonlinear susceptibility of monolayer MoS
+                     2 
+                    while enabling scalable interaction length. In the subwavelength regime, the NLG scales nearly quadratically with layer number (N
+                     1.8 
+                    ), confirming the constructive buildup of nonlinear fields across stacked monolayers. As a result, a 100-nm-thick BM-MoS
+                     2 
+                    thin film exhibits colossal high-order NLG, including four-wave mixing and high-harmonic generation. The generated nonlinear beam is directly visible to the naked eye and exhibits broad spectral tunability spanning approximately 1000 nm in the mid-IR, enabling mid-IR-to-visible upconversion spectroscopy for resolving molecular vibrational fingerprints. By uniting the monolayer’s giant nonlinear susceptibility with bulk interaction length and coherent field buildup, BM-MoS
+                     2 
+                    establishes a thin-film platform for ultra-compact and substrate-agnostic nonlinear photonic systems beyond the constraints of conventional single crystals.
 
 </details>
 
