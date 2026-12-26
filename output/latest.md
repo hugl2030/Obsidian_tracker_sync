@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24
+date: 2026-12-25
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-24
+# 📰 期刊每日速递 · 2026-12-25
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
@@ -48,32 +48,23 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Multifunctional Molecular‐Mediated Crystallization Regulation and Dynamic Grain Boundary for Efficient and Stable Perovskite Solar Cells
+### 1. Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors
 
-> **用于高效稳定钙钛矿太阳能电池的多功能分子介导的结晶调控和动态晶界**
+> **纳米颗粒受体介导的模板定向Aβ42识别和淀粉样蛋白病理调节**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Bo Yang, 
-Hongyu Xu, 
-Haoming Yan, 
-Jiale Liu, 
-Yanran Wang, 
-Weizheng Huang, 
-Yixian Xiao, 
-Qiuyang Li, 
-Zichen Wang, 
-Hao‐Hsin Chen, 
-Zhangyuchang Lu, 
-Qize Tang, 
-Jiaxing Zhang, 
-Yinuo Yu, 
-Rui Zhu, 
-Lichen Zhao, 
-Wei Hu |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1002/adma.76242](https://doi.org/10.1002/adma.76242) |
+| **作者** | Yafei Wang, 
+Yibo Zhao, 
+Ying Luo, 
+Xinyuan Bu, 
+Zhuo Zhao, 
+Yan Zhang, 
+Ying Guan, 
+Yongjun Zhang |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1002/adma.76243](https://doi.org/10.1002/adma.76243) |
 
 **🔑 核心价值**：（暂无）
 
@@ -94,25 +85,25 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Ultrasound‐Programmed Cyanine Polymeric Nanomodulators for Deep Tumor Penetration and Immunometabolic Therapy
+### 2. Thermally Programmed Nanoscale Hetero‐Assembly Enables Ultralow‐Friction, Wear‐Resistant Nanocomposite Coatings
 
-> **用于深部肿瘤穿透和免疫代谢治疗的超声波编程花青素聚合物纳米调节剂**
+> **热编程纳米级异质组装实现超低摩擦、耐磨纳米复合涂层**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Maomao He, 
-Yanbing Cao, 
-Yongchang Qiao, 
-Qiushi Li, 
-Yunjiao Han, 
-Lei Wang, 
-Jing Xie, 
-Jiangli Fan, 
-Xiaojun Peng, 
-Wen Sun |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1002/adma.76249](https://doi.org/10.1002/adma.76249) |
+| **作者** | Yongkun Mu, 
+Zhibin Wu, 
+Zhen Hu, 
+Yuefei Jia, 
+Haoran Jiang, 
+Kang Sun, 
+Xing Tong, 
+Peter K. Liaw, 
+Gang Wang, 
+Yandong Jia |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1002/adma.76276](https://doi.org/10.1002/adma.76276) |
 
 **🔑 核心价值**：（暂无）
 
@@ -133,29 +124,19 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Water‐in‐Water 3D Printing Enables Scalable High‐Performance Biofilaments
+### 3. Rational Design of Self‐Supported Catalytic Electrodes for Alkaline Water Electrolysis Towards Industrial Applications: A Multiscale Framework from Active‐Site Regulation to Scalable Manufacturing
 
-> **水包水3D打印实现可扩展的高性能生物长丝**
+> **面向工业应用的碱性水电解自支撑催化电极的合理设计：从活性位点调控到可扩展制造的多尺度框架**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Xin Li, 
-Xiaoli Liu, 
-Shuyi Sun, 
-Xin Li, 
-Weixiao Feng, 
-Xueqing Liu, 
-Xiaotong Xu, 
-Yang Li, 
-Jianbin Zhang, 
-Guochao Zhang, 
-Jiajia Xue, 
-Yang Hu, 
-Shaowei Shi, 
-Fu‐Jian Xu |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1002/adma.76221](https://doi.org/10.1002/adma.76221) |
+| **作者** | Runhua Li, 
+Zhihuang Ruan, 
+Wencong Zhang, 
+Jianbo Wu |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1002/adma.75932](https://doi.org/10.1002/adma.75932) |
 
 **🔑 核心价值**：（暂无）
 
@@ -310,20 +291,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Emergent pH-Dependent
-Proton-Coupled Electron Transfer
-in Imine-Linked Covalent Organic Framework
+### 1. Direct Transamidation
+of Aromatic Amides for Dynamic
+Covalent Polymer Networks
 
-> **新兴的pH依赖性
-质子耦合电子转移
-质子耦合电子转移**
+> **芳香酰胺的
+直接酰胺化反应，用于制备动态
+共价聚合物网络**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Emily R. Mahoney, Mohammad K. Shehab, Tegan Poerio, Jake M. Evans et al. |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/jacs.6c14063](https://doi.org/10.1021/jacs.6c14063) |
+| **作者** | Loc Tan Nguyen, Lily B. Kapnick, Elina Ghimire, Isabella Vettese et al. |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/jacs.6c21967](https://doi.org/10.1021/jacs.6c21967) |
 
 **🔑 核心价值**：（暂无）
 
@@ -333,7 +314,7 @@ in Imine-Linked Covalent Organic Framework
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Electrochemically driven proton-coupled electron transfer (PCET) processes are central to catalysis, energy storage, and charge-transfer chemistry, yet their mechanistic behavior within covalent organic frameworks (COFs) remains poorly understood. Here, we investigate pH-dependent PCET in DATOP-Tri, a redox-active imine-linked COF containing pyrene-4,5,9,10-tetraone (PTO) units. Electrochemical analysis reveals three distinct protonation regimes across the examined pH range, including an unusual three-proton/two-electron transfer under acidic conditions. In contrast, the isolated PTO molecular analogue exhibits only conventional two-proton/two-electron quinone PCET behavior. Through Pourbaix analysis combined with FTIR, solid-state NMR, and X-ray photoelectron spectroscopy, we show that the additional proton transfer originates from protonation of the imine linker within the framework. These results demonstrate that the COF backbone can actively participate in electrochemical PCET processes rather than serving as an electronically innocent scaffold. This work establishes a mechanistic foundation for understanding framework-enabled PCET and highlights linker design as a critical parameter for developing electroactive COFs for electrocatalysis, energy storage, and electrochemical conversion applications.
+                   Despite increasing environmental challenges, polymeric networks remain indispensable for offering lightweight materials with high performance and prolonged durability. This study addresses their inherent nonprocessability by introducing a dynamic covalent chemistry platform via direct transamidation of aromatic amides, establishing a new strategy for the development of (re)processable polyamide networks. Although amide bonds are well-known for their chemical stability, we show that adjacent aromatic groups facilitate direct transamidation at elevated temperatures (&gt;140 °C) without an added catalyst. In addition, it is demonstrated that the exchange reaction is influenced by the electronic nature of the aromatic substituents and is significantly enhanced by intramolecular hydrogen bonding. This principle enables the straightforward synthesis of cross-linked poly(salicylamide)s and poly(benzamide) structures, demonstrated for polysiloxane matrices, as a new generation of dynamic covalent polyamide networks that exhibit creep resistance up to 120 °C. While intermolecular hydrogen bonds improve the tensile strength of poly(benzamide) networks, the additional intramolecular hydrogen bonds in poly(salicylamide) networks promote transamidation exchange, thereby enhancing their flow capability. Both dynamic poly(salicylamide) and poly(benzamide) networks exhibit stress relaxation ability, with activation energies of 127 and 224 kJ·mol–1, respectively. As a result, these polyamide networks can undergo multiple reprocessing cycles at elevated temperatures (e.g., 180 °C) without significant loss of properties. The dynamic exchange behavior can be further fine-tuned through the incorporation of differently substituted aromatic amide motifs, thereby expanding the library of polyamide-based covalent adaptable networks.
 
 </details>
 
@@ -345,20 +326,18 @@ Abstract
 </details>
 
 ---
-### 2. Promoted C–N
-Coupling on Pulse-Stabilized Single-Atom
-Ge-Decorated CuO for Efficient Urea Electrosynthesis beyond 5000 h
+### 2. The Chemical Mechanism
+of the Twister-Sister Ribozyme
 
-> **促进C–N
-脉冲稳定单原子偶联
-用于超过5000小时高效尿素电合成的Ge修饰CuO**
+> **化学机制
+化学机制**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Jixian Hu, Jiarui Liu, Tanyuan Wang, Shuxia Liu et al. |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/jacs.6c19489](https://doi.org/10.1021/jacs.6c19489) |
+| **作者** | Jonas Kottersteger, Marianna Teplova, Marco Oberlechner, Anna Rázková et al. |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/jacs.6c16395](https://doi.org/10.1021/jacs.6c16395) |
 
 **🔑 核心价值**：（暂无）
 
@@ -368,7 +347,7 @@ Ge-Decorated CuO for Efficient Urea Electrosynthesis beyond 5000 h
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Electrocatalytic CO2/NO3– co-reduction provides a sustainable route to urea synthesis but is limited by insufficient activity and stability. Herein, we report a CuO catalyst atomically decorated with germanium to achieve the synchronous supply of C/N-containing intermediates and facilitate C–N coupling kinetics. When integrated into an anion exchange membrane electrolyzer with a pulsed electrolysis strategy, the catalyst demonstrates a preserved structure with a stable response over 5000 h and a high urea yield of 508.7 mmol gcat–1 h–1, which is among the best electrocatalysts for urea synthesis. In situ spectroscopic characterizations and theoretical calculations elucidate that the obtained Cu/Ge dual sites promote the adsorption of CO2 as well as further C–N coupling. The free energy difference for the rate-determining step is also reduced from 1.83 to 1.03 eV with the incorporation of atomically dispersed Ge in CuO. Moreover, the Ge/Cu species exhibit almost maintained valence states and coordination environments with the application of pulsed electrolysis, resulting in enhanced durability. This work provides an efficient strategy for sustainable urea production and will contribute to the closing of the carbon and nitrogen economy.
+                   Despite intensive structural and functional investigations, the chemical mechanism by which the four-way junctional twister-sister ribozyme (TwS) catalyzes phosphodiester cleavage remains elusive. Here, based on functional assays with synthetic deazapurine-modified TwS ribozymes, we demonstrate that a previously suspected guanine (G5) plays only a minor role in catalysis. However, probing the backbone with methylphosphonate and phosphorothioate modifications revealed that two divalent metal ions (Mg2+), bridging the phosphate oxygens upstream of the cleavage site, are crucial for activity. These ions support formation of the catalytically active “in-line” conformation of the C62–A63 nucleotides at the cleavage site. Furthermore, we solved the crystal structure of TwS in a postcleavage state. This structure shows that the 5′-terminal adenosine (A63) of the 3′-cleaved RNA fragment is buried in a cavity within the active-site pocket, where A63 engages in tight hydrogen-bonding and stacking interactions. Moreover, one of the Mg2+ ions observed in the precatalytic structure becomes additionally coordinated to a phosphate oxygen atom of the RNA product, whereas the other ion is released. Importantly, we identified the direct contribution of an active-site cytosine (C6) to catalysis. Evidence stems from a “knockout” mutant that lacks the proton-donating N3 position in the nucleobase (3-deazacytosine) and therefore cannot activate the 5′-O leaving group at the scissile phosphate. Together, we propose that ribozyme activity is dominantly driven by divalent metal ions that assist in molding the active-site conformation and capturing the product fold, and by general acid–base catalysis involving C6 through δ-catalysis, with additional support from bulk cations through ß-catalysis.
 
 </details>
 
@@ -380,20 +359,20 @@ Abstract
 </details>
 
 ---
-### 3. Divergent Total Synthesis
-of 19 Multiply Acylated
-Dihydro-β-agarofurans Enabled by Zone-Selective Functionalization
+### 3. Electrochemical Transcarbonylation
+of Carboxylic Acids
+for the Synthesis of Chiral Ketones
 
-> **通过区域选择性官能化实现的
-19个多酰基化
-二氢-β-琼脂呋喃的全合成**
+> **羧酸的电化学
+电化学羰基化反应
+用于手性酮的合成**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Wentao Wang, Toshiya Nagai, Koichi Hagiwara, Masayuki Inoue |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/jacs.6c22147](https://doi.org/10.1021/jacs.6c22147) |
+| **作者** | Yu-Jia Chen, Da Wang, Chen Liang, Neng-Quan Jiang et al. |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/jacs.6c25011](https://doi.org/10.1021/jacs.6c25011) |
 
 **🔑 核心价值**：（暂无）
 
@@ -403,7 +382,7 @@ Dihydro-β-agarofurans Enabled by Zone-Selective Functionalization
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Euonymine, evonine, and hyponines A–F represent the most structurally complex members of dihydro-β-agarofuran sesquiterpenoids. These natural products share a rigid tricyclic core consisting of a trans-decalin framework (A- and B-rings) fused to a tetrahydrofuran ring (C-ring), possess nine oxygen functionalities, and contain a pyridine-bearing 14-membered bislactone. Euonymine has six acetoxy groups, whereas evonine differs from euonymine in its C8 oxidation state and hyponines A–F contain non-acetyl acyl groups. The diverse structures and positions of these acyl groups pose a formidable synthetic challenge because selectively acylating one of six hydroxy groups with comparable reactivities is difficult. To address this, we developed a zone-selective functionalization strategy that enabled the first total syntheses of evonine, hyponines A–F, and 12 other multiply acylated agarofurans through a divergent route. A late-stage intermediate in our 2021 total synthesis of euonymine incorporates three types of orthogonal protective groups, defining three distinct zones for selective deprotection and subsequent functionalization. After establishing zone-selective deprotection protocols, we realized benzoylation, 3-furoylation, or nicotinoylation, and C–H bond oxidation within individual zones. Together, these reactions afforded evonine, 11 agarofurans bearing one non-acetyl acyl group, three bearing two identical non-acetyl acyl groups, and four bearing two different non-acetyl acyl groups. These total syntheses also led to structure revisions of three natural products. This work demonstrates the utility of zone-selective functionalization and the critical role of total synthesis in structural elucidation.
+                   Carboxylic acids are abundant synthetic feedstocks, yet common transformations rely on decarboxylative activation, releasing the carboxyl carbon as CO2. Repurposing this carbon as a transferable carbonyl unit would offer a complementary mode of carboxylic acid utilization. Inspired by the chemistry of carbon monoxide dehydrogenase/acetyl-CoA synthase, we report the electrochemical nickel-catalyzed transcarbonylation of aliphatic carboxylic acids. Electrochemical proton-coupled electron transfer enables the incorporation of the carboxyl carbon of aliphatic acids into nickel-bound carbonyl intermediates. A ligand-relay strategy integrates carbonyl generation with enantioselective three-component coupling involving alkenes and alkyl halides to afford chiral ketones. With this method, a variety of chiral dialkyl ketones were synthesized with high enantioselectivity.
 
 </details>
 
@@ -417,20 +396,20 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Picojoule-Energy
-Mott Neural Encoder with Enhanced
-Sensitivity for High-Fidelity Neuromorphic Processing
+### 1. High-β
+Single-Mode Nanolaser Based on
+Topological Corner-State Optical Molecule
 
-> **皮焦耳-能量
-具有增强灵敏度的莫特神经编码器，
-灵敏度增强的莫特神经编码器**
+> **高-β
+基于拓扑角态光学分子的
+拓扑角态光学分子**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Yang Wu, Qi Wei, Yongsheng Huang, Xiao Tan et al. |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/acs.nanolett.6c05438](https://doi.org/10.1021/acs.nanolett.6c05438) |
+| **作者** | Zhikai Ma, Hancong Li, Xiqing Chen, Yuxin Li et al. |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/acs.nanolett.6c04926](https://doi.org/10.1021/acs.nanolett.6c04926) |
 
 **🔑 核心价值**：（暂无）
 
@@ -440,7 +419,7 @@ Sensitivity for High-Fidelity Neuromorphic Processing
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Mott memristors offer a promising route for hardware neural encoders that convert analog signals to spike trains for energy-efficient spiking neural networks. However, limited encoding sensitivity and high operating energy hinder the faithful encoding of weak stimuli. Here, we demonstrate a Pt/TaOx/V neural encoder with high voltage-to-frequency sensitivity and a low operation voltage. Spatially resolved EELS supports localized oxidation of V at the TaOx/V interface, and calculations were used to examine how oxygen deficiency could contribute to low-voltage threshold switching of approximately 0.22 V. Relaxation oscillators incorporating these devices exhibit encoding sensitivities up to 108 MHz V–1 with picojoule-level energy consumption per spike. System-level simulations on bearing fault diagnosis and image deraining show that enhanced encoding sensitivity improve preservation of weak analog information and downstream task performance. This work paves the way for high-fidelity neuromorphic processing with energy-efficient hardware-based neural encoders.
+                   High-β nanolasers are promising for low-power integrated photonics, where strong optical confinement must be balanced with effective coupling to the gain medium. Here, we demonstrate a quantum dot (QD) nanolaser based on a topological corner-state optical molecule (TOM) formed by strongly coupling two corner states in a two-dimensional Su–Schrieffer–Heeger lattice. The hybridized modes exhibit bowtie-like field localization and opposite C2 parities. Their distinct responses to structural tuning enable a transition from two-mode to single-mode operation. Removing the central air holes improves the overlap of the selected mode with the effective QD gain region by reducing field overlap with regions affected by surface recombination. Second-order photon-correlation measurements support lasing under pulsed excitation. Under continuous-wave excitation, the optimized TOM cavity reaches a threshold pump power (Pth) of 0.57 μW, and fitting the input–output characteristics yields a spontaneous-emission coupling factor (β) of 0.84.
 
 </details>
 
@@ -452,20 +431,20 @@ Abstract
 </details>
 
 ---
-### 2. Ethylenediamine
-Engineering of CdS Promotes Water-Mediated
-Proton Transfer for Alkaline Photocatalytic H2O2 Production
+### 2. Multiscale
+Microrheology Reveals Mechanical Incompatibility
+between a Neural Scaffold and Spinal Cord Tissue
 
-> **乙二胺
-CdS工程化促进水介导的
-碱性光催化H2O2生产的质子转移**
+> **多尺度
+微流变学揭示了神经支架与脊髓组织之间的
+神经支架和脊髓组织之间的机械不相容性**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Longman Deng, Xinyu Tong, Qiwen Su, Jing Leng et al. |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/acs.nanolett.6c05659](https://doi.org/10.1021/acs.nanolett.6c05659) |
+| **作者** | Zhuo Chang, Xian-Jun Wu, Guang-Kui Xu |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/acs.nanolett.6c05361](https://doi.org/10.1021/acs.nanolett.6c05361) |
 
 **🔑 核心价值**：（暂无）
 
@@ -475,7 +454,7 @@ CdS工程化促进水介导的
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Photocatalytic hydrogen peroxide (H2O2) production under alkaline conditions is challenging because of the limited availability of proton donors for proton-coupled oxygen reduction. Herein, we develop an ethylenediamine-modified CdS photocatalyst (CdS-EDA) composed of nanosheet-assembled nanospheres. Ethylenediamine modification enhances water adsorption at the CdS surface, facilitating water-mediated proton transfer and rendering the conversion of *O2 to *HOOH thermodynamically more favorable. At pH 11, the optimized CdS-EDA achieves an H2O2 production rate of 133.8 μmol g–1 min–1, with an apparent quantum yield (AQY) of 29.7% at 420 nm. An outdoor demonstration further delivers an H2O2 yield of 2564 μmol g–1 under natural sunlight. Moreover, CdS-EDA enables efficient removal of representative antibiotics and dyes from alkaline solutions, highlighting its potential for integrated solar-driven H2O2 production and water purification. This work establishes interfacial water regulation through molecular surface modification as a promising strategy for facilitating proton transfer and enhancing photocatalytic H2O2 production under alkaline conditions.
+                   Bulk stiffness is commonly used to benchmark neural scaffolds against spinal cord tissue, yet cells sense local, time-evolving, region-dependent mechanics. We investigated whether matching mean elastic stiffness suffices for mechanical compatibility in scaffold design. Using atomic force microscopy force-clamp microrheology, constitutive modeling, and interpretable machine learning, we compared a stem-cell-based spinal cord assembly (SCA) with rat white matter (WM) and gray matter (GM). Elastic stiffness was indistinguishable between SCA and native tissue, yet power-law and poroelastic analyses revealed long-time creep over 1–10 s and a ∼100-fold higher effective transport coefficient in SCA. Given their self-similarity, our spatial hierarchical viscoelastic model showed that WM and GM were roughly 2-fold more viscous and stiffer than SCA at the cellular and tissue levels. A mechanical compatibility index combining these features exposes differences that bulk stiffness conceals, offering quantitative scaffold-design targets.
 
 </details>
 
@@ -487,18 +466,20 @@ Abstract
 </details>
 
 ---
-### 3. 3D Trapping
-of a Meta-Atom in an Intensity Minimum
+### 3. Ultrafast Energy
+Transfer and Anomalous Charge Transfer
+in WS2/hBN/MoS2 Heterostructures
 
-> **3D捕获
-在强度最小值处对超原子进行三维捕获**
+> **WS2/hBN/MoS2异质结构中的
+转移和异常电荷转移
+WS2/hBN/MoS2异质结构中的**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Bin Lu, Adeel Afridi, Nadine Meyer, Romain Quidant |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/acs.nanolett.6c04101](https://doi.org/10.1021/acs.nanolett.6c04101) |
+| **作者** | Bingyan Ren, Kaixuan Zhang, Qian He, Yubo Tian et al. |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/acs.nanolett.6c05320](https://doi.org/10.1021/acs.nanolett.6c05320) |
 
 **🔑 核心价值**：（暂无）
 
@@ -508,7 +489,7 @@ of a Meta-Atom in an Intensity Minimum
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   High–refractive-index particles have recently attracted growing interest in optical manipulation, enabling the engineering of optical forces through electromagnetic Mie resonances. Unlike standard silica particles, which exhibit trap frequencies mainly determined by material density, resonant meta-atoms formed by high–index particles enable qualitatively new trapping behaviors. In this work, we experimentally investigate the trapping of resonant silicon particles in an optical standing wave. A direct comparison of silicon and silica highlights the fundamental differences in their optical force scaling and trapping dynamics. Beyond conventional trapping at intensity-maxima, we demonstrate deterministic and stable three-dimensional trapping of silicon nanoparticles in optical intensity minima, a regime that remains inaccessible for silica particles. Drawing a mesoscopic analogy with blue-detuned atom trapping, our results establish meta-atoms as a versatile approach to further extend the optical manipulation tool box toward accessing novel trapping regimes e.g. in close proximity to a surface.
+                   Interlayer charge transfer (CT) and energy transfer (ET) underpin the optoelectronic performance of van der Waals heterostructures (HSs), yet their competitive dynamics and interplay across insulating barriers remain elusive. Here, we construct WS2/hBN/MoS2 HSs with controlled hexagonal boron nitride (hBN) spacer thickness (i.e., its layer number NS) and investigate their photophysics using steady-state photoluminescence (PL) and transient absorption spectroscopy. We uncover an abrupt transition from severe quenching of WS2 PL (NS ≤ 2) to a significant PL enhancement (NS ≥ 3) at a critical spacer thickness of ∼0.75 nm. This striking behavior arises from the cooperative interplay between ultrafast Förster resonance energy transfer and a CT-induced photodoping effect that neutralizes the intrinsic n-doping of WS2. Remarkably, ultrafast interlayer hole transfer persists even across hBN barriers exceeding ∼5 nm (NS ≈ 15), providing direct experimental evidence for phonon-mediated long-range carrier transport and establishing new design principles for atomically thin optoelectronics.
 
 </details>
 
@@ -560,7 +541,7 @@ Abstract
 
 ### 1. Boosting near-infrared emission by strategic donor placement
 
-> **通过战略性施主定位增强近红外发射**
+> **通过战略性施主布置增强近红外发射**
 
 | | |
 |---|---|
@@ -629,7 +610,7 @@ Abstract
 
 ### 1. Publisher Correction: Resilience implications of consumer energy resources control
 
-> **出版商更正：消费者能源资源控制的韧性影响**
+> **出版商勘误：消费者能源资源控制的韧性影响**
 
 | | |
 |---|---|
@@ -663,7 +644,7 @@ Abstract
 
 ### 1. Mapping mechanics of collagen fibres
 
-> **胶原纤维的力学映射**
+> **胶原纤维力学特性映射**
 
 | | |
 |---|---|
@@ -697,7 +678,7 @@ Abstract
 
 ### 1. Label-free optical differentiation of single diffusing amino acids at picomolar concentrations
 
-> **在皮摩尔浓度下对单扩散氨基酸进行无标记光学区分**
+> **以皮摩尔浓度对单扩散氨基酸进行无标记光学区分**
 
 | | |
 |---|---|
