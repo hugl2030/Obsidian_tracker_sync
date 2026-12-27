@@ -1,30 +1,30 @@
 ---
-date: 2026-12-25
+date: 2026-12-26
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-25
+# 📰 期刊每日速递 · 2026-12-26
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **27** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **25** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Chirality-Dependent Oxygen Evolution in Chiral-Molecule-Modified Plasmonic Photoanodes
+### 1. Asymmetric Skeleton-Reinforced Porous Transport Layers: Bulk-to-Interface Engineering for Water Electrolysis
 
-> **手性分子修饰的等离激元光阳极中手性依赖性析氧反应**
+> **Asymmetric Skeleton-Reinforced Porous Transport Layers: Bulk-to-Interface Engineering for Water Electrolysis**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Priscila Vensaus, Milad Sabzehparvar, Fatemeh Kiani, Germán García Martínez et al. |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1021/acsenergylett.6c03473](https://doi.org/10.1021/acsenergylett.6c03473) |
+| **作者** | Fan Gong, Zhiwen Guo, Jinchao Jiang, Yifan Sun et al. |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1021/acsenergylett.6c03001](https://doi.org/10.1021/acsenergylett.6c03001) |
 
 **🔑 核心价值**：（暂无）
 
@@ -34,7 +34,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Photoelectrochemical oxygen evolution is limited by multi-electron charge-transfer kinetics and spin constraints associated with forming triplet O2. Here, we investigate whether hot holes generated in achiral plasmonic Au nanoparticles undergo spin-selective transfer through a chiral molecular interface. TiO2 photoanodes incorporating Au nanoparticles, chiral ligands, and a NiFe-based catalyst were studied by wavelength-resolved photo-scanning electrochemical microscopy, which detects photocurrent and locally evolved O2 simultaneously. Homochiral L-cysteine enhanced the activity relative to racemic DL-cysteine, most strongly under excitation of the Au plasmon. The response increased from the achiral thiol 2-mercaptoethanol to L-cysteine and further for the longer chiral peptide glutathione, with differences emerging selectively under plasmonic excitation. These results are consistent with the spin-selective transfer of plasmonic hot carriers through the chirality-induced spin selectivity (CISS) effect, and show that molecular chirality can modulate plasmonic hot-carrier transfer, even without nanoparticle structural chirality.
+                   In PEM water electrolysis (PEMWE), powder-based porous transport layers (PTLs) remain limited in balancing mechanical strength and mass transport at high current densities. We develop an asymmetric skeleton-reinforced PTL (Asy-SRPTL), transforming bulk PTLs into interface-dominated architectures, which feature high porosity/roughness for mass transport and low porosity/roughness for reaction enhancement. This bulk-to-interface transition minimizes bulk transport resistance while ensuring mechanical stability. Compared to state-of-the-art PTLs, the 100-μm-scale Asy-SRPTL achieves a 93-mV voltage reduction at 7 A cm−2, a decay rate of 0.32 μV h−1 over 1000 h, and stable operation under intermittent supply. These gains arise from shortened pathways, reduced tortuosity, and roughness-induced disturbance, facilitating gas−liquid transport with a 2.2-fold higher bubble detachment site density, an order-of-magnitude higher detachment frequency, a 4.1-fold smaller bubble diameter, and over 50% lower static pressure. This design provides a strategy for enhancing mass transport in PEMWE.
 
 </details>
 
@@ -48,9 +48,81 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors
+### 1. Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems
 
-> **纳米颗粒受体介导的模板定向Aβ42识别和淀粉样蛋白病理调节**
+> **Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems**
+
+| | |
+|---|---|
+| **期刊** | Advanced Materials |
+| **作者** | Hanchi Wang, 
+Jian Feng, 
+Zhenbo Yu, 
+Weiyuan Dou, 
+Yanmin Zhou |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1002/adma.76255](https://doi.org/10.1002/adma.76255) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Advanced Materials, EarlyView.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement
+
+> **Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement**
+
+| | |
+|---|---|
+| **期刊** | Advanced Materials |
+| **作者** | Zihao Xu, 
+Zhaohui Li, 
+Haoyang Wang, 
+Yu Chen, 
+Bin He, 
+Mingjin Cui, 
+Chunmei Zhang, 
+Shuijian He, 
+Hao Wu |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1002/adma.75979](https://doi.org/10.1002/adma.75979) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Advanced Materials, EarlyView.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors
+
+> **Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors**
 
 | | |
 |---|---|
@@ -85,99 +157,23 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Thermally Programmed Nanoscale Hetero‐Assembly Enables Ultralow‐Friction, Wear‐Resistant Nanocomposite Coatings
-
-> **热编程纳米级异质组装实现超低摩擦、耐磨纳米复合涂层**
-
-| | |
-|---|---|
-| **期刊** | Advanced Materials |
-| **作者** | Yongkun Mu, 
-Zhibin Wu, 
-Zhen Hu, 
-Yuefei Jia, 
-Haoran Jiang, 
-Kang Sun, 
-Xing Tong, 
-Peter K. Liaw, 
-Gang Wang, 
-Yandong Jia |
-| **日期** | 2026-12-26 |
-| **DOI** | [10.1002/adma.76276](https://doi.org/10.1002/adma.76276) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Advanced Materials, EarlyView.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Rational Design of Self‐Supported Catalytic Electrodes for Alkaline Water Electrolysis Towards Industrial Applications: A Multiscale Framework from Active‐Site Regulation to Scalable Manufacturing
-
-> **面向工业应用的碱性水电解自支撑催化电极的合理设计：从活性位点调控到可扩展制造的多尺度框架**
-
-| | |
-|---|---|
-| **期刊** | Advanced Materials |
-| **作者** | Runhua Li, 
-Zhihuang Ruan, 
-Wencong Zhang, 
-Jianbo Wu |
-| **日期** | 2026-12-26 |
-| **DOI** | [10.1002/adma.75932](https://doi.org/10.1002/adma.75932) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Advanced Materials, EarlyView.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
 ## Angewandte Chemie
 
-### 1. Two‐Dimensional Ti3C2Tx MXene Molecular Sieve Membranes With Turing‐Type Patterns for High‐Efficiency HCl Separation
+### 1. Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries
 
-> **具有图灵型图案的二维Ti3C2Tx MXene分子筛膜用于高效HCl分离**
+> **Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Zhiyan Zeng, 
-Hengyu Xu, 
-Yali Zhao, 
-Zirui Zhang, 
-Hongzhi Song, 
-Ying Li, 
-Lixin Song, 
-Jürgen Caro, 
-Li Ding, 
-Haihui Wang |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1002/anie.9732460](https://doi.org/10.1002/anie.9732460) |
+| **作者** | Siqi Qin, 
+Chunyong Liang, 
+Jie Zhang, 
+Jing Fu, 
+Haozhen Dou, 
+Zhongwei Chen |
+| **日期** | 2026-12-27 |
+| **DOI** | [10.1002/anie-26-24458](https://doi.org/10.1002/anie-26-24458) |
 
 **🔑 核心价值**：（暂无）
 
@@ -198,30 +194,24 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. Systematic Hydrogen‐Bond Network Engineering in Porous Coordination Polymers for Precise CO2 Recognition
+### 2. Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis
 
-> **多孔配位聚合物中用于精确CO2识别的系统性氢键网络工程**
+> **Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Hengcong Huang, 
-Tao Jia, 
-Maryam Nurhuda, 
-Kyriaki Koupepidou, 
-Dario Giovanardi, 
-Yifan Gu, 
-Niko Prasetyo, 
-Hirotoshi Sakamoto, 
-Yuiga Nakamura, 
-Shogo Kawaguchi, 
-Yoshiki Kubota, 
-Daniel M. Packwood, 
-Ken‐ichi Otake, 
-Fengting Li, 
-Susumu Kitagawa |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1002/anie.4794738](https://doi.org/10.1002/anie.4794738) |
+| **作者** | Wen Lu, 
+Rui Liu, 
+Mingzhu Zhou, 
+Xialiang Jiang, 
+Jiaheng Teng, 
+Dieling Zhao, 
+Hongjun Lin, 
+Bisheng Li, 
+Banglin Chen |
+| **日期** | 2026-12-27 |
+| **DOI** | [10.1002/anie.7411477](https://doi.org/10.1002/anie.7411477) |
 
 **🔑 核心价值**：（暂无）
 
@@ -242,33 +232,29 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries
+### 3. Near‐Ideal Elastic Polymer Electrolyte Enables Li2O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries
 
-> **催化硝酸盐还原实现低温准固态锂金属电池**
+> **Near‐Ideal Elastic Polymer Electrolyte Enables Li2O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Mingyu Yin, 
-Shenzhen Guan, 
-Yali Liang, 
-Cheng Li, 
-Han Zhang, 
-Jiaxuan Liu, 
-Jianxin Wang, 
-Chengfan Jiang, 
-Leyang Yu, 
-Tiancheng Chen, 
-Yuxin Du, 
-Chao Wu, 
-Dianlong Wang, 
-Huakun Liu, 
-Shixue Dou, 
-Yongfu Tang, 
-Tao Cheng, 
-Bo Wang |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1002/anie.5887846](https://doi.org/10.1002/anie.5887846) |
+| **作者** | Zhen Li, 
+Xinxin Qu, 
+Shuo Zhang, 
+Xin Pu, 
+Han Dong, 
+Chengzhi Huang, 
+Dongxiang Guo, 
+Sinuo Li, 
+Wenwen Niu, 
+Jingyi Wei, 
+Yihan Zhu, 
+Youliang Zhu, 
+Xinwei Cui, 
+Xiaokong Liu |
+| **日期** | 2026-12-27 |
+| **DOI** | [10.1002/anie.3143794](https://doi.org/10.1002/anie.3143794) |
 
 **🔑 核心价值**：（暂无）
 
@@ -291,20 +277,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Direct Transamidation
-of Aromatic Amides for Dynamic
-Covalent Polymer Networks
+### 1. Bimolecular Cooperative
+Catalysis Enables Controlled
+Ring-Expansion Polymerization by an Intramolecular Lewis Pair
 
-> **芳香酰胺的
-直接酰胺化反应，用于制备动态
-共价聚合物网络**
+> **Bimolecular Cooperative
+Catalysis Enables Controlled
+Ring-Expansion Polymerization by an Intramolecular Lewis Pair**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Loc Tan Nguyen, Lily B. Kapnick, Elina Ghimire, Isabella Vettese et al. |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1021/jacs.6c21967](https://doi.org/10.1021/jacs.6c21967) |
+| **作者** | Fukuan Li, Shilin Lai, Zexin Tao, Haoyu Guo et al. |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1021/jacs.6c20475](https://doi.org/10.1021/jacs.6c20475) |
 
 **🔑 核心价值**：（暂无）
 
@@ -314,7 +300,7 @@ Covalent Polymer Networks
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Despite increasing environmental challenges, polymeric networks remain indispensable for offering lightweight materials with high performance and prolonged durability. This study addresses their inherent nonprocessability by introducing a dynamic covalent chemistry platform via direct transamidation of aromatic amides, establishing a new strategy for the development of (re)processable polyamide networks. Although amide bonds are well-known for their chemical stability, we show that adjacent aromatic groups facilitate direct transamidation at elevated temperatures (&gt;140 °C) without an added catalyst. In addition, it is demonstrated that the exchange reaction is influenced by the electronic nature of the aromatic substituents and is significantly enhanced by intramolecular hydrogen bonding. This principle enables the straightforward synthesis of cross-linked poly(salicylamide)s and poly(benzamide) structures, demonstrated for polysiloxane matrices, as a new generation of dynamic covalent polyamide networks that exhibit creep resistance up to 120 °C. While intermolecular hydrogen bonds improve the tensile strength of poly(benzamide) networks, the additional intramolecular hydrogen bonds in poly(salicylamide) networks promote transamidation exchange, thereby enhancing their flow capability. Both dynamic poly(salicylamide) and poly(benzamide) networks exhibit stress relaxation ability, with activation energies of 127 and 224 kJ·mol–1, respectively. As a result, these polyamide networks can undergo multiple reprocessing cycles at elevated temperatures (e.g., 180 °C) without significant loss of properties. The dynamic exchange behavior can be further fine-tuned through the incorporation of differently substituted aromatic amide motifs, thereby expanding the library of polyamide-based covalent adaptable networks.
+                   Ring-expansion polymerization (REP) offers an efficient route to cyclic polymers, yet achieving inherently high selectivity in both the timing and site of ring closure remains a critical challenge, limiting the synthesis of cyclic polymers with predictable molecular weights and well-defined sequence structures. Here, we report a controlled REP platform based on an intramolecular trifunctional Lewis pair that enables the cooperative growth of two polymer chains within a bimolecular cyclic template. Ring closure is thermodynamically accessible during polymerization but is kinetically suppressed until full monomer consumption and then proceeds through highly site-selective reciprocal head-to-tail coupling, in which the ω-terminus of each chain reacts with the α-terminus of the other, affording a single cyclic polymer. This control over the timing and site of ring closure enables predictable molecular weights, affording cyclic polymers with Mw values up to 1.2 MDa and Tg values of 110–227 °C. The finite window before ring closure also permits sequential chain extension, providing access to cyclic multiblock copolymers with enhanced synthetic efficiency. This work identifies intrinsic kinetic regulation of ring closure as a key principle for controlled REP, providing a mechanistic basis for the precision synthesis of cyclic polymers.
 
 </details>
 
@@ -326,18 +312,20 @@ Abstract
 </details>
 
 ---
-### 2. The Chemical Mechanism
-of the Twister-Sister Ribozyme
+### 2. Oxygen Stacking-Dependent
+Thermal Stability in High-Energy-Density
+Layered Cathodes
 
-> **化学机制
-化学机制**
+> **Oxygen Stacking-Dependent
+Thermal Stability in High-Energy-Density
+Layered Cathodes**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Jonas Kottersteger, Marianna Teplova, Marco Oberlechner, Anna Rázková et al. |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1021/jacs.6c16395](https://doi.org/10.1021/jacs.6c16395) |
+| **作者** | Qin Wang, Weibo Hua, Xinyue Zhai, Huajiang Wei et al. |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1021/jacs.6c20046](https://doi.org/10.1021/jacs.6c20046) |
 
 **🔑 核心价值**：（暂无）
 
@@ -347,7 +335,7 @@ of the Twister-Sister Ribozyme
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Despite intensive structural and functional investigations, the chemical mechanism by which the four-way junctional twister-sister ribozyme (TwS) catalyzes phosphodiester cleavage remains elusive. Here, based on functional assays with synthetic deazapurine-modified TwS ribozymes, we demonstrate that a previously suspected guanine (G5) plays only a minor role in catalysis. However, probing the backbone with methylphosphonate and phosphorothioate modifications revealed that two divalent metal ions (Mg2+), bridging the phosphate oxygens upstream of the cleavage site, are crucial for activity. These ions support formation of the catalytically active “in-line” conformation of the C62–A63 nucleotides at the cleavage site. Furthermore, we solved the crystal structure of TwS in a postcleavage state. This structure shows that the 5′-terminal adenosine (A63) of the 3′-cleaved RNA fragment is buried in a cavity within the active-site pocket, where A63 engages in tight hydrogen-bonding and stacking interactions. Moreover, one of the Mg2+ ions observed in the precatalytic structure becomes additionally coordinated to a phosphate oxygen atom of the RNA product, whereas the other ion is released. Importantly, we identified the direct contribution of an active-site cytosine (C6) to catalysis. Evidence stems from a “knockout” mutant that lacks the proton-donating N3 position in the nucleobase (3-deazacytosine) and therefore cannot activate the 5′-O leaving group at the scissile phosphate. Together, we propose that ribozyme activity is dominantly driven by divalent metal ions that assist in molding the active-site conformation and capturing the product fold, and by general acid–base catalysis involving C6 through δ-catalysis, with additional support from bulk cations through ß-catalysis.
+                   Different oxygen stacking sequences in layered LiCoO2 (LCO) influence its thermal reconstruction pathways, but their relationship to thermal runaway behavior remains unclear. Here, the temperature-dependent structural evolution of O3- and O2-type LCO, and their electrochemically derived phases, is investigated at different states of charge. Highly delithiated O2-LCO exhibits a higher oxygen-release onset temperature (260 °C) than O3-LCO (215 °C). This enhanced thermal stability is associated with differences in oxygen-layer rearrangement. Structures that do not adopt the ABCABC oxygen stacking of spinel require oxygen-layer gliding before Li-poor spinel phase reconstruction during heating. The O1 phase derived from O3-LCO undergoes an energetically favorable rearrangement toward O3-like ABCABC stacking before spinel formation. In contrast, highly delithiated O2-derived structures form a persistent disordered intermediate, delaying long-range spinel ordering. In fully charged lithium–metal pouch cells, O2-LCO exhibits a higher thermal runaway trigger temperature (173.2 °C) than O3-LCO (128.2 °C). Furthermore, highly delithiated O2-LCO cathodes retain favorable discharge performance after 2 weeks of storage at 55 °C, as evaluated in reassembled pouch cells. The γ-ray-irradiated Li||O2-LCO pouch cell delivers an energy density of 523.4 Wh kg–1 and retains 82.4% of its capacity after 100 cycles. These findings highlight oxygen stacking as an important structural factor influencing thermal reconstruction and oxygen-release behavior in LCO, offering insights into the design of safer layered oxide cathodes.
 
 </details>
 
@@ -359,20 +347,20 @@ Abstract
 </details>
 
 ---
-### 3. Electrochemical Transcarbonylation
-of Carboxylic Acids
-for the Synthesis of Chiral Ketones
+### 3. Functional Decoupling
+of Kinetic and Selectivity Responses
+in Metal-Free Photocatalytic Nitroarene Reduction
 
-> **羧酸的电化学
-电化学羰基化反应
-用于手性酮的合成**
+> **Functional Decoupling
+of Kinetic and Selectivity Responses
+in Metal-Free Photocatalytic Nitroarene Reduction**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Yu-Jia Chen, Da Wang, Chen Liang, Neng-Quan Jiang et al. |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1021/jacs.6c25011](https://doi.org/10.1021/jacs.6c25011) |
+| **作者** | Tannu Kaushik, Santanu Ghorai, Abhinandan Saha, Priya Bhandari et al. |
+| **日期** | 2026-12-26 |
+| **DOI** | [10.1021/jacs.6c17087](https://doi.org/10.1021/jacs.6c17087) |
 
 **🔑 核心价值**：（暂无）
 
@@ -382,7 +370,7 @@ for the Synthesis of Chiral Ketones
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Carboxylic acids are abundant synthetic feedstocks, yet common transformations rely on decarboxylative activation, releasing the carboxyl carbon as CO2. Repurposing this carbon as a transferable carbonyl unit would offer a complementary mode of carboxylic acid utilization. Inspired by the chemistry of carbon monoxide dehydrogenase/acetyl-CoA synthase, we report the electrochemical nickel-catalyzed transcarbonylation of aliphatic carboxylic acids. Electrochemical proton-coupled electron transfer enables the incorporation of the carboxyl carbon of aliphatic acids into nickel-bound carbonyl intermediates. A ligand-relay strategy integrates carbonyl generation with enantioselective three-component coupling involving alkenes and alkyl halides to afford chiral ketones. With this method, a variety of chiral dialkyl ketones were synthesized with high enantioselectivity.
+                   Photocatalytic nitroarene reduction involves a multielectron, multiproton reaction network in which the respective contributions of electron transfer (ET) and proton-dependent chemistry to reaction kinetics and chemoselectivity remain challenging to distinguish. Here, we investigate nitrogen-doped graphitic carbon quantum dots (g-NCDs) as metal-free photocatalysts for the selective reduction of nitroarenes under simulated solar irradiation. Femtosecond transient absorption spectroscopy (fs-TAS) reveals a nitrobenzene-dependent subpicosecond excited-state process consistent with photoinduced electron transfer, while complementary irradiation-dependent UV–vis and EPR measurements support the formation of nitrobenzene-derived radical species. Hammett analysis reveals the sensitivity of the observed reaction kinetics to the substrate’s electronic properties, whereas near-unity apparent kinetic isotope effects indicate limited isotope sensitivity under the conditions investigated. Systematic modulation of acetic acid concentration, combined with time-dependent 1H NMR analysis, demonstrates a pronounced influence of the reaction environment on intermediate conversion and product selectivity. Under optimized conditions, g-NCDs afford approximately 95% nitrobenzene conversion and 92% aniline yield within 1 h, with broad functional-group compatibility. These findings establish functional differentiation between the observed kinetic and selectivity responses, highlighting the distinct contributions of electron-transfer-related processes and proton-dependent reaction chemistry to photocatalytic performance. This mechanistic framework provides opportunities to rationally modulate reaction kinetics and product selectivity through complementary control of charge-transfer processes and the proton environment, while accommodating the potential involvement of concerted PCET in individual elementary transformations.
 
 </details>
 
@@ -400,9 +388,9 @@ Abstract
 Single-Mode Nanolaser Based on
 Topological Corner-State Optical Molecule
 
-> **高-β
-基于拓扑角态光学分子的
-拓扑角态光学分子**
+> **High-β
+Single-Mode Nanolaser Based on
+Topological Corner-State Optical Molecule**
 
 | | |
 |---|---|
@@ -431,48 +419,13 @@ Abstract
 </details>
 
 ---
-### 2. Multiscale
-Microrheology Reveals Mechanical Incompatibility
-between a Neural Scaffold and Spinal Cord Tissue
-
-> **多尺度
-微流变学揭示了神经支架与脊髓组织之间的
-神经支架和脊髓组织之间的机械不相容性**
-
-| | |
-|---|---|
-| **期刊** | Nano Letters |
-| **作者** | Zhuo Chang, Xian-Jun Wu, Guang-Kui Xu |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1021/acs.nanolett.6c05361](https://doi.org/10.1021/acs.nanolett.6c05361) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   Bulk stiffness is commonly used to benchmark neural scaffolds against spinal cord tissue, yet cells sense local, time-evolving, region-dependent mechanics. We investigated whether matching mean elastic stiffness suffices for mechanical compatibility in scaffold design. Using atomic force microscopy force-clamp microrheology, constitutive modeling, and interpretable machine learning, we compared a stem-cell-based spinal cord assembly (SCA) with rat white matter (WM) and gray matter (GM). Elastic stiffness was indistinguishable between SCA and native tissue, yet power-law and poroelastic analyses revealed long-time creep over 1–10 s and a ∼100-fold higher effective transport coefficient in SCA. Given their self-similarity, our spatial hierarchical viscoelastic model showed that WM and GM were roughly 2-fold more viscous and stiffer than SCA at the cellular and tissue levels. A mechanical compatibility index combining these features exposes differences that bulk stiffness conceals, offering quantitative scaffold-design targets.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Ultrafast Energy
+### 2. Ultrafast Energy
 Transfer and Anomalous Charge Transfer
 in WS2/hBN/MoS2 Heterostructures
 
-> **WS2/hBN/MoS2异质结构中的
-转移和异常电荷转移
-WS2/hBN/MoS2异质结构中的**
+> **Ultrafast Energy
+Transfer and Anomalous Charge Transfer
+in WS2/hBN/MoS2 Heterostructures**
 
 | | |
 |---|---|
@@ -501,13 +454,48 @@ Abstract
 </details>
 
 ---
+### 3. Multiscale
+Microrheology Reveals Mechanical Incompatibility
+between a Neural Scaffold and Spinal Cord Tissue
+
+> **Multiscale
+Microrheology Reveals Mechanical Incompatibility
+between a Neural Scaffold and Spinal Cord Tissue**
+
+| | |
+|---|---|
+| **期刊** | Nano Letters |
+| **作者** | Zhuo Chang, Xian-Jun Wu, Guang-Kui Xu |
+| **日期** | 2026-12-25 |
+| **DOI** | [10.1021/acs.nanolett.6c05361](https://doi.org/10.1021/acs.nanolett.6c05361) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Abstract 
+                   Bulk stiffness is commonly used to benchmark neural scaffolds against spinal cord tissue, yet cells sense local, time-evolving, region-dependent mechanics. We investigated whether matching mean elastic stiffness suffices for mechanical compatibility in scaffold design. Using atomic force microscopy force-clamp microrheology, constitutive modeling, and interpretable machine learning, we compared a stem-cell-based spinal cord assembly (SCA) with rat white matter (WM) and gray matter (GM). Elastic stiffness was indistinguishable between SCA and native tissue, yet power-law and poroelastic analyses revealed long-time creep over 1–10 s and a ∼100-fold higher effective transport coefficient in SCA. Given their self-similarity, our spatial hierarchical viscoelastic model showed that WM and GM were roughly 2-fold more viscous and stiffer than SCA at the cellular and tissue levels. A mechanical compatibility index combining these features exposes differences that bulk stiffness conceals, offering quantitative scaffold-design targets.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
 ## Nature
 
 *（当日无相关文章，以下为近期精选）*
 
 ### 1. Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
 
-> **作者勘误：扭曲菱形石墨烯中的分数高陈数绝缘体**
+> **Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene**
 
 | | |
 |---|---|
@@ -541,7 +529,7 @@ Abstract
 
 ### 1. Boosting near-infrared emission by strategic donor placement
 
-> **通过战略性施主布置增强近红外发射**
+> **Boosting near-infrared emission by strategic donor placement**
 
 | | |
 |---|---|
@@ -575,7 +563,7 @@ Abstract
 
 ### 1. Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography
 
-> **通过冷冻电子断层成像技术研究肾上腺素能和去甲肾上腺素能神经内分泌细胞中大致密核囊泡的天然形态和组成**
+> **Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography**
 
 | | |
 |---|---|
@@ -610,7 +598,7 @@ Abstract
 
 ### 1. Publisher Correction: Resilience implications of consumer energy resources control
 
-> **出版商勘误：消费者能源资源控制的韧性影响**
+> **Publisher Correction: Resilience implications of consumer energy resources control**
 
 | | |
 |---|---|
@@ -644,7 +632,7 @@ Abstract
 
 ### 1. Mapping mechanics of collagen fibres
 
-> **胶原纤维力学特性映射**
+> **Mapping mechanics of collagen fibres**
 
 | | |
 |---|---|
@@ -678,7 +666,7 @@ Abstract
 
 ### 1. Label-free optical differentiation of single diffusing amino acids at picomolar concentrations
 
-> **以皮摩尔浓度对单扩散氨基酸进行无标记光学区分**
+> **Label-free optical differentiation of single diffusing amino acids at picomolar concentrations**
 
 | | |
 |---|---|
@@ -712,7 +700,7 @@ Abstract
 
 ### 1. Experimental demonstration of electron–photon entanglement
 
-> **电子-光子纠缠的实验演示**
+> **Experimental demonstration of electron–photon entanglement**
 
 | | |
 |---|---|
@@ -745,16 +733,16 @@ Abstract
 
 *（当日无相关文章，以下为近期精选）*
 
-### 1. Superspreading droplets for scalable and green perovskite photovoltaics
+### 1. Pyrotechnic threats
 
-> **用于可扩展和绿色钙钛矿光伏器件的超扩散液滴**
+> **Pyrotechnic threats**
 
 | | |
 |---|---|
 | **期刊** | Nature Sustainability |
-| **作者** | Tao Zhu, Peng Bai, Boyang Yu, Hongxiang Li et al. |
-| **日期** | 2026-11-25 |
-| **DOI** | [10.1038/s41893-026-01991-9](https://doi.org/10.1038/s41893-026-01991-9) |
+| **作者** | N/A |
+| **日期** | 2026-12-16 |
+| **DOI** | [10.1038/s41893-026-02012-5](https://doi.org/10.1038/s41893-026-02012-5) |
 
 **🔑 核心价值**：（暂无）
 
@@ -781,7 +769,7 @@ Abstract
 
 ### 1. An emergent shield for seawater electrolysis
 
-> **用于海水电解的应急屏蔽**
+> **An emergent shield for seawater electrolysis**
 
 | | |
 |---|---|
@@ -815,7 +803,7 @@ Abstract
 
 ### 1. Author Correction: Large-scale deployment of single-atom catalysts via cross-scale confinement in ceramic membranes for advanced water treatment
 
-> **作者勘误：通过陶瓷膜中的跨尺度限域实现单原子催化剂的大规模部署，用于先进的水处理**
+> **Author Correction: Large-scale deployment of single-atom catalysts via cross-scale confinement in ceramic membranes for advanced water treatment**
 
 | | |
 |---|---|
@@ -845,16 +833,18 @@ Abstract
 ---
 ## Science
 
-### 1. A bestiary of our new familiars
+*（当日无相关文章，以下为近期精选）*
 
-> **我们新宠物的图鉴**
+### 1. Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules
+
+> **Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules**
 
 | | |
 |---|---|
 | **期刊** | Science |
-| **作者** | Diane Ackerman |
+| **作者** | Yangyang Liu, Zhen-Yang Suo, Jian-An Li, Yaoyao Zhang et al. |
 | **日期** | 2026-12-24 |
-| **DOI** | [10.1126/science.aek9760](https://doi.org/10.1126/science.aek9760) |
+| **DOI** | [10.1126/science.aei7982](https://doi.org/10.1126/science.aei7982) |
 
 **🔑 核心价值**：（暂无）
 
@@ -863,67 +853,7 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Science, Volume 394, Issue 6831, Page 1413-1413, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. The rise of Latin American development theory
-
-> **拉丁美洲发展理论的兴起**
-
-| | |
-|---|---|
-| **期刊** | Science |
-| **作者** | Roger Atwood |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1126/science.ael5829](https://doi.org/10.1126/science.ael5829) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science, Volume 394, Issue 6831, Page 1414-1414, December 2026.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. High-resolution nerve bioelectronics for monitoring and control of pelvic organ function
-
-> **用于监测和控制盆腔器官功能的高分辨率神经生物电子学**
-
-| | |
-|---|---|
-| **期刊** | Science |
-| **作者** | Alejandro Carnicer-Lombarte, Salim El Hadwe, Alexander J. Boys, Amparo Güemes, Anton Banta, Alice Giannotti, Tobias E. Naegele, Jiyoon Kim, Kesi Liang, Matthew K. Hogan, Jay Lesny Drake, Zixuan Lu, Philip J. Horner, Silvestro Micera, Damiano G. Barone, George G. Malliaras |
-| **日期** | 2026-12-24 |
-| **DOI** | [10.1126/science.aee0655](https://doi.org/10.1126/science.aee0655) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Science, Volume 394, Issue 6831, December 2026.
+The inhomogeneous adsorption and uneven coverage of self-assembled molecules (SAMs) remain a critical challenge in the scalable fabrication of perovskite solar devices. We report a physical strategy for SAM homogenization by applying an electric field during the scalable coating of SAMs. Dissociated SAM ions in methanol respond to an optimal electric field applied by blade coating and facilitate the uniform adsorption and robust anchoring of SAM ions on conductive substrates, which improves deposition homogeneity and stabilizes the device interface. Stabilized power conversion efficiencies of 27.4 and 25.4% (certified) were achieved for ambient blade-coated perovskite cells and modules (more than 20 square centimeters), respectively. The solar cells retained 93.7% of the initial efficiency after 2300 hours of maximum power point tracking at 85°C and 50% relative humidity.
 
 </details>
 
@@ -943,9 +873,9 @@ Science, Volume 394, Issue 6831, December 2026.
                      2 
                     thin films
 
-> **块状单层MoS 2薄膜中高阶非线性光产生的亚波长相干缩放
+> **Subwavelength coherent scaling of high-order nonlinear light generation in bulk monolayer MoS
                      2 
-                    薄膜**
+                    thin films**
 
 | | |
 |---|---|
