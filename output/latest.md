@@ -1,15 +1,15 @@
 ---
-date: 2026-12-26
+date: 2026-12-27
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-26
+# 📰 期刊每日速递 · 2026-12-27
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **25** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **23** 篇，覆盖 **17** 个期刊。
 
 ---
 
@@ -48,20 +48,38 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems
+### 1. Wafer‐Scale Uniform Graphene Buffer Layer on SiC by Liquid‐Phase Atomic‐Layer Exfoliation for III–Nitride Remote Epitaxy
 
-> **Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems**
+> **Wafer‐Scale Uniform Graphene Buffer Layer on SiC by Liquid‐Phase Atomic‐Layer Exfoliation for III–Nitride Remote Epitaxy**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Hanchi Wang, 
-Jian Feng, 
-Zhenbo Yu, 
-Weiyuan Dou, 
-Yanmin Zhou |
-| **日期** | 2026-12-26 |
-| **DOI** | [10.1002/adma.76255](https://doi.org/10.1002/adma.76255) |
+| **作者** | Seokje Lee, 
+Jaehyeong Lee, 
+Donghan Kim, 
+Seong Ho Cho, 
+Jekyung Kim, 
+Jin Feng, 
+Han Ik Kim, 
+Jaehyeon Kim, 
+Changhyun Lim, 
+Yuxing Ren, 
+Doyoon Lee, 
+Jung‐El Ryu, 
+Joonghoon Choi, 
+Yuahn Jang, 
+Hyung‐Sang Park, 
+Young‐Kyun Noh, 
+Honghwi Park, 
+Ki Seok Kim, 
+Gyu‐Chul Yi, 
+Young Joon Hong, 
+Yun Seog Lee, 
+Hongsik Park, 
+Jeehwan Kim |
+| **日期** | 2026-12-28 |
+| **DOI** | [10.1002/adma.76124](https://doi.org/10.1002/adma.76124) |
 
 **🔑 核心价值**：（暂无）
 
@@ -82,24 +100,16 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement
+### 2. Correction to “Targeting Nonclassical Monocytes via Artificial Cell‐Microneedles for Precision Psoriasis Therapy”
 
-> **Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement**
+> **Correction to “Targeting Nonclassical Monocytes via Artificial Cell‐Microneedles for Precision Psoriasis Therapy”**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Zihao Xu, 
-Zhaohui Li, 
-Haoyang Wang, 
-Yu Chen, 
-Bin He, 
-Mingjin Cui, 
-Chunmei Zhang, 
-Shuijian He, 
-Hao Wu |
-| **日期** | 2026-12-26 |
-| **DOI** | [10.1002/adma.75979](https://doi.org/10.1002/adma.75979) |
+| **作者** | N/A |
+| **日期** | 2026-12-28 |
+| **DOI** | [10.1002/adma.76266](https://doi.org/10.1002/adma.76266) |
 
 **🔑 核心价值**：（暂无）
 
@@ -120,23 +130,26 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors
+### 3. Reversible Zinc Peroxide Conversion by Asymmetrically Coordinated Single Nickel Atoms for Neutral Rechargeable Zinc–Air Batteries
 
-> **Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors**
+> **Reversible Zinc Peroxide Conversion by Asymmetrically Coordinated Single Nickel Atoms for Neutral Rechargeable Zinc–Air Batteries**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Yafei Wang, 
-Yibo Zhao, 
-Ying Luo, 
-Xinyuan Bu, 
-Zhuo Zhao, 
-Yan Zhang, 
-Ying Guan, 
-Yongjun Zhang |
-| **日期** | 2026-12-26 |
-| **DOI** | [10.1002/adma.76243](https://doi.org/10.1002/adma.76243) |
+| **作者** | Xuhang Su, 
+Zhanshuo Cao, 
+Lang Qin, 
+Yangjie Yi, 
+Jinyang Ma, 
+Maoyu Wang, 
+Colton Jones, 
+Xiaoqing Qiu, 
+Limiao Chen, 
+Shaowei Chen, 
+Shanyong Chen |
+| **日期** | 2026-12-28 |
+| **DOI** | [10.1002/adma.76261](https://doi.org/10.1002/adma.76261) |
 
 **🔑 核心价值**：（暂无）
 
@@ -159,21 +172,27 @@ Advanced Materials, EarlyView.
 ---
 ## Angewandte Chemie
 
-### 1. Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries
+### 1. Interstitial Carbon Engineering of IrO2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution
 
-> **Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries**
+> **Interstitial Carbon Engineering of IrO2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Siqi Qin, 
-Chunyong Liang, 
-Jie Zhang, 
-Jing Fu, 
-Haozhen Dou, 
-Zhongwei Chen |
-| **日期** | 2026-12-27 |
-| **DOI** | [10.1002/anie-26-24458](https://doi.org/10.1002/anie-26-24458) |
+| **作者** | Xiang Liu, 
+Chaoqun Ma, 
+Yiyuan Jiang, 
+Jing Xia, 
+Yuhong Wang, 
+Pengfei Liu, 
+Yun Liu, 
+Wenbo Cao, 
+Yue Yin, 
+Wenjia Liu, 
+Qipeng Lu, 
+An‐Liang Wang |
+| **日期** | 2026-12-28 |
+| **DOI** | [10.1002/anie-26-24362](https://doi.org/10.1002/anie-26-24362) |
 
 **🔑 核心价值**：（暂无）
 
@@ -194,24 +213,23 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis
+### 2. Outside Front Cover: Record‐High Toroidal Blocking in a {Cu6Dy3} Single Molecular Toroid
 
-> **Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis**
+> **Outside Front Cover: Record‐High Toroidal Blocking in a {Cu6Dy3} Single Molecular Toroid**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Wen Lu, 
-Rui Liu, 
-Mingzhu Zhou, 
-Xialiang Jiang, 
-Jiaheng Teng, 
-Dieling Zhao, 
-Hongjun Lin, 
-Bisheng Li, 
-Banglin Chen |
-| **日期** | 2026-12-27 |
-| **DOI** | [10.1002/anie.7411477](https://doi.org/10.1002/anie.7411477) |
+| **作者** | Deepanshu Chauhan, 
+Jan Arneth, 
+Sagar Paul, 
+Bapan Jana, 
+Wolfgang Wernsdorfer, 
+Rüdiger Klingeler, 
+Maheswaran Shanmugam, 
+Gopalan Rajaraman |
+| **日期** | 2026-12-28 |
+| **DOI** | [10.1002/anie-2026-m2412030900](https://doi.org/10.1002/anie-2026-m2412030900) |
 
 **🔑 核心价值**：（暂无）
 
@@ -232,29 +250,26 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. Near‐Ideal Elastic Polymer Electrolyte Enables Li2O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries
+### 3. Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction
 
-> **Near‐Ideal Elastic Polymer Electrolyte Enables Li2O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries**
+> **Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Zhen Li, 
-Xinxin Qu, 
-Shuo Zhang, 
-Xin Pu, 
-Han Dong, 
-Chengzhi Huang, 
-Dongxiang Guo, 
-Sinuo Li, 
-Wenwen Niu, 
-Jingyi Wei, 
-Yihan Zhu, 
-Youliang Zhu, 
-Xinwei Cui, 
-Xiaokong Liu |
-| **日期** | 2026-12-27 |
-| **DOI** | [10.1002/anie.3143794](https://doi.org/10.1002/anie.3143794) |
+| **作者** | Anhao Han, 
+Qian Zhao, 
+Jiwu Zhao, 
+Qi Zhang, 
+Lihuan Yang, 
+Minghui Chen, 
+Ding Wang, 
+Haoquan Zheng, 
+Wolfgang Schöfberger, 
+Rui Cao, 
+Haitao Lei |
+| **日期** | 2026-12-28 |
+| **DOI** | [10.1002/anie-2026-m2412033300](https://doi.org/10.1002/anie-2026-m2412033300) |
 
 **🔑 核心价值**：（暂无）
 
@@ -384,6 +399,8 @@ Abstract
 ---
 ## Nano Letters
 
+*（当日无相关文章，以下为近期精选）*
+
 ### 1. High-β
 Single-Mode Nanolaser Based on
 Topological Corner-State Optical Molecule
@@ -408,76 +425,6 @@ Topological Corner-State Optical Molecule**
 
 Abstract 
                    High-β nanolasers are promising for low-power integrated photonics, where strong optical confinement must be balanced with effective coupling to the gain medium. Here, we demonstrate a quantum dot (QD) nanolaser based on a topological corner-state optical molecule (TOM) formed by strongly coupling two corner states in a two-dimensional Su–Schrieffer–Heeger lattice. The hybridized modes exhibit bowtie-like field localization and opposite C2 parities. Their distinct responses to structural tuning enable a transition from two-mode to single-mode operation. Removing the central air holes improves the overlap of the selected mode with the effective QD gain region by reducing field overlap with regions affected by surface recombination. Second-order photon-correlation measurements support lasing under pulsed excitation. Under continuous-wave excitation, the optimized TOM cavity reaches a threshold pump power (Pth) of 0.57 μW, and fitting the input–output characteristics yields a spontaneous-emission coupling factor (β) of 0.84.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 2. Ultrafast Energy
-Transfer and Anomalous Charge Transfer
-in WS2/hBN/MoS2 Heterostructures
-
-> **Ultrafast Energy
-Transfer and Anomalous Charge Transfer
-in WS2/hBN/MoS2 Heterostructures**
-
-| | |
-|---|---|
-| **期刊** | Nano Letters |
-| **作者** | Bingyan Ren, Kaixuan Zhang, Qian He, Yubo Tian et al. |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1021/acs.nanolett.6c05320](https://doi.org/10.1021/acs.nanolett.6c05320) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   Interlayer charge transfer (CT) and energy transfer (ET) underpin the optoelectronic performance of van der Waals heterostructures (HSs), yet their competitive dynamics and interplay across insulating barriers remain elusive. Here, we construct WS2/hBN/MoS2 HSs with controlled hexagonal boron nitride (hBN) spacer thickness (i.e., its layer number NS) and investigate their photophysics using steady-state photoluminescence (PL) and transient absorption spectroscopy. We uncover an abrupt transition from severe quenching of WS2 PL (NS ≤ 2) to a significant PL enhancement (NS ≥ 3) at a critical spacer thickness of ∼0.75 nm. This striking behavior arises from the cooperative interplay between ultrafast Förster resonance energy transfer and a CT-induced photodoping effect that neutralizes the intrinsic n-doping of WS2. Remarkably, ultrafast interlayer hole transfer persists even across hBN barriers exceeding ∼5 nm (NS ≈ 15), providing direct experimental evidence for phonon-mediated long-range carrier transport and establishing new design principles for atomically thin optoelectronics.
-
-</details>
-
-<details>
-<summary>📝 中文摘要</summary>
-
-（暂无）
-
-</details>
-
----
-### 3. Multiscale
-Microrheology Reveals Mechanical Incompatibility
-between a Neural Scaffold and Spinal Cord Tissue
-
-> **Multiscale
-Microrheology Reveals Mechanical Incompatibility
-between a Neural Scaffold and Spinal Cord Tissue**
-
-| | |
-|---|---|
-| **期刊** | Nano Letters |
-| **作者** | Zhuo Chang, Xian-Jun Wu, Guang-Kui Xu |
-| **日期** | 2026-12-25 |
-| **DOI** | [10.1021/acs.nanolett.6c05361](https://doi.org/10.1021/acs.nanolett.6c05361) |
-
-**🔑 核心价值**：（暂无）
-
-**关键词**：—
-
-<details>
-<summary>📄 英文摘要</summary>
-
-Abstract 
-                   Bulk stiffness is commonly used to benchmark neural scaffolds against spinal cord tissue, yet cells sense local, time-evolving, region-dependent mechanics. We investigated whether matching mean elastic stiffness suffices for mechanical compatibility in scaffold design. Using atomic force microscopy force-clamp microrheology, constitutive modeling, and interpretable machine learning, we compared a stem-cell-based spinal cord assembly (SCA) with rat white matter (WM) and gray matter (GM). Elastic stiffness was indistinguishable between SCA and native tissue, yet power-law and poroelastic analyses revealed long-time creep over 1–10 s and a ∼100-fold higher effective transport coefficient in SCA. Given their self-similarity, our spatial hierarchical viscoelastic model showed that WM and GM were roughly 2-fold more viscous and stiffer than SCA at the cellular and tissue levels. A mechanical compatibility index combining these features exposes differences that bulk stiffness conceals, offering quantitative scaffold-design targets.
 
 </details>
 
