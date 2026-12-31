@@ -1,30 +1,30 @@
 ---
-date: 2026-12-29
+date: 2026-12-30
 type: journal-digest
 topics: [battery, microscopy, 2D-materials, materials]
 ---
 
-# 📰 期刊每日速递 · 2026-12-29
+# 📰 期刊每日速递 · 2026-12-30
 
 > 涵盖期刊：Nature 系列 · Science 系列 · ACS · Wiley
 > 话题：电池 · 电子显微镜 · 二维材料 · 材料科学
 
-> 本期共收录 **25** 篇，覆盖 **17** 个期刊。
+> 本期共收录 **29** 篇，覆盖 **17** 个期刊。
 
 ---
 
 ## ACS Energy Letters
 
-### 1. Suppressing Interfacial Shear Fatigue through Stress-Resetting Disulfide Networks for Mechanically Durable Flexible Perovskite Solar Cells
+### 1. Surface Metallurgical Reconstruction for Built-In Subsurface Sodiophilic Seeding towards Reversible Anode-Free Sodium Metal Batteries
 
-> **通过应力重置二硫化物网络抑制界面剪切疲劳，实现机械耐久性柔性钙钛矿太阳能电池**
+> **用于可逆无阳极钠金属电池的内置次表层亲钠晶种的表面冶金重构**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Tianjiao Zhang, Juntao Zhao, Biao Zhou, Wenjun Liu et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/acsenergylett.6c02720](https://doi.org/10.1021/acsenergylett.6c02720) |
+| **作者** | Zhenwei Tang, Zewei Hu, Peng Xie, Yunqi Gao et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/acsenergylett.6c03194](https://doi.org/10.1021/acsenergylett.6c03194) |
 
 **🔑 核心价值**：（暂无）
 
@@ -34,7 +34,7 @@ topics: [battery, microscopy, 2D-materials, materials]
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Mechanical fatigue is a critical bottleneck for multilayer flexible electronics under repeated deformation. Beyond minimizing mechanical strain, progressive interfacial shear deformation can cause history-dependent damage accumulation and eventual failure. Here, we introduce a dynamic, chemically crosslinked pentaerythritol tetra(3-mercaptopropionate)–isoprene rubber (CPIR) network that enables continuous stress relaxation through reversible disulfide-bond metathesis under cyclic shear. Unlike static networks that store shear strain energy, CPIR dissipates strain energy during deformation, suppressing progressive damage accumulation. Cross-sectional failure analysis and a semiquantitative damage framework reveal how dynamic bond exchange mitigates shear-fatigue-driven degradation and reduces its dependence on loading history. Integrated into flexible perovskite solar cells, CPIR preserves 91.9% of the initial power conversion efficiency after 50,000 bending cycles at 300 cycles min–1 and a 4 mm radius, satisfying IEC 62715-6-1. This work establishes targeted energy dissipation as a strategy to mitigate interfacial shear fatigue in multilayer flexible electronics.
+                   Anode-free sodium metal batteries are hindered by irreversible Na loss caused by unstable plating/stripping on conventional current collectors. Here, we develop a surface metallurgical reconstruction (SMR) strategy that derives interfacial functionality directly from the parent alloy substrate. Near-surface reconstruction creates a porous surface featuring built-in subsurface sodiophilic seeding while preserving a dense conductive framework. This architecture promotes uniform Na nucleation, compact deposition, and reversible stripping without foreign coatings or bulky hosts. The regulated plating/stripping process further stabilizes a uniform, NaF-rich solid electrolyte interphase, mitigating irreversible Na consumption. Consequently, Na@SMR-CC symmetric cells exhibit stable cycling for 5000 h at 1 mA cm–2 and 1 mAh cm–2. In anode-free configurations, SMR-CC enables stable cycling with different cathodes, while an SMR-CC || Na3V2(PO4)3 pouch cell retains 76.27% of its capacity after 200 cycles. This work establishes SMR as an effective strategy for reversible sodium metal batteries.
 
 </details>
 
@@ -46,16 +46,16 @@ Abstract
 </details>
 
 ---
-### 2. Promoting High-Current-Density Bicarbonate Electroreduction to Ethanol via Zn-Modified Cu2O
+### 2. Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes
 
-> **通过锌改性Cu2O促进高电流密度碳酸氢盐电还原为乙醇**
+> **通过超分子粘合剂工程重新平衡非共价相互作用，用于厚钠离子电池正极的水性加工**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Sujin Kang, Kanika Lalit, Andrew R. Lamkins, Rod Alexei Fitrian De Guzman et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/acsenergylett.6c02872](https://doi.org/10.1021/acsenergylett.6c02872) |
+| **作者** | Wenxi Zhao, Jinqiao Hu, Hanlin Wang, Ye Li et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/acsenergylett.6c02903](https://doi.org/10.1021/acsenergylett.6c02903) |
 
 **🔑 核心价值**：（暂无）
 
@@ -65,7 +65,7 @@ Abstract
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Direct bicarbonate electroreduction can integrate CO2 capture and utilization without a separate, energy-intensive CO2 regeneration step. However, increasing ethanol selectivity relative to ethylene (C2H4) remains challenging at high current densities. Using a membrane electrode assembly with a bipolar membrane, we show that modifying Cu2O with Zn enhances ethanol formation. Among the formulations tested, 3%-Zn/Cu2O yielded the highest ethanol selectivity and ethanol-to-ethylene ratio. Introducing a porous interposer and optimizing catalyst loading further increased multicarbon (C2+) production. At −200 mA cm−2, the optimized electrolyzer achieved Faradaic efficiencies of 17.0% for ethanol and 20.4% for ethylene, with a total C2+ Faradaic efficiency of approximately 38%. Ethanol production was sustained over 12 h of continuous operation. These results show that tuning catalyst composition and the local reaction environment promotes ethanol production from bicarbonate at high current density.
+                   Thick electrodes offer a route to increasing battery energy density but face challenges in reaction kinetics and mechanical integrity. Herein, anionic carboxymethyl groups are introduced into konjac glucomannan (KGM) to regulate the balance of noncovalent interactions governing binder conformation in solution. Carboxymethylated KGM (CMKGM) adopts a more extended conformation, promoting uniform particle dispersion and interfacial adhesion. The resulting electrode architecture facilitates the formation of a thin, inorganic-rich cathode−electrolyte interphase, improving Na+ transport and suppressing interfacial side reactions. A Na4Fe3(PO4)2P2O7 cathode incorporating CMKGM delivers an areal capacity of 3.2 mAh cm−2 at a mass loading of 31.1 mg cm−2. Full cells assembled with hard carbon retain 87.2% of their initial capacity after 300 cycles at 0.5 C, compared with 44.3% for cells employing poly(vinylidene fluoride). This work presents a binder design strategy for the aqueous processing of thick sodium-ion battery cathodes.
 
 </details>
 
@@ -77,16 +77,16 @@ Abstract
 </details>
 
 ---
-### 3. Operando Charge Carrier Dynamics by Intensity-Modulated Photoluminescence: From Perovskite Thin Films to Solar Cells
+### 3. Lithium Trifluoromethanesulfonate-Modified Sulfide Electrolyte Enables Low-Pressure All-Solid-State Lithium Batteries
 
-> **通过强度调制光致发光实现原位载流子动力学：从钙钛矿薄膜到太阳能电池**
+> **三氟甲磺酸锂改性硫化物电解质实现低压全固态锂电池**
 
 | | |
 |---|---|
 | **期刊** | ACS Energy Letters |
-| **作者** | Constantin Bach, Dong Won Kim, Yitian Du, Yana Vaynzof et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/acsenergylett.6c03023](https://doi.org/10.1021/acsenergylett.6c03023) |
+| **作者** | Ke Zhou, Yu-Ting Chen, Aruna Gopalan, Gaia Quaranta et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/acsenergylett.6c03169](https://doi.org/10.1021/acsenergylett.6c03169) |
 
 **🔑 核心价值**：（暂无）
 
@@ -96,7 +96,7 @@ Abstract
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   The charge-carrier lifetime in halide perovskites often varies by orders of magnitude with the injection level, complicating the analysis of conventional time-resolved photoluminescence and comparisons of reported lifetimes. We use intensity-modulated photoluminescence spectroscopy (IMPLS) as a frequency-domain alternative. Carried out under operating conditions, it yields the lifetime at a specific injection level, e.g., one-sun-equivalent illumination. On thin films, IMPLS and steady-state photoluminescence yield comparable lifetimes. For perovskite/transport-layer stacks, the IMPLS response becomes more complex. A dedicated transfer function disentangles charge transfer from interface recombination and predicts an upper limit on the charge-carrier lifetime in the solar cell. In devices, electrical methods such as intensity-modulated photovoltage spectroscopy (IMVS) often fail to measure the lifetime due to capacitive effects. IMPLS shows not only the same two characteristic frequencies as IMVS but also a third one, thereby resolving the lifetime itself. IMPLS provides a unique way to access this usually inaccessible but essential parameter.
+                   Suppressing parasitic interfacial reactions is critical for reliable sulfide-based all-solid-state lithium batteries (ASSLBs), particularly under low stack pressures. Here, we introduce lithium trifluoromethanesulfonate (LiCF3SO3, LiTf) onto Li6PS5Cl (LPSC) through a simple mechanochemical modification to stabilize both cathode and anode interfaces. The resulting LiTf@LPSC exhibits an expanded electrochemical stability window and effectively suppresses interfacial degradation. Li||LiTf@LPSC||Li cells achieve a critical current density (CCD) of 2.2 mA cm−2 and stable cycling for over 2500 h at 0.2 mA cm−2 under only 2 MPa, representing a fourfold improvement in CCD over pristine LPSC. Furthermore, the NCM811-LiTf@LPSC cathode (NCM811-LiTf@LPSC||LiTf@LPSC||Li cells) with a high areal capacity of 5.0 mAh cm−2 delivers stable cycling, retaining 78% of its initial capacity after 200 cycles under 2 MPa. By combining a simple electrolyte modification with simultaneous cathode/anode interfacial stabilization and low-pressure cycling of high-loading cathodes, this strategy provides a practical and readily implementable approach toward durable, high-energy sulfide ASSLBs.
 
 </details>
 
@@ -110,21 +110,26 @@ Abstract
 ---
 ## Advanced Materials
 
-### 1. Biomass‐Assisted Fabrication of Fungi‐Derived 1D Ion Conductors Toward Highly Stable Solid‐State Lithium Batteries
+### 1. Rapid Biofabrication of Structured Anisotropic Tissues by Fluid Shear‐Aligned Spinodal Phase Separation
 
-> **生物质辅助制备真菌衍生的1D离子导体，用于制备高稳定性固态锂电池**
+> **通过流体剪切取向旋节线相分离实现结构化各向异性组织的快速生物制造**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Dongdong Li, 
-Rui Hou, 
-Li‐Na Song, 
-Yue Wang, 
-Ji‐Jing Xu, 
-Wei Han |
-| **日期** | 2026-12-30 |
-| **DOI** | [10.1002/adma.76294](https://doi.org/10.1002/adma.76294) |
+| **作者** | Qifeng Guan, 
+Jiakun Li, 
+Kai Wang, 
+Yufan Wang, 
+Yuqi Gai, 
+Jiahao Deng, 
+Yawei Wang, 
+Xiao Liu, 
+Linhao Li, 
+Ping Li, 
+Sen Hou |
+| **日期** | 2026-12-31 |
+| **DOI** | [10.1002/adma.76321](https://doi.org/10.1002/adma.76321) |
 
 **🔑 核心价值**：（暂无）
 
@@ -145,25 +150,24 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 2. Bypassing the Exciton Bottleneck in Covalent Organic Frameworks via Multi‐Field Coupling With High‐Entropy Alloys for Enhanced Uranium Extraction Efficiency
+### 2. Controlled Solvent Diffusion Drives Molecular Assembly for Robust and Recyclable Cellulose Fibers
 
-> **通过与高熵合金的多场耦合绕过共价有机框架中的激子瓶颈，从而提高铀提取效率**
+> **受控溶剂扩散驱动分子组装，制备坚韧且可回收的纤维素纤维**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | En‐Min Hu, 
-Zhi‐Hai Peng, 
-Zhen‐Wen Zhang, 
-Dong Guo, 
-Li‐Juan Shu, 
-Rui Zhang, 
-Jing‐Wen Gong, 
-Feng‐Tao Yu, 
-Ru‐Ping Liang, 
-Jian‐Ding Qiu |
-| **日期** | 2026-12-30 |
-| **DOI** | [10.1002/adma.76301](https://doi.org/10.1002/adma.76301) |
+| **作者** | Hongcai Lu, 
+Linbo Wang, 
+Jing Li, 
+Shi Liu, 
+Xiaona Li, 
+Suqing Zeng, 
+Miaojun Xu, 
+Zhihan Tong, 
+Haipeng Yu |
+| **日期** | 2026-12-31 |
+| **DOI** | [10.1002/adma.76329](https://doi.org/10.1002/adma.76329) |
 
 **🔑 核心价值**：（暂无）
 
@@ -184,26 +188,29 @@ Advanced Materials, EarlyView.
 </details>
 
 ---
-### 3. Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes
+### 3. Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems
 
-> **阴离子调控维持高电压层状氧化物正极中的超晶格有序性**
+> **电驱动离子再分布使钙钛矿/硅串联电池稳定**
 
 | | |
 |---|---|
 | **期刊** | Advanced Materials |
-| **作者** | Yuhang Ye, 
-Yin Huang, 
-Jiangfeng Huang, 
-Xinyue Zong, 
-Yang Sun, 
-Kai Liu, 
-Yi Zhao, 
-Xia Li, 
-Jingwen Sun, 
-Liang Xue, 
-Junwu Zhu |
-| **日期** | 2026-12-30 |
-| **DOI** | [10.1002/adma.76308](https://doi.org/10.1002/adma.76308) |
+| **作者** | Mengmeng Chu, 
+Wenbin Yuan, 
+Xiangyu Mi, 
+Hyejeong Jin, 
+Xiaowei Li, 
+Qiqi Zhou, 
+Hasnain Yousuf, 
+Maha Nur Aida, 
+Jinli Yang, 
+Wen‐Hua Zhang, 
+Rafi Ur Rahman, 
+Zijia Li, 
+Muhammad Quddamah Khokhar, 
+Junsin Yi |
+| **日期** | 2026-12-31 |
+| **DOI** | [10.1002/adma.76343](https://doi.org/10.1002/adma.76343) |
 
 **🔑 核心价值**：（暂无）
 
@@ -226,26 +233,24 @@ Advanced Materials, EarlyView.
 ---
 ## Angewandte Chemie
 
-### 1. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification
+### 1. Donor–Acceptor Charge‐Transfer Supramolecular Assembly Enables Ambient Triplet Harvesting in Naphthalene Diimides
 
-> **用于原子氢辅助光催化脱卤以实现稳健水净化的铋掺杂多面光催化剂**
+> **供体-受体电荷转移超分子组装实现萘二亚胺中的三重态环境捕获**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Lu Liu, 
-Dan Sun, 
-Zhen‐Yu Hu, 
-Yun‐Jie Wang, 
-Yan Meng, 
-Ying Gao, 
-Ya‐Ping Li, 
-Gang Wu, 
-Xu‐Xiang Zhang, 
-Tian Liu, 
-Wen‐Wei Li |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1002/anie-26-25457](https://doi.org/10.1002/anie-26-25457) |
+| **作者** | Anju Ajayan Kongasseri, 
+Palani Ganesh Karthikeyan, 
+Shagufi Naz Ansari, 
+Anindita Goswami, 
+Timi Titus, 
+Shreenidhi Divan Sreekantha, 
+Kumar S. Siddharth, 
+Pralok K. Samanta, 
+Subi J. George |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1002/anie-26-23814](https://doi.org/10.1002/anie-26-23814) |
 
 **🔑 核心价值**：（暂无）
 
@@ -266,25 +271,24 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 2. ZSM‐5‐Mediated Quasi‐Homogeneous Pd‐PPh3 Nanowires for Alkyne Semihydrogenation
+### 2. Mutation‐Guided Uncertainty‐Aware Search for Data‐Efficient Enantioselective Protein Engineering
 
-> **用于炔类半氢化的ZSM-5介导的准均相Pd-PPh3纳米线**
+> **用于数据高效对映选择性蛋白质工程的突变引导的不确定性感知搜索**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Jiale Zhang, 
-Jiaqi Xiong, 
-Jinwang Cai, 
-Chuanming Chen, 
-Haozhe Xu, 
-Yiming Hu, 
-Xinyu Zhang, 
-Jiaxing Hu, 
-Zhongzhe Wei, 
-Jianguo Wang |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1002/anie-26-24236](https://doi.org/10.1002/anie-26-24236) |
+| **作者** | Fengxi Li, 
+Xinjia Yu, 
+Shenhan Xie, 
+Shuaijie Li, 
+Yuheng Mou, 
+Zhi Wang, 
+Chuang Du, 
+Zhiqi Cong, 
+Lei Wang |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1002/anie.4790877](https://doi.org/10.1002/anie.4790877) |
 
 **🔑 核心价值**：（暂无）
 
@@ -305,30 +309,23 @@ Angewandte Chemie International Edition, EarlyView.
 </details>
 
 ---
-### 3. Fermi‐Level Engineering of Carbon Nanotube Inks Through Solvent‐Regulated Molecular Confinement
+### 3. A Robust Cyano‑Based Hydrogen‑Bonded Organic Framework With Dual‑End Shape and Electrostatic Recognition for One‑Step Propylene Purification
 
-> **通过溶剂调节的分子约束实现碳纳米管油墨的费米能级调控**
+> **具有双端形状和静电识别的稳健氰基氢键有机框架，用于一步法丙烯纯化**
 
 | | |
 |---|---|
 | **期刊** | Angewandte Chemie |
-| **作者** | Hongze Ji, 
-Ye Liu, 
-Fengyu Zhao, 
-Yanyan Zhao, 
-Ziwei Liu, 
-Chengpeng Yang, 
-Lin Geng, 
-Guoqing Cheng, 
-Liuqi Dong, 
-Jingjing Song, 
-Dan Tian, 
-Junyi Du, 
-Song Qiu, 
-Qingwen Li, 
-Lixing Kang |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1002/anie-26-23898](https://doi.org/10.1002/anie-26-23898) |
+| **作者** | Shengjie Lin, 
+Yibo Wang, 
+Yuxuan Du, 
+Yaning Qiao, 
+Bingxin Guo, 
+Mengfei Xu, 
+Lin Li, 
+Yabing He |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1002/anie.1862375](https://doi.org/10.1002/anie.1862375) |
 
 **🔑 核心价值**：（暂无）
 
@@ -351,20 +348,20 @@ Angewandte Chemie International Edition, EarlyView.
 ---
 ## JACS
 
-### 1. Electrocatalytic Hydrodeoxygenation
-of Benzylic Aldehydes
-Enabled by Pd@CNT-Stabilized Pickering Emulsions
+### 1. Formation of the Simplest
+Imino Geminal Diol–Carbonimidic
+Acid (HNC(OH)2)
 
-> **由Pd@CNT稳定的Pickering乳液实现的
-电催化加氢脱氧
-由Pd@CNT稳定的Pickering乳液实现**
+> **最简单的形成
+亚氨基偕二醇–碳亚氨酸
+酸 (HNC(OH)2)**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Edwin Uchenna Onoh, Johannes Zenner, Anissa Yacin-Ali, Yuyan Zhang et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/jacs.6c20512](https://doi.org/10.1021/jacs.6c20512) |
+| **作者** | Xilin Bai, Muyang Jiang, Jinghui Lu, Baoyu Song et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/jacs.6c13154](https://doi.org/10.1021/jacs.6c13154) |
 
 **🔑 核心价值**：（暂无）
 
@@ -374,7 +371,7 @@ Enabled by Pd@CNT-Stabilized Pickering Emulsions
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Electrocatalytic hydrodeoxygenation (ECHDO) has the potential to produce high-value chemicals from aromatic aldehydes using water as hydrogen source. However, the efficiency of this approach is limited by the low solubility of aromatic aldehydes in aqueous electrolytes, by electrical losses in organic electrolytes and by generally low Faradaic efficiency (FE) and complex product separation. In addition, recent reports have revealed that aldehyde electrocatalytic hydrogenation (ECH) predominantly yields alcohols, while their subsequent electrocatalytic hydrodeoxygenation remains a major challenge, hindered by overall C–O bond cleavage. Here, we report the ECHDO of aromatic aldehydes using a Pd@CNTs catalyst located at the interface of a Pickering emulsion system. Our approach leverages the triphasic nature of the Pickering emulsion to create an effective environment for complex catalytic processes, enabling selective ECHDO of various aromatic aldehydes to valuable tolyl derivatives with up to &gt;99% yield and ∼62% Faradaic efficiency. Mechanistic investigations confirm that the reaction is electrocatalytic in nature and that the sequential ECH-ECHDO pathway proceeds through transient alcohol intermediates in our system. This strategy may thus provide alternative, upcoming solutions to the ECHDO of biomass-derived aromatic aldehydes, including lignin-derived aromatic aldehydes encountered in biorefineries and fine chemical synthesis.
+                   Carbonimidic acid (HNC(OH)2), the imidic tautomer of carbamic acid (H2NCOOH), is the simplest imino geminal diol. Despite its fundamental relevance to nitrogen–carbon–oxygen chemistry, this metastable molecule has remained experimentally elusive because thermal equilibrium favors the thermodynamically more stable carbamic acid tautomer. Here we report the formation of carbonimidic acid (HNC(OH)2) in isocyanic acid (HNCO)–water (H2O) ice analogs exposed to high-energy radiation in the form of energetic electrons. By combining synchrotron vacuum ultraviolet photoionization reflectron time-of-flight mass spectrometry with isotopic labeling and photoionization efficiency curve measurements, Fourier transform infrared spectroscopy, and high-level quantum chemical calculations, we identify carbonimidic acid (HNC(OH)2) together with carbamic acid (H2NCOOH). The products are likely formed through nonequilibrium radical chemistry initiated by suprathermal hydrogen addition to the nitrogen or oxygen sites of isocyanic acid (HNCO), yielding carbamoyl (H2NĊO) and carbonimidoyl (HNĊOH) radicals that subsequently react with hydroxyl (ȮH) radicals. The water matrix serves as both a radical source and a stabilizing environment, allowing the thermodynamically less stable imidic tautomer to survive or undergo water-assisted tautomerization until desorption and gas-phase detection. These findings demonstrate that irradiated cryogenic ices can access and preserve nitrogen-bearing tautomers that are disfavored under equilibrium conditions, establishing carbonimidic acid (HNC(OH)2) as a previously unrecognized reactive intermediate and expanding the inventory of prebiotic nitrogen-bearing molecules available in interstellar and cometary environments.
 
 </details>
 
@@ -386,22 +383,20 @@ Abstract
 </details>
 
 ---
-### 2. Sensitivity of Valence-to-Core
-Resonant Inelastic
-X-ray Scattering to 6d Electron Occupation Reveals Valence Delocalization
-in Trithorium Clusters
+### 2. Nonalternating Solid-State
+Processable Ultrahigh-Molecular-Weight
+Polyketones
 
-> **价层到核心的灵敏度
-共振非弹性
-对6d电子占有率的灵敏度揭示了三钍团簇中的
-价电子离域现象**
+> **非交替固态
+可加工超高分子量
+聚酮**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Charles P. Moir, Josef Tomeček, Nathan M. Alcock, John A. Seed et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/jacs.6c18057](https://doi.org/10.1021/jacs.6c18057) |
+| **作者** | Sumesh K. Raman, Shahaji Gaikwad, Mrudul Thaliyil Puthiyaveettil, Jiayi Zhao et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/jacs.6c17696](https://doi.org/10.1021/jacs.6c17696) |
 
 **🔑 核心价值**：（暂无）
 
@@ -411,7 +406,7 @@ in Trithorium Clusters
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   L3-edge valence-to-core resonant inelastic X-ray scattering (V2C-RIXS) is applied to thorium for the first time, demonstrating the technique’s sensitivity to 6d electron occupation and the involvement of 6d orbitals in actinide-ligand covalent bonding. Density functional theory-based restricted open-shell configuration interaction with singles (DFT/ROCIS) is shown to accurately reproduce measured V2C-RIXS spectra. The computational modeling enables the assignment of inelastic intensity present for trithorium clusters, [{Th(η8-C8H8)(μ3-Cl)2}3{K(DME)2}2] and [K(2.2.2-cryptand)][{Th(η8-C8H8)(μ3-Cl)2}3] to the population of a delocalized three-center 6dz2 σ-bonding molecular orbital. In contrast, L3-edge high-energy-resolution fluorescence detection (HERFD) XANES spectra exhibit negligible sensitivity to 6d electron occupation in these compounds. This study thus establishes a clear distinction between the two techniques and demonstrates actinide L3-edge V2C-RIXS as a probe of 6d character in occupied valence orbitals.
+                   Polyethylene with in-chain keto functional groups facilitates its photodegradation. However, the catalytic synthesis of keto polyethylenes (keto-PEs) with ultrahigh molecular weight (Mw &gt; 1 × 106 g mol–1), together with higher crystallinity, uniform distribution of in-chain keto groups, and high peak melting temperature, is a proven synthetic challenge. Through the aerobic oxidation of nascent semicrystalline low-entangled ultrahigh-molecular-weight polyethylenes (UHMWPEs), we report the synthesis, characterization, processing, and degradation of semicrystalline keto-UHMWPEs. Thus, the synthesized polymer shows 99% isolated keto group selectivity, with 0.16–1.62 mol % of keto groups. Retention of the single-crystal morphology, including the low-entanglement state, enables processing of the nascent keto-UHMWPEs in the solid state without melting or dissolution in a solvent, leading to uniaxial drawn tapes with a maximum tensile strength of 3.62 N/tex and a tensile modulus of up to 175 N/tex, with an added value of degradability. Compared to linear UHMWPE tapes, keto-UHMWPE tapes show enhanced creep resistance. The UV exposure of the keto-UHMWPE samples results in chain cleavages, producing shorter polymer chain fragments. This unique crystal-to-crystal modification enables preservation of the nascent state in a polymer of commercial interest.
 
 </details>
 
@@ -423,22 +418,20 @@ Abstract
 </details>
 
 ---
-### 3. Proximal Ru Ensembles
-on Electron-Buffered Metal Oxides
-Enable Ammonia Decomposition beyond the B5-Site
-Paradigm
+### 3. 19F Ultrafast
+MAS NMR for Site-Resolved
+Structure and Dynamics of the Membrane Protein Proteorhodopsin
 
-> **近端Ru团簇
-在电子缓冲金属氧化物上
-实现超越B5位点的氨分解
-范式**
+> **19F超快
+用于位点分辨的MAS NMR
+膜蛋白视紫红质的结构和动力学**
 
 | | |
 |---|---|
 | **期刊** | JACS |
-| **作者** | Huihuang Fang, Chen Liao, Xiyang Cai, Ping-Luen Baron Ho et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/jacs.6c20659](https://doi.org/10.1021/jacs.6c20659) |
+| **作者** | Samuel Seidl, Danhua Dai, Anouk Ebenezer, Jennifer Anne Winzer et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/jacs.6c15134](https://doi.org/10.1021/jacs.6c15134) |
 
 **🔑 核心价值**：（暂无）
 
@@ -448,7 +441,7 @@ Paradigm
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Single-atom catalysts (SACs) can maximize metal utilization, but their catalytic potential can be constrained by electron-deficient metal centers and spatially isolated active sites, which impede charge transfer and cooperative interactions required for multistep reactions. Here, we overcome these limitations by constructing proximal Ru ensembles on electron-buffered CeO2, enabling an alternative catalytically active motif to the long-standing B5-site paradigm for ammonia decomposition. At an ultralow Ru loading of 0.1 wt %, the resulting Ruen/CeO2 catalyst achieves a hydrogen formation rate of 5608 mmol gRu–1 min–1, outperforming most reported Ru-based catalysts. Mechanistic studies reveal a hydrazine-mediated associative pathway (HMAP) enabled by in situ construction of Ru ensemble-VO interfacial sites: the proximal Ru atoms with subnm intersite distances synergistically activate adjacent NH3 molecules to form a Ru–NH2–NH2–Ru coupling motif; whereas oxygen vacancies (VO) generated in situ, together with the associated Ce(IV)/Ce(III) redox pairs, act as a dynamic electron buffer that promotes a reversible Ru–Ce redox cycle during ammonia decomposition. Ru ensembles supported on other reducible oxides, including ZrO2, Pr2O3, TiO2, and Y2O3, also demonstrate enhanced ammonia decomposition activity. These findings establish cooperative atomic ensembles coupled with electron-buffered interfaces as a general strategy for overcoming the site-isolation limitations of SACs and expand the design principles for heterogeneous ammonia decomposition catalysts by establishing an alternative active-site motif to conventional B5-type sites.
+                   19F NMR spectroscopy is a powerful approach for studying complex biomolecular systems because of its high sensitivity, exceptional responsiveness to local structural changes, and simplified spectra. Here, we demonstrate the application of 19F ultrafast MAS NMR to 5-fluorotryptophan-labeled proteorhodopsin reconstituted in lipid bilayers. Increasing the MAS rate to 100 kHz markedly enhances the spectral resolution of this 19F-labeled membrane protein, enabling the assignment of 9 of its 10 tryptophan resonances and, subsequently, the site-resolved characterization of pH-dependent effects and conformational exchange. We discuss the potential functional implications of these observations for two key residues: W34, located in the interprotomer His–Asp–Trp triad, and W98, positioned within the retinal-binding pocket. Combined with a simple chemical-shift scoring metric and advanced, linear-scaling AF-QM/MM calculations of 19F chemical shifts for all labeled sites in the protein, this workflow provides a robust and broadly applicable framework for characterizing membrane protein structure and dynamics in native-like lipid environments.
 
 </details>
 
@@ -462,20 +455,22 @@ Abstract
 ---
 ## Nano Letters
 
-### 1. Intrinsic Longitudinal
-Spin Conductivity from Ferroaxial
-Spin-Symmetry Breaking
+### 1. Acoustic Vibrations
+Modulate Both Plasmon Energy and
+Line Width as Revealed by Ultrafast Spectroscopy of a Single Gold
+Nanodisk
 
-> **铁轴自旋对称性破缺导致的
-铁轴性自旋对称性破缺导致的
-自旋对称性破缺**
+> **声振动
+同时调制等离激元能量和
+线宽（通过单个金纳米盘的超快光谱揭示）
+纳米圆盘**
 
 | | |
 |---|---|
 | **期刊** | Nano Letters |
-| **作者** | Yue Yu, Jin Matsuda, Hikaru Watanabe, Ryotaro Arita et al. |
-| **日期** | 2026-12-29 |
-| **DOI** | [10.1021/acs.nanolett.6c04547](https://doi.org/10.1021/acs.nanolett.6c04547) |
+| **作者** | Subhasis Adhikari, Ojasvi Verma, Ajinkya Shingote, Gregory V. Hartland et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/acs.nanolett.6c04896](https://doi.org/10.1021/acs.nanolett.6c04896) |
 
 **🔑 核心价值**：（暂无）
 
@@ -485,7 +480,72 @@ Spin-Symmetry Breaking
 <summary>📄 英文摘要</summary>
 
 Abstract 
-                   Antiferromagnetic order, momentum-dependent spin splitting, and time-reversal (T) and parity (P) symmetries in nonrelativistic systems have become a central theme in spintronics, as exemplified by P-preserving, T-violating collinear altermagnets and P-violating, T-preserving coplanar odd-parity magnets. Here,we examine coplanar antiferromagnets with a translation-invariant vector spin chiral (VSC) order that preserves P and T but breaks nonrelativistic spin-rotational invariance. Although such an order naively seems featureless, we show that the resulting spin-rotational symmetry breaking takes multiple forms. These states allow nonrelativistic, nondissipative, purely longitudinal (or purely transverse) spin conductivities, and circularly polarized light generates nonrelativistic even-parity spin splittings. We identify 28 candidate materials in the MAGNDATA database and provide effective microscopic models and density functional theory (DFT)-based results that highlight their large emergent spin conductivities.
+                   Acoustic vibrations of a plasmonic nanoresonator are promising probes for characterizing nanoscale mechanical properties in an all-optical manner. While single-particle transient extinction spectroscopy overcomes averaging over size-dependent frequencies, these measurements are typically limited to probing only a single wavelength. To fully capture the opto-mechanical properties of a single nanoresonator, we investigate here the relationship between acoustic vibrations and their underlying oscillations in plasmon spectral features for a nominal 178 nm gold nanodisk over a wavelength range spanning 500–900 nm. Our results provide direct evidence of oscillations in both plasmon resonance energy and line width, which are primarily caused by a coherent oscillation of the nanoparticle’s volume. The subnanometer radial change for the in-plane breathing mode, estimated from the transient plasmon line width considering the Drude model and radiation damping, is found to be in good agreement with theoretical predictions based on a harmonic oscillator model and thermal expansion by impulsive lattice heating.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Vacancy-Filling
+Fluorine Incorporation Regulates Oxygen
+Vacancy Availability and Mobility for Efficient High-Temperature CO2 Electrolysis
+
+> **空位填充
+氟掺入调节氧
+空位可用性和迁移性，以实现高效的高温CO2电解**
+
+| | |
+|---|---|
+| **期刊** | Nano Letters |
+| **作者** | Ting Ting, Jing-Xian Wang, Peng-Yu Wei, Li-Jun Wang |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/acs.nanolett.6c05009](https://doi.org/10.1021/acs.nanolett.6c05009) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+Abstract 
+                   Sr2Fe1.5Mo0.5O6−δ (SFMO) is a promising high-temperature CO2 electrolysis fuel electrode limited by sluggish CO2 activation and oxygen-ion transport. Here, vacancy-filling fluorine incorporation regulates its anion sublattice. Spectroscopy and first-principles calculations show that F– preferentially occupies preexisting oxygen vacancies rather than replacing lattice O2–, oxidizing Fe/Mo and reducing the initial vacancy population. F incorporation also weakens Fe 3d–O 2p hybridization, activating lattice oxygen and lowering the oxygen-ion migration barrier. However, excessive filling limits the number of diffusion sites, so SFMOF0.1 achieves the best balance between vacancy availability and mobility, resulting in the fastest oxygen exchange and diffusion. In a pure-CO2 solid oxide electrolysis cell at 800 °C, SFMOF0.1 delivers 1.38 A cm–2 at 1.5 V (66.3% higher than that of pristine SFMO), with a Faradaic efficiency of more than 90% and a degradation rate of 1.3 mA cm–2 h–1 during operation for 100 h. This work offers a design strategy for balancing defect population and mobility in perovskite electrodes.
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Issue Editorial Masthead
+
+> **期刊编委会名单**
+
+| | |
+|---|---|
+| **期刊** | Nano Letters |
+| **作者** | N/A |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1021/nlv026i051_2175543](https://doi.org/10.1021/nlv026i051_2175543) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+（暂无）
 
 </details>
 
@@ -567,18 +627,16 @@ Abstract
 ---
 ## Nature Communications
 
-*（当日无相关文章，以下为近期精选）*
+### 1. Electrum gratings for Extreme lasers
 
-### 1. Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography
-
-> **通过冷冻电子断层成像技术研究肾上腺素能和去甲肾上腺素能神经内分泌细胞中大致密核囊泡的天然形态和组成**
+> **用于超强激光的电铸光栅**
 
 | | |
 |---|---|
 | **期刊** | Nature Communications |
-| **作者** | Zhaohan Lin, Meixuan Ping, Yinglin Li, Xiaolan Yue et al. |
-| **日期** | 2026-12-22 |
-| **DOI** | [10.1038/s41467-026-80272-7](https://doi.org/10.1038/s41467-026-80272-7) |
+| **作者** | Yuxing Han, Miao Teng, Fanyu Kong, Hongchao Cao et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1038/s41467-026-80537-1](https://doi.org/10.1038/s41467-026-80537-1) |
 
 **🔑 核心价值**：（暂无）
 
@@ -587,8 +645,67 @@ Abstract
 <details>
 <summary>📄 英文摘要</summary>
 
-Abstract 
-                   Large-dense-core-vesicles (LDCV) were first observed by classic electron microscopy about sixty years ago. Most LDCVs exist in neuroendocrine/endocrine cells, releasing neuropeptides, hormones and transmitters to regulate neurodevelopment, metabolism and immunity. While, the native structure and composition of LDCVs remain unclear. Here, we establish a standard experimental protocol for synchronously reporting functional and structural information of native LDCVs via combining electrochemistry with cryo-electron tomography (cryo-ET) in the sympathetic neuroendocrine adrenal chromaffin cells. Firstly, compared with the classical fixation methods, we reveal a more natural and physiological appearance of LDCVs with detailed vesicle size, shape and structural composition by cryo-ET. Secondly, countering the conventional view of homogeneous LDCVs, we identify three matrix-distinct LDCV subtypes in adrenergic and noradrenergic neuroendocrine cells. Thirdly, chromogranin A differentially shapes morphology of the three LDCV subtypes. Besides, chromogranin A possesses pH-dependent polymerization and forms helical structure at intravesicular acidic environment. Finally, LDCVs contain two morphologically distinct types of exosomes, which undergo varied co-release during LDCV exocytosis. We believe these native structural features of LDCVs may yield important insights into the functional studies of neuroendocrine cells.
+（暂无）
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 2. Room-temperature synthesis of B,N-multi-resonance emitters enabling high-performance, BT.2020-green narrowband electroluminescence
+
+> **B、N-多共振发射体的室温合成，实现高性能的BT.2020-绿色窄带电致发光**
+
+| | |
+|---|---|
+| **期刊** | Nature Communications |
+| **作者** | Zheng-Guang Wu, Junwen Ni, Xueting Liu, Ningzhi Mou et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1038/s41467-026-80344-8](https://doi.org/10.1038/s41467-026-80344-8) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+（暂无）
+
+</details>
+
+<details>
+<summary>📝 中文摘要</summary>
+
+（暂无）
+
+</details>
+
+---
+### 3. Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda
+
+> **与卢旺达疟疾复发相关的恶性疟原虫种群的适应性重组**
+
+| | |
+|---|---|
+| **期刊** | Nature Communications |
+| **作者** | Mariama Telly Diallo, Edgar Mutebwa Kalimba, Jean-Bosco Mbonimpa, Aimee Nadine Nsengiyumva Ishimwe et al. |
+| **日期** | 2026-12-30 |
+| **DOI** | [10.1038/s41467-026-80698-z](https://doi.org/10.1038/s41467-026-80698-z) |
+
+**🔑 核心价值**：（暂无）
+
+**关键词**：—
+
+<details>
+<summary>📄 英文摘要</summary>
+
+（暂无）
 
 </details>
 
@@ -640,7 +757,7 @@ Abstract
 
 ### 1. Mapping mechanics of collagen fibres
 
-> **胶原纤维力学特性映射**
+> **胶原纤维力学机制的映射**
 
 | | |
 |---|---|
@@ -674,7 +791,7 @@ Abstract
 
 ### 1. Label-free optical differentiation of single diffusing amino acids at picomolar concentrations
 
-> **以皮摩尔浓度对单扩散氨基酸进行无标记光学区分**
+> **在皮摩尔浓度下对单扩散氨基酸进行无标记光学区分**
 
 | | |
 |---|---|
@@ -811,7 +928,7 @@ Abstract
 
 ### 1. Author Correction: Large-scale deployment of single-atom catalysts via cross-scale confinement in ceramic membranes for advanced water treatment
 
-> **作者勘误：通过陶瓷膜中的跨尺度限域实现单原子催化剂的大规模应用，用于先进的水处理**
+> **作者勘误：通过陶瓷膜中的跨尺度限域实现单原子催化剂的大规模部署，用于先进的水处理**
 
 | | |
 |---|---|
